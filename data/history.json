@@ -9604,6 +9604,256 @@
           "flag": "Moodboard fuel"
         }
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "title": "The Daily Edit",
+      "fingerprints": [
+        "creative-boom-handsome-frank-s-new-website-puts-faces-to-the-work-and-pines-for-th-2026-12-01",
+        "the-verge-the-se-3-is-the-apple-watch-most-people-should-buy-on-cyber-monday-2026-12-01",
+        "creative-bloq-chatgpt-s-optical-illusion-ads-give-the-wrong-message-about-ai-2026-12-01",
+        "product-hunt-parallel-ai-for-google-ads-2026-12-01",
+        "creative-boom-rosemaund-a-single-malt-brand-backed-by-guy-ritchie-leans-into-a-lan-2026-12-01",
+        "creative-bloq-join-the-analog-revival-with-15-off-fujifilm-instant-cameras-for-cybe-2026-12-01",
+        "creative-bloq-what-is-hyperbaroque-the-ai-slop-trend-that-might-actually-be-art-2026-12-01",
+        "the-verge-anthropic-says-its-ai-hasn-t-broken-current-encryption-standards-2026-12-01",
+        "creative-boom-creative-jobs-are-changing-faster-than-students-can-train-for-them-sa-2026-12-01",
+        "creative-bloq-i-can-promise-you-that-cnc-machines-are-about-to-seriously-take-off-2026-12-01",
+        "creative-bloq-cricut-s-new-sticker-machine-is-50-off-for-a-limited-time-2026-12-01",
+        "creative-boom-why-the-natural-history-museum-s-new-wayfinding-is-signage-for-the-age-2026-12-01",
+        "creative-boom-the-best-new-typefaces-for-november-2026-2026-12-01",
+        "print-magazine-the-daily-heller-the-energy-of-an-electric-book-2026-12-01",
+        "creative-bloq-psd-files-are-my-sketchbooks-lisanne-koeteeuw-reveals-how-she-star-2026-12-01",
+        "creative-bloq-i-m-gifting-jigsaw-puzzles-this-year-marvel-harry-potter-van-gogh-a-2026-12-01",
+        "creative-bloq-mclaren-has-accused-gma-of-stealing-its-supercar-design-and-the-whol-2026-12-01",
+        "creative-bloq-the-best-cyber-monday-deals-live-creative-picks-from-apple-cricut-w-2026-12-01",
+        "creative-bloq-if-you-re-looking-for-a-3d-printer-bargain-this-cyber-monday-then-we-2026-12-01",
+        "creative-bloq-last-chance-for-bambu-lab-deals-some-3d-printers-are-selling-out-2026-12-01"
+      ],
+      "urls": [
+        "https://www.creativeboom.com/news/new-handsome-frank-website",
+        "https://www.theverge.com/gadgets/1040313/apple-watch-se-3-black-friday-2026-deal-sale",
+        "https://www.creativebloq.com/news/chatgpts-optical-illusion-ads-give-the-wrong-message-about-ai",
+        "https://www.producthunt.com/products/parallel-4",
+        "https://www.creativeboom.com/news/rosemaund-a-single-malt-brand-backed-by-guy-ritchie-leans-into-a-landmark-year-for-english-whisky",
+        "https://www.creativebloq.com/news/join-the-analog-revival-with-up-21-percent-off-fujifilm-instant-cameras-this-cyber-monday",
+        "https://www.creativebloq.com/news/what-is-hyperbaroque-the-ai-slop-trend-that-might-actually-be-art",
+        "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+        "https://www.creativeboom.com/news/creative-jobs-are-changing-faster-than-students-can-train-for-them-says-dad",
+        "https://www.creativebloq.com/deals/i-can-promise-you-that-cnc-machines-are-about-to-seriously-take-off-now-is-your-chance-to-bag-one-for-thousands-less-with-these-cyber-monday-deals",
+        "https://www.creativebloq.com/deals/cricuts-new-sticker-machine-is-gbp50-off-for-a-limited-time",
+        "https://www.creativeboom.com/news/why-the-natural-history-museums-new-wayfinding-is-signage-for-the-ages",
+        "https://www.creativeboom.com/news/best-new-typefaces-november-2026",
+        "https://www.printmag.com/daily-heller/the-daily-heller-energy-electric-book",
+        "https://www.creativebloq.com/how-to/psd-files-are-my-sketchbooks-lisanne-koeteeuw-reveals-how-she-starts-new-artwork-for-a-client",
+        "https://www.creativebloq.com/inspiration/im-gifting-jigsaw-puzzles-this-year-marvel-harry-potter-van-gogh-and-more",
+        "https://www.creativebloq.com/news/mclaren-has-accused-gma-of-stealing-its-supercar-design-and-the-whole-dispute-is-a-mess",
+        "https://www.creativebloq.com/inspiration/live/the-best-cyber-monday-deals-live-creative-picks-from-apple-cricut-wacom-3d-printing-art-supplies-nintendo-switch-and-more",
+        "https://www.creativebloq.com/deals/if-youre-looking-for-a-3d-printer-bargain-this-cyber-monday-then-we-may-have-hit-the-jackpot",
+        "https://www.creativebloq.com/deals/last-chance-for-bambu-lab-deals-some-3d-printers-are-selling-out"
+      ],
+      "stories": [
+        {
+          "title": "Handsome Frank’s new website puts faces to the work – and pines for the fun of Flash",
+          "url": "https://www.creativeboom.com/news/new-handsome-frank-website",
+          "source": "Creative Boom",
+          "summary": "The illustration agency has spent the best part of a year rebuilding its website with Mister Studio and developer William Bocchinelli, putting artists, their process and their craft ahead of the polis...",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-boom-handsome-frank-s-new-website-puts-faces-to-the-work-and-pines-for-th-2026-12-01",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "The SE 3 is the Apple Watch most people should buy on Cyber Monday",
+          "url": "https://www.theverge.com/gadgets/1040313/apple-watch-se-3-black-friday-2026-deal-sale",
+          "source": "The Verge",
+          "summary": "Thanks to an ongoing Black Friday / Cyber Monday promotion, the Apple Watch SE 3 is on sale in the 40mm / GPS configuration at Amazon and Target starting around $179 ($70 off), $20 less than its previous low. The 44mm variant, meanwhile, is on sale at Amazon and Target starting at around $209 (also […]",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "the-verge-the-se-3-is-the-apple-watch-most-people-should-buy-on-cyber-monday-2026-12-01",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "ChatGPT's optical illusion ads give the wrong message about AI",
+          "url": "https://www.creativebloq.com/news/chatgpts-optical-illusion-ads-give-the-wrong-message-about-ai",
+          "source": "Creative Bloq",
+          "summary": "I'm a big believer in the power of the best billboard advertising , and I also love a good optical illusion , but I can’t help feeling that ChatGPT really isn’t communicating the right message with the campaign it's been running this year. Instead of showing that AI can be useful, it's highlighting one of its worst facets. Launched mid-year, ChatGPT's 'optical illusion' ads continue to attract attention on social med",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-chatgpt-s-optical-illusion-ads-give-the-wrong-message-about-ai-2026-12-01",
+          "flag": "Client reference"
+        },
+        {
+          "title": "Parallel AI for Google Ads",
+          "url": "https://www.producthunt.com/products/parallel-4",
+          "source": "Product Hunt",
+          "summary": "Stop burning ad spend. Audit, build & run campaigns safely Discussion | Link",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "product-hunt-parallel-ai-for-google-ads-2026-12-01",
+          "flag": "Tool test"
+        },
+        {
+          "title": "Rosemaund, a single-malt brand backed by Guy Ritchie, leans into a landmark year for English whisky",
+          "url": "https://www.creativeboom.com/news/rosemaund-a-single-malt-brand-backed-by-guy-ritchie-leans-into-a-landmark-year-for-english-whisky",
+          "source": "Creative Boom",
+          "summary": "James Wood designed Rosemaund’s identity from within the business, drawing cues from the distillery itself and the Herefordshire countryside surrounding it. When most people think of whisky, the words...",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-boom-rosemaund-a-single-malt-brand-backed-by-guy-ritchie-leans-into-a-lan-2026-12-01",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "Join the analog revival with 15% off Fujifilm instant cameras for Cyber Monday",
+          "url": "https://www.creativebloq.com/news/join-the-analog-revival-with-up-21-percent-off-fujifilm-instant-cameras-this-cyber-monday",
+          "source": "Creative Bloq",
+          "summary": "Digital photography is great. I love being able to fire off hundreds of shots and select the best one without worrying about the cost of film, and I love being about to perform all kinds of adjustments while sitting at me desk in post. But even a digital photographer like myself can see the appeal of instant cameras that can give an immediate physical photo you can share. What do you do with a digital photo? Put it o",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-join-the-analog-revival-with-15-off-fujifilm-instant-cameras-for-cybe-2026-12-01",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "What is Hyperbaroque, the ‘AI slop’ trend that might actually be art?",
+          "url": "https://www.creativebloq.com/news/what-is-hyperbaroque-the-ai-slop-trend-that-might-actually-be-art",
+          "source": "Creative Bloq",
+          "summary": "Over the past few years, AI has rapidly evolved, and sadly, so has the quantity of AI slop. It already feels like the technology is eating itself, churning out the same formulaic content, prompt by prompt, taking us to a breaking point where 'AI art' is a self-cannibalising mess. But out of the bleakness has emerged an unlikely cultural movement – the slopmaxxing art style of Hyperbaroque. Defined by its overstimulat",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-what-is-hyperbaroque-the-ai-slop-trend-that-might-actually-be-art-2026-12-01",
+          "flag": "Client reference"
+        },
+        {
+          "title": "Anthropic says its AI hasn’t broken current encryption standards",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+          "source": "The Verge",
+          "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including […]",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "the-verge-anthropic-says-its-ai-hasn-t-broken-current-encryption-standards-2026-12-01",
+          "flag": "Tool test"
+        },
+        {
+          "title": "Creative jobs are changing faster than students can train for them, says D&AD",
+          "url": "https://www.creativeboom.com/news/creative-jobs-are-changing-faster-than-students-can-train-for-them-says-dad",
+          "source": "Creative Boom",
+          "summary": "AI, budget pressure, and disappearing junior tasks are changing what “entry level” means. D&AD’s report sets out how agencies and educators should respond. Now I’m in my fifties; I’ve reached the age...",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-boom-creative-jobs-are-changing-faster-than-students-can-train-for-them-sa-2026-12-01",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "I can promise you that CNC machines are about to seriously take off - now is your chance to bag one for thousands less with these Cyber Monday deals",
+          "url": "https://www.creativebloq.com/deals/i-can-promise-you-that-cnc-machines-are-about-to-seriously-take-off-now-is-your-chance-to-bag-one-for-thousands-less-with-these-cyber-monday-deals",
+          "source": "Creative Bloq",
+          "summary": "It's Cyber Monday! And while a lot of us will no doubt have deal fatigue after a weekend of unsolicited offers being forced onto our screens, we're not quite done yet. I feel it's my duty to inform the maker community that there are some stupidly good deals on CNC (computer numerical control) machines right now – with thousands of dollars off some of the top CNC machines from Makera. What's a CNC machine ? It's a dev",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-i-can-promise-you-that-cnc-machines-are-about-to-seriously-take-off-2026-12-01",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "Cricut’s new Sticker machine is £50 off for a limited time",
+          "url": "https://www.creativebloq.com/deals/cricuts-new-sticker-machine-is-gbp50-off-for-a-limited-time",
+          "source": "Creative Bloq",
+          "summary": "This time of year can be one of the busiest for makers and small businesses (I just finished selling at a Christmas fair myself), so I really don't want anyone to miss out on this genuinely great deal from Cricut. The company released several new products this year, one of which is the Cricut StickerPix Print , and it's currently £50 off, down to just £109.99 from most major retailers, including Cricut's official web",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-cricut-s-new-sticker-machine-is-50-off-for-a-limited-time-2026-12-01",
+          "flag": "Client reference"
+        },
+        {
+          "title": "Why the Natural History Museum’s new wayfinding is signage for the ages",
+          "url": "https://www.creativeboom.com/news/why-the-natural-history-museums-new-wayfinding-is-signage-for-the-ages",
+          "source": "Creative Boom",
+          "summary": "Created by DNCO, the Natural History Museum’s exemplary new wayfinding helps visitors find dinosaurs and more. With a record 7.1 million people coming through its doors last year, the Natural History...",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-boom-why-the-natural-history-museum-s-new-wayfinding-is-signage-for-the-age-2026-12-01",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "The best new typefaces for November 2026",
+          "url": "https://www.creativeboom.com/news/best-new-typefaces-november-2026",
+          "source": "Creative Boom",
+          "summary": "This month’s releases take their cues from a whole load of sources, from departure boards to Carmen Miranda’s Rio and the geometry of optical lenses. There’s even a fresh resource for type-obsessed de...",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-boom-the-best-new-typefaces-for-november-2026-2026-12-01",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "The Daily Heller: The Energy of an Electric Book",
+          "url": "https://www.printmag.com/daily-heller/the-daily-heller-energy-electric-book",
+          "source": "PRINT Magazine",
+          "summary": "Daniel Kondo on 'Electricta.' The post The Daily Heller: The Energy of an Electric Book appeared first on PRINT Magazine .",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "print-magazine-the-daily-heller-the-energy-of-an-electric-book-2026-12-01",
+          "flag": "Design-ops lesson"
+        },
+        {
+          "title": "\"PSD files are my sketchbooks\" – Lisanne Koeteeuw reveals how she starts new artwork for a client",
+          "url": "https://www.creativebloq.com/how-to/psd-files-are-my-sketchbooks-lisanne-koeteeuw-reveals-how-she-starts-new-artwork-for-a-client",
+          "source": "Creative Bloq",
+          "summary": "We recently interviewed concept artist Lisanne Koeteeuw about her inspirations and creative process. The Dutch artist has also previously spoken with us about her art for the Disney Lorcana trading card game . In this article, she reveals more details about how she approaches a new piece of work today, including how she starts an illustration and the concept of flow in her art. If you're inspired and need tools for y",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-psd-files-are-my-sketchbooks-lisanne-koeteeuw-reveals-how-she-star-2026-12-01",
+          "flag": "Moodboard fuel"
+        },
+        {
+          "title": "I’m gifting jigsaw puzzles this year: Marvel, Harry Potter, Van Gogh and more",
+          "url": "https://www.creativebloq.com/inspiration/im-gifting-jigsaw-puzzles-this-year-marvel-harry-potter-van-gogh-and-more",
+          "source": "Creative Bloq",
+          "summary": "Jigsaw puzzles will be the antidote to screen time in my house this Christmas, but they also make awesome presents. With options that will suit every member of the family, from kids to adults, I've found a selection of jigsaw puzzles that fit the bill. From Marvel to Harry Potter, Vincent Van Gogh to Star Wars, you can choose a puzzle for every type of fandom. My favourite is this Van Gogh Starry Night puzzle, reduce",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-i-m-gifting-jigsaw-puzzles-this-year-marvel-harry-potter-van-gogh-a-2026-12-01",
+          "flag": "Moodboard fuel"
+        },
+        {
+          "title": "McLaren has accused GMA of stealing its supercar design – and the whole dispute is a mess",
+          "url": "https://www.creativebloq.com/news/mclaren-has-accused-gma-of-stealing-its-supercar-design-and-the-whole-dispute-is-a-mess",
+          "source": "Creative Bloq",
+          "summary": "As the famous anti-piracy ad once said, you wouldn't steal a supercar design. But if you designed it yourself, perhaps you might? That seems to be the question at the centre of a messy design dispute between McLaren and GMA. The McLaren F1, one of our most iconic car designs of all time, was designed by Gordon Murray in 1992, and become the first type-approved road-going car designed by the company. But now, under hi",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-mclaren-has-accused-gma-of-stealing-its-supercar-design-and-the-whol-2026-12-01",
+          "flag": "Moodboard fuel"
+        },
+        {
+          "title": "The best Cyber Monday deals LIVE: Creative picks from Apple, Cricut, Wacom, 3D printing, art supplies, Nintendo Switch and more",
+          "url": "https://www.creativebloq.com/inspiration/live/the-best-cyber-monday-deals-live-creative-picks-from-apple-cricut-wacom-3d-printing-art-supplies-nintendo-switch-and-more",
+          "source": "Creative Bloq",
+          "summary": "Good morning from the UK! Cyber Monday is here, and the bargains from our Black Friday run haven't gone anywhere. You'll find offers on Cricut machines, Nintendo Switch bundles, Apple kit, drawing tablets, 3D printers and art supplies, plus a handful of picks for younger creatives. There's a lot to choose from, so naming one favourite wasn't easy, but I'm going with the Ohuhu markers. A 200-pen set is down by £30 , a",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-the-best-cyber-monday-deals-live-creative-picks-from-apple-cricut-w-2026-12-01",
+          "flag": "Moodboard fuel"
+        },
+        {
+          "title": "If you’re looking for a 3D printer bargain this Cyber Monday, then we may have hit the jackpot",
+          "url": "https://www.creativebloq.com/deals/if-youre-looking-for-a-3d-printer-bargain-this-cyber-monday-then-we-may-have-hit-the-jackpot",
+          "source": "Creative Bloq",
+          "summary": "Guys, the search is over. I've just found the best Cyber Monday 3D printer deal this year (at least in the US), with $300 off the Snapmaker U1. This brings the price of the machine to just $699, which usually retails for $999, or you can get a decent bundle offer for an extra $100, including 4 high-flow hotends and a smooth steel plate. Fun fact: This is a new record-low price on one of the best 3D printers for creat",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-if-you-re-looking-for-a-3d-printer-bargain-this-cyber-monday-then-we-2026-12-01",
+          "flag": "Moodboard fuel"
+        },
+        {
+          "title": "Last chance for Bambu Lab deals: some 3D printers are selling out!",
+          "url": "https://www.creativebloq.com/deals/last-chance-for-bambu-lab-deals-some-3d-printers-are-selling-out",
+          "source": "Creative Bloq",
+          "summary": "As November comes to a close, so do some of the best offers I've ever seen on 3D printers. If you've read my guide to the best 3D printers for creatives , you'll know that I'm very much team Bambu Lab. And the company still has some amazing Black Friday deals live, with up to 50% off materials for engraving, plus discounts on build plates, filament bundles, and printers. Demand has been super high. Over in the UK, th",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-last-chance-for-bambu-lab-deals-some-3d-printers-are-selling-out-2026-12-01",
+          "flag": "Moodboard fuel"
+        }
+      ]
     }
   ]
 }
