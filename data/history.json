@@ -9861,14 +9861,14 @@
       "fingerprints": [
         "bp-o-smith-diction-gives-pennsylvania-horticultural-society-an-iconic-i-2026-12-02",
         "creative-boom-how-art-graft-made-clinical-ai-feel-human-2026-12-02",
+        "creative-bloq-is-spotify-s-wrapped-bts-a-sign-that-brands-are-terrified-of-ai-slop-a-2026-12-02",
+        "bp-o-roots-before-rockets-2026-12-02",
+        "adobe-there-s-still-time-to-save-57-in-adobe-s-biggest-creative-cloud-pro-d-2026-12-02",
         "creative-bloq-slopaganda-oxford-s-word-of-the-year-puts-a-name-on-2026-s-shocking-2026-12-02",
-        "product-hunt-phanera-2026-12-02",
         "creative-boom-handsome-frank-s-new-website-puts-faces-to-the-work-and-pines-for-th-2026-12-02",
         "creative-bloq-bethesda-s-drool-worthy-logo-animation-wins-the-heart-of-retro-gamers-2026-12-02",
         "product-hunt-atelier-social-mcp-2026-12-02",
         "creative-boom-rosemaund-a-single-malt-brand-backed-by-guy-ritchie-leans-into-a-lan-2026-12-02",
-        "creative-bloq-from-encanto-to-hexed-why-are-disney-s-original-animations-flopping-2026-12-02",
-        "product-hunt-offreel-2026-12-02",
         "creative-boom-wade-and-leta-want-you-to-climb-spin-and-play-with-their-sculptures-2026-12-02",
         "creative-boom-livia-falcaru-on-turning-heartbreak-august-sunsets-and-dark-days-into-2026-12-02",
         "creative-boom-traditional-illustrator-gaia-alari-loses-control-of-her-pencils-and-pa-2026-12-02",
@@ -9883,14 +9883,14 @@
       "urls": [
         "https://bpando.org/2026/12/01/smith-diction-gives-pennsylvania-horticultural-society-an-iconic-identity-thats-built-to-bloom",
         "https://www.creativeboom.com/news/how-artgraft-made-clinical-ai-feel-human",
+        "https://www.creativebloq.com/news/is-spotifys-wrapped-bts-a-sign-that-brands-are-terrified-of-ai-slop-allegations",
+        "https://bpando.org/2026/12/02/roots-before-rockets-lot61-coffee-packaging",
+        "https://www.creativebloq.com/deals/theres-still-time-to-save-57-percent-in-adobes-biggest-creative-cloud-pro-deal-yet",
         "https://www.creativebloq.com/news/slopaganda-oxfords-word-of-the-year-puts-a-name-on-2026s-shocking-ai-advertising-trend",
-        "https://www.producthunt.com/products/phanera",
         "https://www.creativeboom.com/news/new-handsome-frank-website",
         "https://www.creativebloq.com/news/bethesdas-drool-worthy-logo-animation-wins-the-heart-of-retro-gamers",
         "https://www.producthunt.com/products/atelier-social-mcp",
         "https://www.creativeboom.com/news/rosemaund-a-single-malt-brand-backed-by-guy-ritchie-leans-into-a-landmark-year-for-english-whisky",
-        "https://www.creativebloq.com/news/from-encanto-to-hexed-the-disney-curse-demands-an-existential-rethink",
-        "https://www.producthunt.com/products/offreel",
         "https://www.creativeboom.com/inspiration/wade-and-leta-want-you-to-climb-spin-and-play-with-their-sculptures",
         "https://www.creativeboom.com/inspiration/livia-falcaru-on-turning-heartbreak-august-sunsets-and-everyday-oddities-into-colourful-illustrations",
         "https://www.creativeboom.com/inspiration/traditional-illustrator-gaia-alari-loses-control-of-her-pencils-and-pastels-to-create-uniquely-intimate-artwork",
@@ -9924,6 +9924,36 @@
           "flag": "Feature candidate"
         },
         {
+          "title": "Is Spotify’s Wrapped BTS a sign that brands are terrified of AI slop allegations?",
+          "url": "https://www.creativebloq.com/news/is-spotifys-wrapped-bts-a-sign-that-brands-are-terrified-of-ai-slop-allegations",
+          "source": "Creative Bloq",
+          "summary": "Spotify Wrapped is due to drop any second now, with eager music fans waiting with bated breath to plaster their 'unique' music tastes all over socials. The streaming platform has already begun building the hype with a series of teasers – and now, a behind-the-scenes look at the making of said teasers... Back in 2024, Spotify announced a 'Wrapped AI Podcast' that whacked all your stats into a handy little audio story,",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-is-spotify-s-wrapped-bts-a-sign-that-brands-are-terrified-of-ai-slop-a-2026-12-02",
+          "flag": "Client reference"
+        },
+        {
+          "title": "Roots Before Rockets",
+          "url": "https://bpando.org/2026/12/02/roots-before-rockets-lot61-coffee-packaging",
+          "source": "BP&O",
+          "summary": "Packaging expert Lisa Cain shares her opinion on Smörgåsbord’s LOT61 coffee packaging and identity for the Amsterdam speciality roaster. The post Roots Before Rockets appeared first on BP&O - Branding, Packaging and Opinion .",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "bp-o-roots-before-rockets-2026-12-02",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "There's still time to save 57% in Adobe's biggest Creative Cloud Pro deal yet",
+          "url": "https://www.creativebloq.com/deals/theres-still-time-to-save-57-percent-in-adobes-biggest-creative-cloud-pro-deal-yet",
+          "source": "Creative Bloq",
+          "summary": "Cyber Monday may have been and gone, but there's still a little time left to grab the best Creative Cloud Pro deal since the upgraded suite of apps was launched last year. New users can get a record 57% off an annual Creative Cloud Pro subscription for their first year, but only until the end of this coming weekend. Creative Cloud Pro includes Adobe's industry-standard desktop apps, mobile versions plus cloud and AI ",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "adobe-there-s-still-time-to-save-57-in-adobe-s-biggest-creative-cloud-pro-d-2026-12-02",
+          "flag": "Feature candidate"
+        },
+        {
           "title": "'Slopaganda': Oxford's word of the year puts a name on 2026's shocking AI advertising trend",
           "url": "https://www.creativebloq.com/news/slopaganda-oxfords-word-of-the-year-puts-a-name-on-2026s-shocking-ai-advertising-trend",
           "source": "Creative Bloq",
@@ -9932,16 +9962,6 @@
           "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
           "fingerprint": "creative-bloq-slopaganda-oxford-s-word-of-the-year-puts-a-name-on-2026-s-shocking-2026-12-02",
           "flag": "Client reference"
-        },
-        {
-          "title": "Phanera",
-          "url": "https://www.producthunt.com/products/phanera",
-          "source": "Product Hunt",
-          "summary": "Open-source AI personas that usability test your website Discussion | Link",
-          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
-          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-          "fingerprint": "product-hunt-phanera-2026-12-02",
-          "flag": "Tool test"
         },
         {
           "title": "Handsome Frank’s new website puts faces to the work – and pines for the fun of Flash",
@@ -9984,26 +10004,6 @@
           "flag": "Feature candidate"
         },
         {
-          "title": "From Encanto to Hexed, why are Disney's original animations flopping?",
-          "url": "https://www.creativebloq.com/news/from-encanto-to-hexed-the-disney-curse-demands-an-existential-rethink",
-          "source": "Creative Bloq",
-          "summary": "Released a week ago in time for Thanksgiving weekend in the US, Hexed is Disney's first original animated movie since Wish in 2023. So far, it's doing just as badly. Wish also opened for Thanksgiving and grossed just under $32m domestically in its first five days. It was widely written off as a flop when the $200m film went on to gross around $255m. Three years later, Hexed looks set to repeat the achievement. It mad",
-          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
-          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-          "fingerprint": "creative-bloq-from-encanto-to-hexed-why-are-disney-s-original-animations-flopping-2026-12-02",
-          "flag": "Feature candidate"
-        },
-        {
-          "title": "Offreel",
-          "url": "https://www.producthunt.com/products/offreel",
-          "source": "Product Hunt",
-          "summary": "Instagram and YouTube without Reels and Shorts Discussion | Link",
-          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
-          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-          "fingerprint": "product-hunt-offreel-2026-12-02",
-          "flag": "Client reference"
-        },
-        {
           "title": "Wade and Leta want you to climb, spin and play with their sculptures",
           "url": "https://www.creativeboom.com/inspiration/wade-and-leta-want-you-to-climb-spin-and-play-with-their-sculptures",
           "source": "Creative Boom",
@@ -10021,7 +10021,7 @@
           "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
           "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
           "fingerprint": "creative-boom-livia-falcaru-on-turning-heartbreak-august-sunsets-and-dark-days-into-2026-12-02",
-          "flag": "Feature candidate"
+          "flag": "Design-ops lesson"
         },
         {
           "title": "Traditional illustrator Gaia Alari loses control of her pencils and pastels to create uniquely intimate artwork",
