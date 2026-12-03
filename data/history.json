@@ -10104,6 +10104,256 @@
           "flag": "Moodboard fuel"
         }
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "title": "The Daily Edit",
+      "fingerprints": [
+        "creative-bloq-royal-mail-pays-homage-to-70s-logo-in-cheeky-festive-campaign-2026-12-03",
+        "creative-boom-how-art-graft-made-clinical-ai-feel-human-2026-12-03",
+        "creative-bloq-patreon-trashes-delivery-drones-for-ingenious-holiday-campaign-2026-12-03",
+        "openai-anthropic-openai-and-others-push-for-urgent-upgrade-to-advanced-encr-2026-12-03",
+        "creative-boom-praefueng-turns-her-dreams-daymares-and-brain-farts-into-comic-strip-2026-12-03",
+        "creative-boom-soft-low-fi-and-dreamy-photographer-andrea-marti-on-directing-couple-2026-12-03",
+        "creative-bloq-this-free-anti-ai-font-was-designed-to-fool-the-bots-2026-12-03",
+        "the-verge-cricut-s-joy-2-is-60-off-and-comes-with-enough-supplies-for-150-proje-2026-12-03",
+        "creative-boom-wade-and-leta-want-you-to-climb-spin-and-play-with-their-sculptures-2026-12-03",
+        "the-verge-gamestop-is-auctioning-off-the-game-informer-vault-2026-12-03",
+        "creative-bloq-everyone-s-saying-the-same-thing-about-spotify-wrapped-s-audio-twin-fe-2026-12-03",
+        "creative-boom-livia-falcaru-on-turning-heartbreak-august-sunsets-and-dark-days-into-2026-12-03",
+        "creative-boom-traditional-illustrator-gaia-alari-loses-control-of-her-pencils-and-pa-2026-12-03",
+        "creative-boom-how-among-equals-brought-contraception-into-the-21st-century-with-a-ca-2026-12-03",
+        "creative-boom-jessica-walsh-and-timothy-goodman-dated-went-viral-and-fell-out-now-2026-12-03",
+        "creative-boom-lola-dupr-makes-a-building-twist-like-a-ribbon-using-nothing-but-pap-2026-12-03",
+        "creative-boom-ever-feel-like-objects-are-staring-back-at-you-well-janne-marie-daue-2026-12-03",
+        "creative-boom-pantone-names-aqua-splash-its-colour-of-the-year-for-2027-and-colour-2026-12-03",
+        "creative-boom-this-backstreet-boys-ad-is-the-silliest-thing-i-ve-seen-all-year-and-2026-12-03",
+        "creative-boom-why-is-a-swedish-pharmacy-chain-turning-human-pee-into-vitamin-gummies-2026-12-03"
+      ],
+      "urls": [
+        "https://www.creativebloq.com/news/royal-mail-pays-homage-to-70s-logo-in-cheeky-festive-campaign",
+        "https://www.creativeboom.com/news/how-artgraft-made-clinical-ai-feel-human",
+        "https://www.creativebloq.com/news/patreons-ingenious-holiday-campaign-revalues-the-worst-gift",
+        "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+        "https://www.creativeboom.com/inspiration/praefueng-turns-her-dreams-daymares-and-brain-farts-into-comic-strip-illustrations",
+        "https://www.creativeboom.com/inspiration/soft-low-fi-and-dreamy-photographer-andrea-marti-on-directing-couples-like-a-film-set",
+        "https://www.creativebloq.com/news/this-free-anti-ai-font-was-designed-to-fool-the-bots",
+        "https://www.theverge.com/gadgets/1048894/cricut-joy-2-bundle-cyber-monday-2026-deal-sale",
+        "https://www.creativeboom.com/inspiration/wade-and-leta-want-you-to-climb-spin-and-play-with-their-sculptures",
+        "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
+        "https://www.creativebloq.com/news/everyones-saying-the-same-thing-about-spotify-wrappeds-audio-twin-feature",
+        "https://www.creativeboom.com/inspiration/livia-falcaru-on-turning-heartbreak-august-sunsets-and-everyday-oddities-into-colourful-illustrations",
+        "https://www.creativeboom.com/inspiration/traditional-illustrator-gaia-alari-loses-control-of-her-pencils-and-pastels-to-create-uniquely-intimate-artwork",
+        "https://www.creativeboom.com/news/how-among-equals-brought-contraception-into-the-21st-century-with-a-campaign-made-by-women",
+        "https://www.creativeboom.com/news/jessica-walsh-and-timothy-goodman-dated-went-viral-and-fell-out-now-theyve-launched-a-podcast",
+        "https://www.creativeboom.com/inspiration/lola-dupre-makes-a-building-twist-like-a-ribbon-using-nothing-but-paper-and-scissors",
+        "https://www.creativeboom.com/inspiration/ever-feel-like-objects-are-staring-back-at-you-well-janne-marie-dauers-paintings-bring-them-to-life",
+        "https://www.creativeboom.com/news/pantones-colour-of-the-year-for-2027",
+        "https://www.creativeboom.com/news/this-backstreet-boys-ad-is-the-silliest-thing-ive-seen-all-year-and-their-fans-will-love-it",
+        "https://www.creativeboom.com/news/why-is-a-swedish-pharmacy-chain-turning-human-pee-into-vitamin-gummies"
+      ],
+      "stories": [
+        {
+          "title": "Royal Mail pays homage to 70s logo in cheeky festive campaign",
+          "url": "https://www.creativebloq.com/news/royal-mail-pays-homage-to-70s-logo-in-cheeky-festive-campaign",
+          "source": "Creative Bloq",
+          "summary": "Royal Mail is one of the UK's most recognisable brands. From its bright red postboxes to its classic wordmark logo, the postal service has endured since its conception all the way back in 1516. But how does a 500-year-old brand speak to a modern audience this festive season? With a good ol' bit of British humour, of course. In a new campaign. Royal Mail is celebrating the joys and japes it delivers during the festive",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-royal-mail-pays-homage-to-70s-logo-in-cheeky-festive-campaign-2026-12-03",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "How Art&Graft made clinical AI feel human",
+          "url": "https://www.creativeboom.com/news/how-artgraft-made-clinical-ai-feel-human",
+          "source": "Creative Boom",
+          "summary": "For the launch of Suki OS, the London studio known for its motion work took on strategy and positioning too. Ever heard the term “Clinical AI”? I hadn’t until recently, but I think it’s something we’r...",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-boom-how-art-graft-made-clinical-ai-feel-human-2026-12-03",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "Patreon trashes delivery drones for ingenious holiday campaign",
+          "url": "https://www.creativebloq.com/news/patreons-ingenious-holiday-campaign-revalues-the-worst-gift",
+          "source": "Creative Bloq",
+          "summary": "If you have a Christmas wish list, a lump of coal probably isn't on it. While a piece of combustible sedimentary rock might once have been enthusiastically received to help keep the fire going, its gift potential has waned in recent years... or centuries. Coal is now more commonly treated as a threat with which to coerce kids into behaving, giving it a reputation as the definitive 'worst gift'. Patreon's clever holid",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-patreon-trashes-delivery-drones-for-ingenious-holiday-campaign-2026-12-03",
+          "flag": "Client reference"
+        },
+        {
+          "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+          "source": "The Verge",
+          "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle - follows a warning from […]",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "openai-anthropic-openai-and-others-push-for-urgent-upgrade-to-advanced-encr-2026-12-03",
+          "flag": "Tool test"
+        },
+        {
+          "title": "Praefueng turns her dreams, daymares and brain farts into comic-strip illustrations",
+          "url": "https://www.creativeboom.com/inspiration/praefueng-turns-her-dreams-daymares-and-brain-farts-into-comic-strip-illustrations",
+          "source": "Creative Boom",
+          "summary": "The Bangkok-based illustrator jots down her dreams as soon as she wakes, then sorts them into riso-printed comics starring a mystery woman she’s never met. “I dream a lot, almost every night,” says Pr...",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-boom-praefueng-turns-her-dreams-daymares-and-brain-farts-into-comic-strip-2026-12-03",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "Soft, low-fi and dreamy, photographer Andrea Marti on directing couples like a film set",
+          "url": "https://www.creativeboom.com/inspiration/soft-low-fi-and-dreamy-photographer-andrea-marti-on-directing-couples-like-a-film-set",
+          "source": "Creative Boom",
+          "summary": "With a love of French New Wave and early 1960s fashion, the London-based photographer builds her images with makeup artists, stylists and a detailed brief, creating cinematic choreography behind every...",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-boom-soft-low-fi-and-dreamy-photographer-andrea-marti-on-directing-couple-2026-12-03",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "This free anti-AI font was designed to fool the bots",
+          "url": "https://www.creativebloq.com/news/this-free-anti-ai-font-was-designed-to-fool-the-bots",
+          "source": "Creative Bloq",
+          "summary": "In the week that Oxford University Press made slopaganda its word of year 2026 , it's encouraging to see that the use of tech to fight back against AI is alive and well. Researchers at The Royal Melbourne Institute of Technology have released Sans AI, an anti-AI font designed to protect online text from AI bots. Developed in partnership with the Australian Writers' Guild, it's the latest in a series of creative resou",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-this-free-anti-ai-font-was-designed-to-fool-the-bots-2026-12-03",
+          "flag": "Client reference"
+        },
+        {
+          "title": "Cricut’s Joy 2 is $60 off and comes with enough supplies for 150 projects",
+          "url": "https://www.theverge.com/gadgets/1048894/cricut-joy-2-bundle-cyber-monday-2026-deal-sale",
+          "source": "The Verge",
+          "summary": "Some of the most thoughtful holiday gifts are the ones that let you make stuff yourself. The Cricut Joy 2 is a small cutting machine that makes it easy to create personalized tote bags, stickers, water bottles, bookmarks, cards, and other presents, even if you don’t consider yourself particularly creative. Right now, you can buy […]",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "the-verge-cricut-s-joy-2-is-60-off-and-comes-with-enough-supplies-for-150-proje-2026-12-03",
+          "flag": "Tool test"
+        },
+        {
+          "title": "Wade and Leta want you to climb, spin and play with their sculptures",
+          "url": "https://www.creativeboom.com/inspiration/wade-and-leta-want-you-to-climb-spin-and-play-with-their-sculptures",
+          "source": "Creative Boom",
+          "summary": "Having taken their practice from the design studio into the public realm, the duo are making large-scale installations that only come to life when people get stuck in. A four-sided slide, a cluster of...",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-boom-wade-and-leta-want-you-to-climb-spin-and-play-with-their-sculptures-2026-12-03",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "GameStop is auctioning off the ‘Game Informer Vault’",
+          "url": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
+          "source": "The Verge",
+          "summary": "GameStop, which shut down Game Informer in 2024 (though the magazine has since returned under new ownership), announced today that it's auctioning off the \"Game Informer Vault,\" a collection that the company says includes \"more than 14,000 cataloged items spanning generations of video games and gaming culture.\" The price of the auction on eBay, as […]",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "the-verge-gamestop-is-auctioning-off-the-game-informer-vault-2026-12-03",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "Everyone's saying the same thing about Spotify Wrapped's Audio Twin feature",
+          "url": "https://www.creativebloq.com/news/everyones-saying-the-same-thing-about-spotify-wrappeds-audio-twin-feature",
+          "source": "Creative Bloq",
+          "summary": "Once a highly anticipated hallmark of the festive season, Spotify Wrapped has begun to feel a little tired in recent years. Two years ago we asked if the streaming roundup was entering its flop era , and since then we've seen Spotify try to inject some life into Wrapped with new visuals and features. The latest is 'Audio Twin', which supposedly matches you with the person in the world with the closest listening habit",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-everyone-s-saying-the-same-thing-about-spotify-wrapped-s-audio-twin-fe-2026-12-03",
+          "flag": "Client reference"
+        },
+        {
+          "title": "Livia Falcaru on turning heartbreak, August sunsets and dark days into colourful illustrations",
+          "url": "https://www.creativeboom.com/inspiration/livia-falcaru-on-turning-heartbreak-august-sunsets-and-everyday-oddities-into-colourful-illustrations",
+          "source": "Creative Boom",
+          "summary": "The Bucharest-based illustrator has spent 11 years turning everyday observations, difficult feelings and small moments of beauty into vivid stories. “I’m just me at my desk, drinking coffee and having...",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-boom-livia-falcaru-on-turning-heartbreak-august-sunsets-and-dark-days-into-2026-12-03",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "Traditional illustrator Gaia Alari loses control of her pencils and pastels to create uniquely intimate artwork",
+          "url": "https://www.creativeboom.com/inspiration/traditional-illustrator-gaia-alari-loses-control-of-her-pencils-and-pastels-to-create-uniquely-intimate-artwork",
+          "source": "Creative Boom",
+          "summary": "The Milan-based illustrator channels her background in medicine and love of beauty into curious artworks adorned with signature imperfections. Much like her illustrations, Gaia Alari’s career has not...",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-boom-traditional-illustrator-gaia-alari-loses-control-of-her-pencils-and-pa-2026-12-03",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "How Among Equals brought contraception into the 21st century with a campaign made by women",
+          "url": "https://www.creativeboom.com/news/how-among-equals-brought-contraception-into-the-21st-century-with-a-campaign-made-by-women",
+          "source": "Creative Boom",
+          "summary": "The London-based independent creative agency has modernised contraception by comparing it to protective methods of the past. When it comes to contraceptives, most people probably think of classics lik...",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-boom-how-among-equals-brought-contraception-into-the-21st-century-with-a-ca-2026-12-03",
+          "flag": "Design-ops lesson"
+        },
+        {
+          "title": "Jessica Walsh and Timothy Goodman dated, went viral and fell out. Now they’ve launched a podcast",
+          "url": "https://www.creativeboom.com/news/jessica-walsh-and-timothy-goodman-dated-went-viral-and-fell-out-now-theyve-launched-a-podcast",
+          "source": "Creative Boom",
+          "summary": "The designer friends are turning their long-running creative arguments into a podcast, and they admit it’s harder than it looks. As you may have noticed, we’re big fans of Jessica Walsh, the founder o...",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-boom-jessica-walsh-and-timothy-goodman-dated-went-viral-and-fell-out-now-2026-12-03",
+          "flag": "Moodboard fuel"
+        },
+        {
+          "title": "Lola Dupré makes a building twist like a ribbon, using nothing but paper and scissors",
+          "url": "https://www.creativeboom.com/inspiration/lola-dupre-makes-a-building-twist-like-a-ribbon-using-nothing-but-paper-and-scissors",
+          "source": "Creative Boom",
+          "summary": "From bending architecture to distorted faces, the self-taught artist takes photographs apart and rebuilds them into strange, intricate collages. Look at ‘Here in the Night’ and, at first, it seems lik...",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-boom-lola-dupr-makes-a-building-twist-like-a-ribbon-using-nothing-but-pap-2026-12-03",
+          "flag": "Moodboard fuel"
+        },
+        {
+          "title": "Ever feel like objects are staring back at you? Well, Janne Marie Dauer’s paintings bring them to life",
+          "url": "https://www.creativeboom.com/inspiration/ever-feel-like-objects-are-staring-back-at-you-well-janne-marie-dauers-paintings-bring-them-to-life",
+          "source": "Creative Boom",
+          "summary": "From solemn-looking carrier bags to brick walls with faces, the Vienna-based artist finds humour, mystery, and unexpected stories in the most ordinary corners of everyday life. Flick through Janne Mar...",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-boom-ever-feel-like-objects-are-staring-back-at-you-well-janne-marie-daue-2026-12-03",
+          "flag": "Moodboard fuel"
+        },
+        {
+          "title": "Pantone names Aqua Splash its Colour of the Year for 2027, and colour is officially back",
+          "url": "https://www.creativeboom.com/news/pantones-colour-of-the-year-for-2027",
+          "source": "Creative Boom",
+          "summary": "After two years of quiet, frankly dull neutrals, Pantone has dived deep into a buoyant blue-green that promises to refresh, revive, and sharpen our focus. Brown, then white, and now... we’re getting a...",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-boom-pantone-names-aqua-splash-its-colour-of-the-year-for-2027-and-colour-2026-12-03",
+          "flag": "Moodboard fuel"
+        },
+        {
+          "title": "This Backstreet Boys ad is the silliest thing I’ve seen all year - and fans will love it",
+          "url": "https://www.creativeboom.com/news/this-backstreet-boys-ad-is-the-silliest-thing-ive-seen-all-year-and-their-fans-will-love-it",
+          "source": "Creative Boom",
+          "summary": "VCCP bring back the Walk ad format, sending the guys on a space mission to mark The O2 arena’s 20th anniversary. If you were a teenager in the late 1990s, there’s a good chance you can still sing ever...",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-boom-this-backstreet-boys-ad-is-the-silliest-thing-i-ve-seen-all-year-and-2026-12-03",
+          "flag": "Moodboard fuel"
+        },
+        {
+          "title": "Why is a Swedish pharmacy chain turning human pee into vitamin gummies?",
+          "url": "https://www.creativeboom.com/news/why-is-a-swedish-pharmacy-chain-turning-human-pee-into-vitamin-gummies",
+          "source": "Creative Boom",
+          "summary": "Apotek Hjärtat and Wenderfalck want to remind us that when it comes to supplements, more isn’t always better. Remember when we used to get all the nutrients we needed from food? Nowadays, it seems, ge...",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-boom-why-is-a-swedish-pharmacy-chain-turning-human-pee-into-vitamin-gummies-2026-12-03",
+          "flag": "Moodboard fuel"
+        }
+      ]
     }
   ]
 }
