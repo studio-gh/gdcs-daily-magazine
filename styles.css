@@ -129,6 +129,8 @@ figure { margin: 0; }
 .visual-motion-video { --placeholder-color: var(--blue); }
 .visual-social-campaigns { --placeholder-color: #b9df36; }
 .visual-tools-workflow { --placeholder-color: #9f8cff; }
+.visual-ai-creativity { --placeholder-color: #9f8cff; }
+.ai-creativity .department-list { border-top-color: var(--blue); }
 .front-story:nth-child(even) .story-visual.is-placeholder::before,
 .department-story:nth-child(3n) .story-visual.is-placeholder::before,
 .mood-item:nth-child(even) .story-visual.is-placeholder::before { clip-path: polygon(70% 0, 100% 0, 58% 100%, 28% 100%); }

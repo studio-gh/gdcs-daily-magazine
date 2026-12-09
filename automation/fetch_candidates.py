@@ -17,6 +17,13 @@ from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 
+if __package__:
+    from .creative_ai import creative_ai_candidate, creative_ai_event_key
+else:
+    from creative_ai import creative_ai_candidate, creative_ai_event_key
+
+CREATIVE_AI_LOOKBACK_HOURS = 24 * 7
+
 USER_AGENT = "CreativeIntelligenceMagazine/1.0 (+https://github.com/studio-gh/gdcs-daily-magazine)"
 
 
@@ -140,7 +147,7 @@ def normalized_title(value: str) -> str:
     return re.sub(r"[^a-z0-9]+", " ", value.lower()).strip()
 
 
-def fetch_source(source: dict, cutoff: datetime) -> list[dict]:
+def fetch_source(source: dict, cutoff: datetime, creative_ai_cutoff: datetime | None = None) -> list[dict]:
     request = urllib.request.Request(source["url"], headers={"User-Agent": USER_AGENT, "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml"})
     with urllib.request.urlopen(request, timeout=25) as response:
         payload = response.read(4_000_000)
@@ -152,9 +159,9 @@ def fetch_source(source: dict, cutoff: datetime) -> list[dict]:
         url = canonical_url(link_of(node))
         if not title or not url.startswith(("http://", "https://")):
             continue
-        published_raw = text_of(node, {"pubdate", "published", "updated", "date"})
+        published_raw = text_of(node, {"pubdate", "published", "date"}) or text_of(node, {"updated"})
         published = parse_date(published_raw)
-        if published and published.astimezone(timezone.utc) < cutoff:
+        if published and published.astimezone(timezone.utc) < (creative_ai_cutoff or cutoff):
             continue
         raw_description = text_of(node, {"description", "summary", "content", "encoded"})
         description = strip_markup(raw_description)
@@ -163,7 +170,7 @@ def fetch_source(source: dict, cutoff: datetime) -> list[dict]:
             item_source = source["name"]
         norm = normalized_title(title)
         fingerprint = hashlib.sha1(f"{norm}|{url}".encode()).hexdigest()[:16]
-        results.append({
+        row = {
             "title": title,
             "url": url,
             "publication": item_source,
@@ -174,8 +181,57 @@ def fetch_source(source: dict, cutoff: datetime) -> list[dict]:
             "summary": description,
             "image": image_of(node, raw_description),
             "candidate_fingerprint": fingerprint,
-        })
+            "primary_source": bool(source.get("primary_source")),
+        }
+        current = not published or published.astimezone(timezone.utc) >= cutoff
+        has_ai_signal = creative_ai_candidate(row)
+        # Dedicated first-party sources supplement the AI desk, not the broad
+        # magazine pool. Older articles are admitted only to that desk.
+        if not has_ai_signal and (not current or source.get("creative_ai_only")):
+            continue
+        if has_ai_signal and not published and source.get("creative_ai_only"):
+            continue
+        results.append(row)
     return results
+
+
+def bounded_candidates(candidates: list[dict], limit: int) -> list[dict]:
+    """Reserve up to one fifth of the pool for relevant, dated creative-AI coverage."""
+    if limit < 1:
+        return []
+    ranked = sorted(candidates, key=lambda row: (row["source_tier"], row["published"]), reverse=True)
+    ai_ranked = sorted(
+        (row for row in ranked if row.get("published") and creative_ai_candidate(row)),
+        key=lambda row: (bool(row.get("primary_source")), row["source_tier"], row["published"]),
+        reverse=True,
+    )
+    seen_urls: set[str] = set()
+    seen_titles: set[str] = set()
+    seen_ai_events: set[str] = set()
+    chosen: list[dict] = []
+
+    def add(row: dict) -> None:
+        url = row["url"]
+        norm = normalized_title(row["title"])
+        event_key = creative_ai_event_key(row)
+        if url in seen_urls or norm in seen_titles or (event_key and event_key in seen_ai_events):
+            return
+        seen_urls.add(url)
+        seen_titles.add(norm)
+        if event_key:
+            seen_ai_events.add(event_key)
+        chosen.append(row)
+
+    reserve = min(12, max(1, limit // 5))
+    for row in ai_ranked:
+        if len(chosen) >= reserve:
+            break
+        add(row)
+    for row in ranked:
+        if len(chosen) >= limit:
+            break
+        add(row)
+    return chosen
 
 
 def main() -> int:
@@ -187,27 +243,24 @@ def main() -> int:
     args = parser.parse_args()
 
     sources = json.loads(Path(args.sources).read_text())
-    cutoff = datetime.now(timezone.utc) - timedelta(hours=args.hours)
+    now = datetime.now(timezone.utc)
+    cutoff = now - timedelta(hours=args.hours)
+    creative_ai_cutoff = now - timedelta(hours=max(args.hours, CREATIVE_AI_LOOKBACK_HOURS))
     candidates: list[dict] = []
     failures: list[dict] = []
-    for source in sources:
-        try:
-            candidates.extend(fetch_source(source, cutoff))
-        except Exception as exc:  # A broken feed should not stop publication.
-            failures.append({"source": source["name"], "error": str(exc)[:180]})
 
-    seen_urls: set[str] = set()
-    seen_titles: set[str] = set()
-    unique: list[dict] = []
-    for item in sorted(candidates, key=lambda row: (row["source_tier"], row["published"]), reverse=True):
-        norm = normalized_title(item["title"])
-        if item["url"] in seen_urls or norm in seen_titles:
-            continue
-        seen_urls.add(item["url"])
-        seen_titles.add(norm)
-        unique.append(item)
-        if len(unique) >= args.max_candidates:
-            break
+    def collect(source: dict) -> tuple[list[dict], dict | None]:
+        try:
+            return fetch_source(source, cutoff, creative_ai_cutoff), None
+        except Exception as exc:  # A broken feed should not stop publication.
+            return [], {"source": source["name"], "error": str(exc)[:180]}
+
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        for rows, failure in pool.map(collect, sources):
+            candidates.extend(rows)
+            if failure:
+                failures.append(failure)
+    unique = bounded_candidates(candidates, args.max_candidates)
 
     missing_images = [item for item in unique if not item.get("image")]
     if missing_images:

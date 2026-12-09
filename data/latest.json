@@ -318,5 +318,82 @@
   ],
   "weekly_issue": null,
   "generation_method": "deterministic-fallback",
-  "candidate_count": 60
+  "candidate_count": 60,
+  "ai_creativity": [
+    {
+      "title": "Nano Banana 3 brings more control to image edits in Gemini",
+      "source_title": "Nano Banana 3 brings new image tools to Gemini",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+      "source": "Google",
+      "published": "2026-12-08",
+      "company": "Google",
+      "summary": "Google announced Nano Banana 3 and a redesigned Gemini image experience that can generate multiple variants side by side.",
+      "why": "Designers can compare options for a layout or mockup in one pass instead of regenerating each direction separately.",
+      "practical": "Try four variants from the same fictional product brief. Check whether the edit preserves type, proportions, and unrequested details before picking a direction.",
+      "fingerprint": "google-nano-banana-3-launch-2026-12-08",
+      "flag": "Image-making",
+      "beat": "AI + Creativity",
+      "ai_event": "nano-banana-3"
+    },
+    {
+      "title": "Claude Design moves into Claude, with standalone access ending December 14",
+      "source_title": "Claude Design has moved into Claude",
+      "url": "https://claude.com/changelog/claude-design-has-moved-into-claude",
+      "source": "Anthropic",
+      "published": "2026-12-01",
+      "company": "Anthropic",
+      "summary": "Claude Design now runs as an artifact type inside Claude. Anthropic says project owners can move or download work before the standalone site closes on December 14. Neither option carries over chats and comments.",
+      "why": "A design file and its feedback history need separate preservation decisions.",
+      "practical": "If your team used the standalone site, check the owner and export options for one important project now. Save the feedback you need before moving it; moves cannot be undone.",
+      "fingerprint": "anthropic-claude-design-move-2026-12-01",
+      "flag": "Migration",
+      "beat": "AI + Creativity",
+      "ai_event": "claude-design-moves-into-claude"
+    },
+    {
+      "title": "Figma opens its live design canvas inside ChatGPT",
+      "source_title": "Design with your team live on the Figma canvas inside ChatGPT",
+      "url": "https://www.figma.com/release-notes?title=design-with-your-team-live-on-the-figma-canvas-inside-chatgpt",
+      "source": "Figma",
+      "published": "2026-12-03",
+      "company": "Figma",
+      "summary": "Figma’s updated plugin opens a shared design file inside the chat. Teammates can see edits live, and opening the file does not change its existing access settings.",
+      "why": "The working file stays editable, so an AI-assisted layout change can be reviewed in the same canvas instead of handed off as a screenshot.",
+      "practical": "In an approved scratch file, change one headline and its spacing in ChatGPT, then ask a teammate to check the result in Figma. Confirm workspace permissions first.",
+      "fingerprint": "figma-live-design-canvas-chatgpt-2026-12-03",
+      "flag": "Collaboration",
+      "beat": "AI + Creativity",
+      "ai_event": "figma-design-in-chatgpt"
+    },
+    {
+      "title": "Figma’s agent can now use video as a visual reference",
+      "source_title": "Attach videos to the Figma agent",
+      "url": "https://www.figma.com/release-notes?title=attach-videos-to-the-figma-agent",
+      "source": "Figma",
+      "published": "2026-12-04",
+      "company": "Figma",
+      "summary": "Figma Design’s agent accepts MP4 uploads up to 50 MB as visual references for creating or updating designs or for Figma Motion. It does not use the audio or edit the original footage.",
+      "why": "Motion teams can give the agent an actual visual reference instead of describing every frame in text.",
+      "practical": "Use a short, cleared reference clip and compare one motion study against it. Judge the result on composition and timing, not just resemblance in a still frame.",
+      "fingerprint": "figma-agent-video-reference-2026-12-04",
+      "flag": "Motion",
+      "beat": "AI + Creativity",
+      "ai_event": "figma-agent-video-reference"
+    },
+    {
+      "title": "Meta brings Muse to the EU after its Brazil launch",
+      "source_title": "Meet Muse: Your Personal AI Agent, Now in the EU",
+      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+      "source": "Meta",
+      "published": "2026-12-07",
+      "company": "Meta",
+      "summary": "Meta announced Muse in the EU on December 7 after its December 3 Brazil launch. Canva has announced a Muse connector, but availability of that connector should be checked separately from availability of the agent.",
+      "why": "More teams can evaluate the workflow, but a regional launch does not mean every designer has the same integrations.",
+      "practical": "Check which design connectors are visible in your market. If Canva is available and approved for your workspace, try moving one fictional brief into an editable design.",
+      "fingerprint": "meta-muse-eu-brazil-availability-2026-12-07",
+      "flag": "Rollout",
+      "beat": "AI + Creativity",
+      "ai_event": "meta-muse-eu-rollout"
+    }
+  ]
 }

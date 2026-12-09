@@ -11,7 +11,14 @@ from pathlib import Path
 from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 
-SECTION_LIMITS = {"top_stories": 16, "campaigns": 7, "inspiration": 7}
+if __package__:
+    from .creative_ai import creative_ai_candidate, creative_ai_event_key
+else:
+    from creative_ai import creative_ai_candidate, creative_ai_event_key
+
+AI_BEAT = "AI + Creativity"
+AI_SECTION = "ai_creativity"
+SECTION_LIMITS = {AI_SECTION: 5, "top_stories": 16, "campaigns": 7, "inspiration": 7}
 CAMPAIGN_TERMS = {"campaign", "brand", "rebrand", "identity", "packaging", "ooh", "advertising"}
 INSPIRATION_TERMS = {"typography", "illustration", "editorial", "studio", "exhibition", "photography", "motion", "culture"}
 TOOL_TERMS = {"figma", "adobe", "canva", "framer", "webflow", "runway", "midjourney", "openai", "powerpoint", "slides"}
@@ -25,6 +32,8 @@ DESIGN_NATIVE_FEEDS = {"Creative Boom", "It's Nice That", "Design Week", "PRINT 
 
 
 def beat_from(item: dict) -> str:
+    if creative_ai_candidate(item):
+        return AI_BEAT
     text = f"{item.get('title', '')} {item.get('summary', '')} {item.get('category', '')}".lower()
     category = item.get("category", "")
     if category == "motion-video" or any(term in text for term in MOTION_TERMS):
@@ -105,14 +114,69 @@ def magazine_worthy(item: dict) -> bool:
     return False
 
 
+def creative_ai_takeaway(item: dict) -> tuple[str, str]:
+    headline = item.get("title", "").lower()
+    if "claude design" in headline and ("moved" in headline or "standalone" in headline):
+        return ("The separate design workspace is closing; projects and feedback do not move together.",
+                "Check whether a project owner needs to move or export it and preserve important discussion separately.")
+    if "figma" in headline and "agent" in headline and "video" in headline:
+        return ("A motion reference can now be supplied to the agent without converting it to stills.",
+                "Test with a short, cleared MP4 and compare its proposed timing or composition against the brief.")
+    if "figma" in headline and "chatgpt" in headline:
+        return ("The handoff is an editable canvas rather than a screenshot or flattened export.",
+                "In an approved scratch file, compare one layout change made in ChatGPT with the same change made directly in Figma.")
+    if "nano banana" in headline:
+        return ("Image edits are useful only if enough of the original stays consistent across variations.",
+                "Make one change to a fictional mockup, then compare typography, proportions and untouched details side by side.")
+    if "muse" in headline:
+        return ("A regional rollout changes who can try the workflow, not which connected features their account has.",
+                "Check local connector availability with a fictional design brief before relying on it for production.")
+    return ("Judge this change against a specific creative task, not the launch demo.",
+            "Try one non-sensitive brief and check what stays editable and what still needs manual cleanup.")
+
+
+def ai_candidate_date(item: dict, date: str) -> bool:
+    try:
+        age = (datetime.fromisoformat(date).date() - datetime.fromisoformat(item.get("published", "")).date()).days
+        return 0 <= age <= 7
+    except (TypeError, ValueError):
+        return False
+
+
+def ai_event_key(item: dict) -> str:
+    return creative_ai_event_key(item) or item["url"]
+
+
+def ai_fallback(item: dict, date: str) -> dict:
+    story = fallback_story(item, date, "Creative AI update")
+    story["ai_event"] = ai_event_key(item)
+    story["why"], story["practical"] = creative_ai_takeaway(item)
+    return story
+
+
+def ranked_ai(candidates: list[dict], date: str) -> list[dict]:
+    return sorted((item for item in candidates if creative_ai_candidate(item) and ai_candidate_date(item, date)),
+                  key=lambda row: (row.get("published", "")[:10], bool(row.get("primary_source")), candidate_score(row)), reverse=True)
+
+
 def deterministic_issue(candidates: list[dict], date: str, friday: bool) -> dict:
     ranked = sorted(candidates, key=candidate_score, reverse=True)
     used: set[str] = set()
+    ai, events = [], set()
+    for item in ranked_ai(candidates, date):
+        event = ai_event_key(item)
+        if event in events:
+            continue
+        events.add(event)
+        used.add(item["url"])
+        ai.append(ai_fallback(item, date))
+        if len(ai) >= SECTION_LIMITS[AI_SECTION]:
+            break
 
     def take(predicate, count: int, flag: str) -> list[dict]:
         result = []
         for item in ranked:
-            if item["url"] in used or not magazine_worthy(item) or not predicate(item):
+            if item["url"] in used or creative_ai_candidate(item) or not magazine_worthy(item) or not predicate(item):
                 continue
             used.add(item["url"])
             result.append(fallback_story(item, date, flag))
@@ -151,10 +215,11 @@ def deterministic_issue(candidates: list[dict], date: str, friday: bool) -> dict
         "date": date,
         "issue_title": "The Daily Edit",
         "editor_note": "Today’s issue favors concrete workflow changes, visual systems and studio references over generic technology news. Automated fallback selection was used, so the source desk remains the final authority.",
+        AI_SECTION: ai,
         "top_stories": top,
         "campaigns": campaigns,
         "inspiration": inspiration,
-        "watchlist": [row["title"] for row in ranked if row["url"] not in used][:7],
+        "watchlist": [row["title"] for row in ranked if row["url"] not in used and not creative_ai_candidate(row)][:7],
         "weekly_issue": weekly,
     }
 
@@ -164,12 +229,18 @@ def validate_ai(issue: dict, candidates: list[dict], date: str) -> dict | None:
     issue["date"] = date
     seen: set[str] = set()
     total = 0
+    ai_events: set[str] = set()
     for section, limit in SECTION_LIMITS.items():
         clean = []
-        for story in issue.get(section, []):
+        for story in (issue.get(section) or []):
             if not isinstance(story, dict) or story.get("url") not in allowed or story["url"] in seen:
                 continue
             candidate = allowed[story["url"]]
+            is_creative_ai = creative_ai_candidate(candidate)
+            if is_creative_ai != (section == AI_SECTION):
+                continue
+            if is_creative_ai and (not ai_candidate_date(candidate, date) or ai_event_key(candidate) in ai_events):
+                continue
             story["source_title"] = candidate["title"]
             story["url"] = candidate["url"]
             story["source"] = story.get("source") or candidate.get("publication") or candidate.get("feed")
@@ -181,10 +252,24 @@ def validate_ai(issue: dict, candidates: list[dict], date: str) -> dict | None:
             if not all(story[field] for field in ("title", "summary", "why", "practical", "fingerprint")):
                 continue
             seen.add(story["url"])
+            if is_creative_ai:
+                story["ai_event"] = ai_event_key(candidate)
+                ai_events.add(story["ai_event"])
             clean.append(story)
             total += 1
             if len(clean) >= limit:
                 break
+        if section == AI_SECTION:
+            for candidate in ranked_ai(candidates, date):
+                if len(clean) >= limit:
+                    break
+                event = ai_event_key(candidate)
+                if event in ai_events or candidate["url"] in seen:
+                    continue
+                seen.add(candidate["url"])
+                ai_events.add(event)
+                clean.append(ai_fallback(candidate, date))
+                total += 1
         issue[section] = clean
     if total < 5:
         return None
@@ -194,17 +279,41 @@ def validate_ai(issue: dict, candidates: list[dict], date: str) -> dict | None:
     return issue
 
 
+def exclude_recent_ai(candidates: list[dict], history: dict, date: str) -> list[dict]:
+    recent_keys, recent_urls = set(), set()
+    for previous in history.get("issues", []):
+        if previous.get("date") == date or not ai_candidate_date({"published": previous.get("date")}, date):
+            continue
+        for story in previous.get("stories", []):
+            if story.get("url") and (story.get("ai_event") or story.get("flag") == "Creative AI update"):
+                recent_urls.add(story["url"])
+                recent_keys.add(story.get("ai_event") or ai_event_key(story))
+    return [item for item in candidates if not creative_ai_candidate(item)
+            or (item["url"] not in recent_urls and ai_event_key(item) not in recent_keys)]
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--raw", default=".cache/copilot-output.txt")
     parser.add_argument("--candidates", default=".cache/candidates.json")
     parser.add_argument("--output", default="data/latest.json")
+    parser.add_argument("--history", default="data/history.json")
     args = parser.parse_args()
 
     candidate_data = json.loads(Path(args.candidates).read_text())
     candidates = candidate_data.get("candidates", [])
+    candidate_count = len(candidates)
     now = datetime.now(ZoneInfo("America/Sao_Paulo"))
     date = now.date().isoformat()
+    history_path = Path(args.history)
+    history = json.loads(history_path.read_text()) if history_path.is_file() else {"issues": []}
+    # Honor an addendum on the prior homepage even when its original archive
+    # index/history was deliberately not republished.
+    previous_path = history_path.with_name("latest.json")
+    if previous_path.is_file():
+        previous = json.loads(previous_path.read_text())
+        history.setdefault("issues", []).append({"date": previous.get("date"), "stories": previous.get(AI_SECTION, [])})
+    candidates = exclude_recent_ai(candidates, history, date)
     raw_path = Path(args.raw)
     parsed = extract_json(raw_path.read_text(errors="replace") if raw_path.exists() else "")
     issue = validate_ai(parsed, candidates, date) if parsed else None
@@ -213,7 +322,7 @@ def main() -> None:
         issue = deterministic_issue(candidates, date, now.weekday() == 4)
         method = "deterministic-fallback"
     issue["generation_method"] = method
-    issue["candidate_count"] = len(candidates)
+    issue["candidate_count"] = candidate_count
     path = Path(args.output)
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(issue, indent=2, ensure_ascii=False) + "\n")

@@ -44,6 +44,7 @@ def beat_slug(value: object) -> str:
         "Motion + video": "motion-video",
         "Social + campaigns": "social-campaigns",
         "Tools + workflow": "tools-workflow",
+        "AI + Creativity": "ai-creativity",
     }.get(beat, "tools-workflow")
 
 
@@ -62,20 +63,30 @@ def story_visual(story: dict, base: str = "", loading: str = "lazy", caption: st
     credit = caption or str(story.get("source") or "")
     figcaption = f"<figcaption>{esc(credit)}</figcaption>" if source and credit else ""
     label = f"{beat} artwork unavailable" if not source else beat
+    art = ("      " + image + figcaption + "\n") if image or figcaption or beat != "AI + Creativity" else ""
     return f'''<figure class="story-visual visual-{beat_slug(beat)}{placeholder_class}" aria-label="{esc(label)}">
-      {image}{figcaption}
-    </figure>'''
+{art}    </figure>'''
 
 
-def story_rows(stories: list[dict], base: str = "") -> str:
+def story_rows(stories: list[dict], base: str = "", ai_section: bool = False) -> str:
+    def story_label(story: dict) -> str:
+        label = str(story.get("flag") or "")
+        if not ai_section or not story.get("published"):
+            return esc(label)
+        try:
+            published = date.fromisoformat(str(story["published"])[:10])
+        except ValueError:
+            return esc(label)
+        return f'{esc(label)} · <time datetime="{published.isoformat()}">{published:%b %d}</time>'
+
     return "\n".join(
         f'''<a class="department-story reveal" href="{esc(safe_url(story.get('url')))}" target="_blank" rel="noreferrer">
           {story_visual(story, base)}
-          <div class="department-copy"><p class="story-label">{esc(story.get('flag'))}</p><h3>{esc(story.get('title'))}</h3><p>{esc(story.get('summary'))}</p><p class="studio-move">{esc(story.get('practical'))}</p></div>
+          <div class="department-copy"><p class="story-label">{story_label(story)}</p><h3>{esc(story.get('title'))}</h3><p>{esc(story.get('summary'))}</p>{f'<p class="ai-why"><strong>Why it matters:</strong> {esc(story.get("why"))}</p>' if ai_section else ""}<p class="studio-move">{esc(story.get('practical'))}</p></div>
           <span class="story-arrow">↗</span>
         </a>'''
         for story in stories
-    ) or '<p class="empty-state">No story cleared the editorial bar for this department today.</p>'
+    ) or ('<p class="empty-state">No verified creative AI update made this edition. We’ll keep this space for useful news, not filler.</p>' if ai_section else '<p class="empty-state">No story cleared the editorial bar for this department today.</p>')
 
 
 def mood_rows(stories: list[dict], base: str = "") -> str:
@@ -89,7 +100,7 @@ def mood_rows(stories: list[dict], base: str = "") -> str:
 
 
 def source_rows(issue: dict) -> str:
-    stories = issue.get("top_stories", []) + issue.get("campaigns", []) + issue.get("inspiration", [])
+    stories = issue.get("top_stories", []) + issue.get("ai_creativity", []) + issue.get("campaigns", []) + issue.get("inspiration", [])
     return "\n".join(
         f'''<a class="source-item reveal" href="{esc(safe_url(story.get('url')))}" target="_blank" rel="noreferrer">
           <span>{index:02d}</span><div><strong>{esc(story.get('source_title') or story.get('title'))}</strong><small>{esc(story.get('source'))} · {esc(story.get('flag'))}</small></div>
@@ -102,11 +113,12 @@ def render_issue(issue: dict, base: str = "") -> str:
     top = issue.get("top_stories", [])
     campaigns = issue.get("campaigns", [])
     inspiration = issue.get("inspiration", [])
+    creative_ai = issue.get("ai_creativity", [])
     lead = top[0] if top else None
     front = top[1:5] if lead else top[:4]
     department_pool = top[5:] + campaigns if lead else top[4:] + campaigns
-    total = len(top) + len(campaigns) + len(inspiration)
-    curation_data = json.dumps({"date": issue.get("date"), "stories": top + campaigns + inspiration}, ensure_ascii=False).replace("<", "\\u003c")
+    total = len(top) + len(creative_ai) + len(campaigns) + len(inspiration)
+    curation_data = json.dumps({"date": issue.get("date"), "stories": top + creative_ai + campaigns + inspiration}, ensure_ascii=False).replace("<", "\\u003c")
     departments = {beat: [] for beat in ("Graphic design", "Motion + video", "Social + campaigns", "Tools + workflow")}
     for story in department_pool:
         departments.setdefault(story.get("beat") or "Tools + workflow", []).append(story)
@@ -117,7 +129,7 @@ def render_issue(issue: dict, base: str = "") -> str:
     )
     department_html = "".join(
         f'''<section class="department ruled-section" id="{beat.lower().replace(' + ', '-').replace(' ', '-')}"><div class="section-inner"><div class="section-index"><span>{index:02d}</span><p>{esc(beat)}</p></div><div class="department-heading"><h2>{esc(beat)}</h2><p>{esc({"Graphic design": "Identity, type, packaging and visual systems with something precise to study.", "Motion + video": "Sequences, films and moving systems that expand the visual language.", "Social + campaigns": "Platform-native ideas, campaigns and cultural moves built to travel.", "Tools + workflow": "Software shifts worth testing against a real brief, not a demo."}[beat])}</p></div><div class="department-list">{story_rows(departments.get(beat, []), base)}</div></div></section>'''
-        for index, beat in enumerate(departments, 3)
+        for index, beat in enumerate(departments, 4)
     )
     watch_items = "".join(f"<li><span>{index:02d}</span><div><strong>{esc(item)}</strong></div></li>" for index, item in enumerate(issue.get("watchlist", []), 1))
     return f'''<!doctype html>
@@ -129,17 +141,18 @@ def render_issue(issue: dict, base: str = "") -> str:
 </head><body>
   <div class="progress" aria-hidden="true"><span></span></div><header class="site-header"><a class="wordmark" href="{base}index.html"><span>CSM</span><small>Creative Studio Magazine</small></a>
     <button class="menu-button" type="button" aria-expanded="false" aria-controls="issue-nav"><span></span><span></span><span class="sr-only">Open issue navigation</span></button>
-    <nav id="issue-nav" aria-label="Issue sections"><a href="#visual-front">Front</a><a href="#graphic-design">Design</a><a href="#motion-video">Motion</a><a href="#social-campaigns">Social</a><a href="#inspiration">Moodboard</a><a href="{base}archive/">Index</a></nav><button class="print-button" type="button" title="Print this issue" aria-label="Print this issue">↗</button>
+    <nav id="issue-nav" aria-label="Issue sections"><a href="#visual-front">Front</a><a href="#ai-creativity">AI + Creativity</a><a href="#graphic-design">Design</a><a href="#motion-video">Motion</a><a href="#social-campaigns">Social</a><a href="#inspiration">Moodboard</a><a href="{base}archive/">Index</a></nav><button class="print-button" type="button" title="Print this issue" aria-label="Print this issue">↗</button>
   </header><main>
     <section class="cover" id="cover" aria-labelledby="cover-title"><img src="{esc(lead_image)}" alt="" fetchpriority="high" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='{base}assets/creative-intelligence-cover.png'"><div class="cover-shade"></div><div class="cover-meta"><p>Daily edition <span>{esc(issue.get('date'))}</span></p><p>{total} selected signals</p></div>
       <div class="cover-copy"><p class="kicker">Creative intelligence for visual teams</p><h1 id="cover-title">{esc(issue.get('issue_title'))}</h1><p class="dek">{esc(lead.get('title') if lead else issue.get('editor_note'))}</p></div><a class="scroll-cue" href="#letter"><span></span>Open today’s issue</a>
     </section>
     <section class="letter ruled-section" id="letter"><div class="section-inner"><div class="section-index"><span>01</span><p>Editor’s note</p></div><div class="letter-layout reveal"><h2>A sharper read on visual culture.</h2><div class="prose"><p class="dropcap">{esc(issue.get('editor_note'))}</p><p class="signoff">Edited from {esc(issue.get('candidate_count'))} candidates · {esc(issue.get('generation_method'))}</p></div></div></div></section>
     <section class="visual-front ruled-section" id="visual-front"><div class="section-inner"><div class="section-index"><span>02</span><p>The visual front</p></div><article class="lead-story reveal">{story_visual(lead or {}, base, "eager")}<div><p class="story-label">Cover story · {esc(lead.get('beat') if lead else '')}</p><h2>{esc(lead.get('title') if lead else 'A selective day')}</h2><p class="lead-dek">{esc(lead.get('why') if lead else 'No story cleared the lead threshold.')}</p><p>{esc(lead.get('summary') if lead else '')}</p><p class="studio-move">{esc(lead.get('practical') if lead else '')}</p><a class="text-link" href="{esc(safe_url(lead.get('url') if lead else ''))}" target="_blank" rel="noreferrer">Read original source <span>↗</span></a></div></article><div class="front-grid">{front_html}</div></div></section>
+    <section class="department ruled-section ai-creativity" id="ai-creativity" aria-labelledby="ai-creativity-title"><div class="section-inner"><div class="section-index"><span>03</span><p>Creative technology</p></div><div class="department-heading"><h2 id="ai-creativity-title">AI + Creativity</h2><p>What changed, why it matters to designers, and what’s worth testing in the studio.</p></div><div class="department-list">{story_rows(creative_ai, base, ai_section=True)}</div></div></section>
     {department_html}
-    <section class="moodboard ruled-section dark-section" id="inspiration"><div class="section-inner"><div class="section-index"><span>07</span><p>Moodboard fuel</p></div><div class="section-intro reveal"><h2>Look closely.</h2><p>References selected for their typography, image-making, motion, composition or art direction.</p></div><div class="moodboard-grid">{mood_rows(inspiration, base)}</div></div></section>
-    <section class="watchlist ruled-section" id="watchlist"><div class="section-inner"><div class="section-index"><span>08</span><p>What to watch next</p></div><div class="watch-grid reveal"><h2>Signals still taking shape.</h2><ol>{watch_items}</ol></div></div></section>
-    <section class="sources ruled-section" id="source-desk"><div class="section-inner"><div class="section-index"><span>09</span><p>Source desk</p></div><div class="sources-heading reveal"><h2>{total} stories. No repeats.</h2><p>Original reporting and primary sources behind the issue.</p></div><div class="source-list">{source_rows(issue)}</div></div></section>
+    <section class="moodboard ruled-section dark-section" id="inspiration"><div class="section-inner"><div class="section-index"><span>08</span><p>Moodboard fuel</p></div><div class="section-intro reveal"><h2>Look closely.</h2><p>References selected for their typography, image-making, motion, composition or art direction.</p></div><div class="moodboard-grid">{mood_rows(inspiration, base)}</div></div></section>
+    <section class="watchlist ruled-section" id="watchlist"><div class="section-inner"><div class="section-index"><span>09</span><p>What to watch next</p></div><div class="watch-grid reveal"><h2>Signals still taking shape.</h2><ol>{watch_items}</ol></div></div></section>
+    <section class="sources ruled-section" id="source-desk"><div class="section-inner"><div class="section-index"><span>10</span><p>Source desk</p></div><div class="sources-heading reveal"><h2>{total} stories. No repeats.</h2><p>Original reporting and primary sources behind the issue.</p></div><div class="source-list">{source_rows(issue)}</div></div></section>
   </main><footer><a class="wordmark" href="#cover"><span>CSM</span><small>Creative Studio Magazine</small></a><p>{esc(issue.get('date'))} · {esc(issue.get('issue_title'))}</p><a href="{base}archive/index.html">Archive ↗</a></footer><script id="curation-data" type="application/json">{curation_data}</script><script src="{base}script.js"></script><script src="{base}curation.js"></script>
 </body></html>'''
 
@@ -166,13 +179,13 @@ def render_weekly(weekly: dict, issue_date: str, base: str = "../../") -> str:
 
 def update_history(issue: dict, history_path: Path) -> dict:
     history = json.loads(history_path.read_text()) if history_path.exists() else {"issues": []}
-    stories = issue.get("top_stories", []) + issue.get("campaigns", []) + issue.get("inspiration", [])
+    stories = issue.get("top_stories", []) + issue.get("ai_creativity", []) + issue.get("campaigns", []) + issue.get("inspiration", [])
     record = {
         "date": issue["date"],
         "title": issue["issue_title"],
         "fingerprints": [s.get("fingerprint") for s in stories],
         "urls": [s.get("url") for s in stories],
-        "stories": [{key: s.get(key) for key in ("title", "url", "source", "summary", "why", "practical", "fingerprint", "flag")} for s in stories],
+        "stories": [{key: s.get(key) for key in ("title", "url", "source", "summary", "why", "practical", "fingerprint", "flag", "ai_event") if key != "ai_event" or s.get(key)} for s in stories],
     }
     history["issues"] = [row for row in history.get("issues", []) if row.get("date") != issue["date"]]
     history["issues"].append(record)
