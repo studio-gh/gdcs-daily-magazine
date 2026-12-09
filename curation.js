@@ -1,7 +1,8 @@
 (function () {
   'use strict';
   const dataNode = document.getElementById('curation-data');
-  const issue = dataNode ? JSON.parse(dataNode.textContent) : {date: document.querySelector('.cover-meta span')?.textContent.trim() || '', stories: []};
+  let issue = {date: document.querySelector('.cover-meta span')?.textContent.trim() || '', stories: []};
+  try { if (dataNode) issue = JSON.parse(dataNode.textContent) || issue; } catch (_) {}
   const key = 'csm-editorial-library-v1';
   let records = {};
   try { records = JSON.parse(localStorage.getItem(key) || '{}') || {}; } catch (_) {}
@@ -14,24 +15,26 @@
   const normalize = value => {
     try { const u = new URL(value); if (!['http:', 'https:'].includes(u.protocol)) return ''; u.hash = ''; [...u.searchParams.keys()].forEach(k => { if (/^(utm_|fbclid$|gclid$)/i.test(k)) u.searchParams.delete(k); }); return u.href.replace(/\/$/, ''); } catch (_) { return ''; }
   };
-  const stories = new Map((issue.stories || []).map(story => [normalize(story.url), story]).filter(pair => pair[0]));
+  const stories = new Map((Array.isArray(issue.stories) ? issue.stories : []).map(story => [normalize(story.url), story]).filter(pair => pair[0]));
   const escape = value => String(value || '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const storageNotice = 'Stored in this browser on this device. Clearing browser data removes the library.';
-  const drawer = document.createElement('section');
+  const drawer = document.createElement('dialog');
   drawer.className = 'curation-library';
-  drawer.hidden = true;
-  drawer.setAttribute('aria-label', 'Personal library');
-  drawer.innerHTML = '<div class="library-head"><div><p class="story-label">Your personal archive</p><h2>Library.</h2></div><button type="button" class="library-close" aria-label="Close library">×</button></div><p class="library-storage"></p><div class="library-tabs" aria-label="Library views"></div><div class="library-options"><label>Sort <select class="library-sort"><option value="recent">Recently reviewed or saved</option><option value="rating">Highest rated</option><option value="date">Publication date</option><option value="source">Source</option></select></label><label>Source <select class="library-source"></select></label><label>Topic <select class="library-topic"></select></label></div><p class="library-count" aria-live="polite"></p><div class="library-list"></div>';
+  drawer.id = 'personal-library';
+  drawer.setAttribute('aria-labelledby', 'library-title');
+  drawer.innerHTML = '<div class="library-head"><div><p class="story-label">Your personal archive</p><h2 id="library-title">Library.</h2></div><button type="button" class="library-close" aria-label="Close library">×</button></div><p class="library-storage"></p><div class="library-tabs" aria-label="Library views"></div><div class="library-options"><label>Sort <select class="library-sort"><option value="recent">Recently reviewed or saved</option><option value="rating">Highest rated</option><option value="date">Publication date</option><option value="source">Source</option></select></label><label>Source <select class="library-source"></select></label><label>Topic <select class="library-topic"></select></label></div><p class="library-count" aria-live="polite"></p><div class="library-list"></div>';
   drawer.querySelector('.library-options').insertAdjacentHTML('beforeend', '<label>Tag <select class="library-tag"></select></label><label class="library-search-label">Search <input class="library-search" type="search" placeholder="Title, notes or tags"></label>');
   drawer.querySelector('.library-storage').insertAdjacentHTML('afterend', '<div class="library-backup"><button type="button" class="library-export">Export backup</button><label class="library-import-label">Import backup<input class="library-import" type="file" accept="application/json,.json"></label></div>');
   document.body.append(drawer);
   drawer.querySelector('.library-storage').textContent = storageNotice;
   const opener = document.createElement('button');
-  opener.type = 'button'; opener.className = 'library-open'; opener.textContent = 'Library';
+  opener.type = 'button'; opener.className = 'library-open'; opener.textContent = 'Library'; opener.setAttribute('aria-haspopup', 'dialog'); opener.setAttribute('aria-controls', drawer.id);
   const nav = document.querySelector('#issue-nav');
   (nav || document.querySelector('header') || document.body).append(opener);
   if (!nav) opener.classList.add('library-open-floating');
   const notice = document.createElement('div'); notice.className = 'curation-notice'; notice.setAttribute('role', 'status'); document.body.append(notice);
+  const tabs = drawer.querySelector('.library-tabs');
+  tabs.innerHTML = ['All','Approved','Rejected','Rated','Saved'].map(name => '<button type="button" data-filter="'+name+'">'+name+'</button>').join('');
   let noticeTimer;
   function announce(message) { notice.textContent = message; notice.classList.add('visible'); clearTimeout(noticeTimer); noticeTimer = setTimeout(() => notice.classList.remove('visible'), 2200); }
   function persist(id, patch, story, message) {
@@ -83,20 +86,56 @@
   }
   function renderLibrary() {
     const all = Object.entries(records);
-    drawer.querySelector('.library-tabs').innerHTML = ['All','Approved','Rejected','Rated','Saved'].map(name => '<button type="button" data-filter="'+name+'" aria-pressed="'+(filter === name)+'">'+name+'</button>').join('');
+    tabs.querySelectorAll('button').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.filter === filter)));
     optionList('.library-source', all.map(([, r]) => r.item?.source), source, 'sources');
     optionList('.library-topic', all.map(([, r]) => r.item?.beat), topic, 'topics');
     optionList('.library-tag', all.flatMap(([, r]) => Array.isArray(r.tags) ? r.tags : []), tag, 'tags');
     let list = all.filter(([,r]) => (filter === 'All' || filter === 'Approved' && r.status === 'approved' || filter === 'Rejected' && r.status === 'rejected' || filter === 'Rated' && r.status === 'approved' && r.rating || filter === 'Saved' && r.saved && r.status !== 'rejected') && (!source || r.item?.source === source) && (!topic || r.item?.beat === topic) && (!tag || (r.tags || []).includes(tag)) && (!query || [r.item?.title, r.item?.source, r.item?.summary, r.notes, ...(r.tags || [])].some(v => String(v || '').toLowerCase().includes(query))));
     list.sort((a,b) => sort === 'rating' ? (b[1].rating || 0) - (a[1].rating || 0) || (b[1].updatedAt || '').localeCompare(a[1].updatedAt || '') : sort === 'date' ? (b[1].item?.published || b[1].item?.published_at || b[1].item?.editionDate || '').localeCompare(a[1].item?.published || a[1].item?.published_at || a[1].item?.editionDate || '') : sort === 'source' ? (a[1].item?.source || '').localeCompare(b[1].item?.source || '') : (b[1].updatedAt || '').localeCompare(a[1].updatedAt || ''));
     drawer.querySelector('.library-count').textContent = list.length + (list.length === 1 ? ' article' : ' articles');
-    const container = drawer.querySelector('.library-list'); container.replaceChildren();
-    if (!list.length) { container.innerHTML = '<p class="library-empty">No articles in this view yet.</p>'; return; }
-    list.forEach(([id, r]) => { const item = r.item || {}; const row = document.createElement('article'); row.className = 'library-item'; row.innerHTML = '<p class="story-label">'+escape(item.source || 'Source')+' · '+escape(item.beat || 'Editorial')+' · '+escape(item.published || item.published_at || item.editionDate || '')+'</p><h3><a target="_blank" rel="noopener noreferrer" href="'+escape(id)+'">'+escape(item.title || 'Untitled')+' ↗</a></h3><p>'+escape(item.summary || item.why || '')+'</p><small>'+escape(r.status || (r.saved ? 'Saved' : ''))+(r.saved && r.status ? ' · Saved' : '')+' · Updated '+escape((r.updatedAt || '').slice(0,10))+'</small>'; row.append(controls(id, item)); const form = document.createElement('form'); form.className = 'library-annotation'; form.innerHTML = '<details><summary>Notes &amp; tags'+(r.notes || (r.tags || []).length ? ' · Edited' : '')+'</summary><label>Notes<textarea name="notes" rows="3" maxlength="4000">'+escape(r.notes || '')+'</textarea></label><label>Tags <span>(comma-separated)</span><input name="tags" maxlength="500" value="'+escape((r.tags || []).join(', '))+'"></label><button type="submit">Save notes</button></details>'; form.addEventListener('submit', e => { e.preventDefault(); const tags = [...new Set(form.elements.tags.value.split(',').map(t => t.trim()).filter(Boolean))].slice(0, 30); persist(id, {notes: form.elements.notes.value.trim(), tags}, item, 'Notes and tags saved'); }); row.append(form); container.append(row); });
+    const container = drawer.querySelector('.library-list');
+    const focused = document.activeElement;
+    const activeRow = focused?.closest('.library-item');
+    let restored = false;
+    container.replaceChildren();
+    if (!list.length) container.innerHTML = '<p class="library-empty">No articles in this view yet.</p>';
+    list.forEach(([id, r]) => { const item = r.item || {}; const row = document.createElement('article'); row.className = 'library-item'; row.dataset.articleId = id; row.innerHTML = '<p class="story-label">'+escape(item.source || 'Source')+' · '+escape(item.beat || 'Editorial')+' · '+escape(item.published || item.published_at || item.editionDate || '')+'</p><h3><a target="_blank" rel="noopener noreferrer" href="'+escape(id)+'">'+escape(item.title || 'Untitled')+' ↗</a></h3><p>'+escape(item.summary || item.why || '')+'</p><small>'+escape(r.status || (r.saved ? 'Saved' : ''))+(r.saved && r.status ? ' · Saved' : '')+' · Updated '+escape((r.updatedAt || '').slice(0,10))+'</small>'; row.append(controls(id, item)); const form = document.createElement('form'); form.className = 'library-annotation'; form.innerHTML = '<details><summary>Notes &amp; tags'+(r.notes || (r.tags || []).length ? ' · Edited' : '')+'</summary><label>Notes<textarea name="notes" rows="3" maxlength="4000">'+escape(r.notes || '')+'</textarea></label><label>Tags <span>(comma-separated)</span><input name="tags" maxlength="500" value="'+escape((r.tags || []).join(', '))+'"></label><button type="submit">Save notes</button></details>'; form.addEventListener('submit', e => { e.preventDefault(); const tags = [...new Set(form.elements.tags.value.split(',').map(t => t.trim()).filter(Boolean))].slice(0, 30); persist(id, {notes: form.elements.notes.value.trim(), tags}, item, 'Notes and tags saved'); }); row.append(form); container.append(row);
+      if (activeRow?.dataset.articleId === id) {
+        const details = row.querySelector('details');
+        details.open = Boolean(activeRow.querySelector('details')?.open);
+        const target = matchingControl(row, focused) || (focused.name && form.elements.namedItem(focused.name)) ||
+          (focused.type === 'submit' && form.querySelector('button')) ||
+          (focused.tagName === 'A' && row.querySelector('h3 a')) || details.querySelector('summary');
+        if (target && !target.disabled) { target.focus({preventScroll: true}); restored = true; }
+      }
+    });
+    if (activeRow && !restored) tabs.querySelector('[aria-pressed="true"]')?.focus({preventScroll: true});
   }
-  function refresh() { slots.forEach(({slot,id,story}) => slot.replaceChildren(controls(id, story))); renderLibrary(); }
-  opener.addEventListener('click', () => { drawer.hidden = false; renderLibrary(); drawer.querySelector('.library-close').focus(); });
-  drawer.querySelector('.library-close').addEventListener('click', () => { drawer.hidden = true; opener.focus(); });
+  function matchingControl(parent, focused) {
+    if (focused?.dataset.action) return parent.querySelector('[data-action="'+focused.dataset.action+'"]');
+    if (focused?.dataset.rating) return parent.querySelector('[data-rating="'+focused.dataset.rating+'"]');
+    return null;
+  }
+  function refresh() {
+    const focused = document.activeElement;
+    slots.forEach(({slot,id,story}) => {
+      const restoreFocus = slot.contains(focused);
+      slot.replaceChildren(controls(id, story));
+      if (restoreFocus) {
+        const target = matchingControl(slot, focused);
+        (target && !target.disabled ? target : slot.querySelector('button'))?.focus({preventScroll: true});
+      }
+    });
+    renderLibrary();
+  }
+  opener.addEventListener('click', () => {
+    renderLibrary();
+    drawer.append(notice);
+    drawer.showModal();
+    drawer.querySelector('.library-close').focus();
+  });
+  drawer.querySelector('.library-close').addEventListener('click', () => drawer.close());
+  drawer.addEventListener('close', () => { document.body.append(notice); opener.focus({preventScroll: true}); });
   drawer.addEventListener('click', e => { if (e.target.dataset.filter) { filter = e.target.dataset.filter; renderLibrary(); } });
   drawer.querySelector('.library-sort').addEventListener('change', e => { sort = e.target.value; renderLibrary(); });
   drawer.querySelector('.library-source').addEventListener('change', e => { source = e.target.value; renderLibrary(); });
@@ -120,7 +159,6 @@
     } catch (error) { announce('Import failed: '+(error.message || 'invalid backup')); }
     e.target.value = '';
   });
-  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !drawer.hidden) { drawer.hidden = true; opener.focus(); } });
   window.addEventListener('storage', e => { if (e.key === key) { try { records = JSON.parse(e.newValue || '{}'); refresh(); } catch (_) {} } });
   refresh();
 }());
