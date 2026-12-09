@@ -11396,7 +11396,7 @@
       "title": "The Daily Edit",
       "fingerprints": [
         "creative-boom-how-saint-urbain-made-a-logo-for-a-food-brand-by-pouring-chilli-oil-on-2026-12-08",
-        "canva-canva-s-new-ai-agent-can-design-across-its-entire-platform-2026-12-08",
+        "creative-bloq-pixar-s-renderman-28-brings-toy-story-5-rendering-to-vfx-pipelines-2026-12-08",
         "creative-bloq-the-new-york-times-is-suing-elon-musk-s-spacexsi-2026-12-08",
         "the-verge-a-data-center-trade-group-set-new-standards-for-companies-2026-12-08",
         "bp-o-auge-s-new-identity-for-smash-burger-chain-burgez-is-brash-bro-ish-a-2026-12-08",
@@ -11406,7 +11406,6 @@
         "creative-bloq-last-year-s-most-viral-christmas-advert-is-back-with-a-heartwarming-se-2026-12-08",
         "bp-o-what-s-new-on-bp-o-studios-guides-typefaces-and-more-2026-12-08",
         "creative-boom-from-libyan-stamps-to-the-language-of-home-inside-the-archive-driven-2026-12-08",
-        "print-magazine-the-daily-heller-glenn-bray-s-raw-culture-photographed-and-organized-2026-12-08",
         "creative-boom-bug-funerals-anime-eyes-and-traditional-korean-paper-step-inside-hye-2026-12-08",
         "creative-boom-jack-emery-has-turned-his-portfolio-into-a-playable-gta-inspired-city-2026-12-08",
         "creative-boom-the-50-fonts-that-will-shape-design-in-2027-2026-12-08",
@@ -11414,11 +11413,12 @@
         "creative-boom-meet-benjamin-phillips-the-illustrator-behind-a-carnegie-shortlisted-2026-12-08",
         "creative-boom-aardman-s-christmas-idents-are-the-highlight-of-the-bbc-s-festive-sche-2026-12-08",
         "creative-bloq-everyone-s-laughing-at-the-new-name-for-airfrance-klm-2026-12-08",
-        "print-magazine-what-matters-to-teri-bradi-2026-12-08"
+        "canva-canva-unveils-breakthrough-new-ai-assistant-but-can-it-turn-the-co-2026-12-08",
+        "creative-bloq-this-dual-screen-e-ink-tablet-could-have-been-a-game-changer-2026-12-08"
       ],
       "urls": [
         "https://www.creativeboom.com/news/how-saint-urbain-made-a-logo-by-pouring-chilli-oil-onto-a-desk",
-        "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+        "https://www.creativebloq.com/news/pixars-renderman-28-brings-toy-story-5-rendering-to-vfx-pipelines",
         "https://www.creativebloq.com/news/the-new-york-times-is-suing-elon-musks-spacexsi",
         "https://www.theverge.com/news/1052007/data-center-coalition-standards",
         "https://bpando.org/2026/12/08/auge-smash-burger-burgez-brand-identity",
@@ -11428,7 +11428,6 @@
         "https://www.creativebloq.com/news/last-years-most-viral-christmas-advert-is-back-with-a-heart-warming-sequel",
         "https://bpando.org/2026/12/07/whats-new-on-bpo-studios-guides-typefaces-and-more",
         "https://www.creativeboom.com/inspiration/from-libyan-stamps-to-the-language-of-home-inside-the-archive-driven-graphic-design-of-bushra-mettawa",
-        "https://www.printmag.com/daily-heller/the-daily-heller-glenn-bray",
         "https://www.creativeboom.com/inspiration/bug-funerals-anime-eyes-and-traditional-korean-paper-step-inside-hyeon-os-tender-painted-worlds",
         "https://www.creativeboom.com/inspiration/jack-emery-has-turned-his-portfolio-into-a-playable-gta-inspired-city",
         "https://www.creativeboom.com/inspiration/top-50-fonts-in-2027",
@@ -11436,7 +11435,8 @@
         "https://www.creativeboom.com/inspiration/meet-benjamin-phillips-the-illustrator-behind-a-carnegie-shortlisted-graphic-novel-and-a-man-with-very-long-legs",
         "https://www.creativeboom.com/news/aardmans-christmas-idents-are-the-highlight-of-the-bbcs-festive-schedule",
         "https://www.creativebloq.com/news/nobody-noticed-the-new-airfrance-klm-logos-clever-hidden-meaning",
-        "https://www.printmag.com/what-matters/what-matters"
+        "https://www.creativebloq.com/news/canva-unveils-breakthrough-new-ai-assistant-but-can-it-turn-the-company-around-after-a-profoundly-difficult-year",
+        "https://www.creativebloq.com/reviews/this-dual-screen-e-ink-tablet-could-have-been-a-game-changer"
       ],
       "stories": [
         {
@@ -11450,13 +11450,13 @@
           "flag": "Feature candidate"
         },
         {
-          "title": "Canva’s new AI agent can design across its entire platform",
-          "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-          "source": "The Verge",
-          "summary": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more, and it lets you […]",
+          "title": "Pixar's RenderMan 28 brings Toy Story 5 rendering to VFX pipelines",
+          "url": "https://www.creativebloq.com/news/pixars-renderman-28-brings-toy-story-5-rendering-to-vfx-pipelines",
+          "source": "Creative Bloq",
+          "summary": "We already rate Pixar's RenderMan as the best rendering software for animation. Used in the Disney-owned studio's own movies, and free for non-commercial use, it offers state of the art rendering tech and, since last year hybrid CPU and GPU rendering. Today, the software just got faster and more powerful with the release of RenderMan 28, which upgrades XPU and makes it more practical as a complete solution for featur",
           "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
           "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-          "fingerprint": "canva-canva-s-new-ai-agent-can-design-across-its-entire-platform-2026-12-08",
+          "fingerprint": "creative-bloq-pixar-s-renderman-28-brings-toy-story-5-rendering-to-vfx-pipelines-2026-12-08",
           "flag": "Feature candidate"
         },
         {
@@ -11550,16 +11550,6 @@
           "flag": "Feature candidate"
         },
         {
-          "title": "The Daily Heller: Glenn Bray’s Raw Culture, Photographed and Organized",
-          "url": "https://www.printmag.com/daily-heller/the-daily-heller-glenn-bray",
-          "source": "PRINT Magazine",
-          "summary": "For over 50 years, Glenn Bray has been shining a spotlight on some of the most outrageous, powerful and subversive artists. The post The Daily Heller: Glenn Bray’s Raw Culture, Photographed and Organized appeared first on PRINT Magazine .",
-          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
-          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-          "fingerprint": "print-magazine-the-daily-heller-glenn-bray-s-raw-culture-photographed-and-organized-2026-12-08",
-          "flag": "Design-ops lesson"
-        },
-        {
           "title": "Bug funerals, anime eyes and traditional Korean paper: step inside Hyeon O’s tender painted worlds",
           "url": "https://www.creativeboom.com/inspiration/bug-funerals-anime-eyes-and-traditional-korean-paper-step-inside-hyeon-os-tender-painted-worlds",
           "source": "Creative Boom",
@@ -11587,7 +11577,7 @@
           "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
           "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
           "fingerprint": "creative-boom-the-50-fonts-that-will-shape-design-in-2027-2026-12-08",
-          "flag": "Moodboard fuel"
+          "flag": "Design-ops lesson"
         },
         {
           "title": "When we asked creative leaders for their 2027 predictions, they all came up with the same answer",
@@ -11630,13 +11620,23 @@
           "flag": "Moodboard fuel"
         },
         {
-          "title": "What Matters to Teri Bradi",
-          "url": "https://www.printmag.com/what-matters/what-matters",
-          "source": "PRINT Magazine",
-          "summary": "Dagger agency president Teri Brady on thirty seconds of casino heroism, My Girl, caviar, and lady peas in this week's iteration of What Matters. The post What Matters to Teri Bradi appeared first on PRINT Magazine .",
+          "title": "Canva unveils 'breakthrough' new AI assistant – but can it turn the company around after a 'profoundly difficult' year?",
+          "url": "https://www.creativebloq.com/news/canva-unveils-breakthrough-new-ai-assistant-but-can-it-turn-the-company-around-after-a-profoundly-difficult-year",
+          "source": "Creative Bloq",
+          "summary": "It's been a challenging year for Canva, with the design software laying off 22% of its workforce last month after \"the hardest moment in [its] thirteen-year history.\" Many have speculated about the future of the company over the last few weeks, and now Canva itself has revealed its own vision: more AI. Canva today revealed Cora, its \"next-generation creative partner built on a breakthrough in how AI understands, crea",
           "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
           "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-          "fingerprint": "print-magazine-what-matters-to-teri-bradi-2026-12-08",
+          "fingerprint": "canva-canva-unveils-breakthrough-new-ai-assistant-but-can-it-turn-the-co-2026-12-08",
+          "flag": "Moodboard fuel"
+        },
+        {
+          "title": "This dual-screen e-ink tablet could have been a game-changer",
+          "url": "https://www.creativebloq.com/reviews/this-dual-screen-e-ink-tablet-could-have-been-a-game-changer",
+          "source": "Creative Bloq",
+          "summary": "E-ink tablets have come a long way in the past few years, and our guide to the best e-ink readers for creatives is now full of devices that read beautifully, write convincingly and run Android apps without complaint. Most of them share one limitation, though: a single screen. So you're either reading or writing, rarely both at once. The InkLeaf sets out to fix that. It's the debut product from InkLeaf, a start-up led",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-this-dual-screen-e-ink-tablet-could-have-been-a-game-changer-2026-12-08",
           "flag": "Moodboard fuel"
         }
       ]
