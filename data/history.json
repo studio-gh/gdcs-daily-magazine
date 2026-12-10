@@ -11967,6 +11967,333 @@
           "flag": "Moodboard fuel"
         }
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "title": "The Daily Edit",
+      "fingerprints": [
+        "creative-boom-new-york-philharmonic-swaps-its-tilted-monogram-for-a-brand-that-belon-2026-12-10",
+        "creative-boom-what-happens-when-you-put-the-shining-in-the-world-of-virtual-insanity-2026-12-10",
+        "creative-bloq-the-new-york-philharmonic-identity-ain-t-no-stuffy-orchestra-rebrand-2026-12-10",
+        "openai-openai-says-chatgpt-has-new-interventions-for-conversations-involving-2026-12-10",
+        "creative-boom-colourful-new-exhibition-explores-the-lesser-known-side-of-tove-jansso-2026-12-10",
+        "creative-bloq-quote-of-the-day-by-frank-miller-the-creator-in-charge-of-his-creati-2026-12-10",
+        "creative-bloq-people-need-people-more-than-ever-how-reddit-s-enduring-brand-is-sh-2026-12-10",
+        "product-hunt-e-roe-website-check-up-2026-12-10",
+        "creative-boom-schwartz-swaps-the-fairytale-gingerbread-house-for-a-very-british-stre-2026-12-10",
+        "creative-bloq-pixar-s-renderman-28-brings-toy-story-5-rendering-to-vfx-pipelines-2026-12-10",
+        "creative-bloq-the-new-york-times-is-suing-elon-musk-s-spacexsi-2026-12-10",
+        "creative-boom-why-are-people-shaping-their-beards-like-the-heinz-logo-2026-12-10",
+        "creative-boom-from-libyan-stamps-to-the-language-of-home-inside-the-archive-driven-2026-12-10",
+        "print-magazine-the-daily-heller-glenn-bray-s-raw-culture-photographed-and-organized-2026-12-10",
+        "canva-canva-s-new-cora-ai-turns-single-prompts-into-editable-campaigns-acros-2026-12-10",
+        "canva-canva-launches-cora-ai-after-earlier-tool-struggled-with-costs-and-out-2026-12-10",
+        "google-gemini-blog-introducing-nano-banana-3-and-a-fresh-new-image-experience-in-gemini-2026-12-10",
+        "meta-newsroom-meet-muse-your-personal-ai-agent-now-in-the-eu-2026-12-10",
+        "dezeen-meta-s-muse-charm-goes-on-sale-as-design-team-seeks-to-build-trust-in-2026-12-10",
+        "creative-bloq-when-brands-catfish-consumers-everyone-loses-2026-12-10",
+        "creative-boom-bug-funerals-anime-eyes-and-traditional-korean-paper-step-inside-hye-2026-12-10",
+        "creative-boom-jack-emery-has-turned-his-portfolio-into-a-playable-gta-inspired-city-2026-12-10",
+        "print-magazine-the-daily-heller-when-is-it-time-to-retire-2026-12-10",
+        "print-magazine-what-matters-to-teri-bradi-2026-12-10",
+        "creative-bloq-from-a-cuddly-pikachu-tree-to-soft-winter-blankets-the-pok-mon-center-2026-12-10",
+        "creative-bloq-5-stocking-fillers-under-30-that-creatives-will-appreciate-2026-12-10"
+      ],
+      "urls": [
+        "https://www.creativeboom.com/news/new-york-philharmonic-swaps-its-tilted-monogram-for-a-brand-that-belongs-to-the-street",
+        "https://www.creativeboom.com/inspiration/what-happens-when-you-put-the-shining-in-the-world-of-virtual-insanity-lisett-ledons-illustrations-might-have-some-answers",
+        "https://www.creativebloq.com/news/the-new-york-philharmonic-identity-aint-no-stuffy-orchestra-rebrand",
+        "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+        "https://www.creativeboom.com/news/colourful-new-exhibition-explores-the-lesser-known-side-of-tove-jansson",
+        "https://www.creativebloq.com/news/quote-of-the-day-by-frank-miller-the-creator-in-charge-of-his-creation-its-better-for-me-and-its-better-for-you",
+        "https://www.creativebloq.com/features/people-need-people-more-than-ever-how-reddits-enduring-brand-is-shaped-by-community",
+        "https://www.producthunt.com/products/e-roe-website-check-up",
+        "https://www.creativeboom.com/news/schwartz-swaps-the-fairytale-gingerbread-house-for-a-very-british-street",
+        "https://www.creativebloq.com/news/pixars-renderman-28-brings-toy-story-5-rendering-to-vfx-pipelines",
+        "https://www.creativebloq.com/news/the-new-york-times-is-suing-elon-musks-spacexsi",
+        "https://www.creativeboom.com/news/why-are-brazilians-wearing-beards-inspired-by-the-heinz-logo",
+        "https://www.creativeboom.com/inspiration/from-libyan-stamps-to-the-language-of-home-inside-the-archive-driven-graphic-design-of-bushra-mettawa",
+        "https://www.printmag.com/daily-heller/the-daily-heller-glenn-bray",
+        "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1MU2R1MzlCOWJiNWx3eFJ6eFloVzJxT3VMVEtzRVQ0NUk4bEplN0V0UlZtOG10dk5NYXlKWkFva1Y2V05ldldUY21fWW1VWGlJd1hDZA?oc=5",
+        "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSW43RENRSjZqcDRNdG9QQ3ZtMDZlN2psVlZHQU54NGx3bEhQU3I3TzNOaFE4UmZHclNIc01ZMlVWN1NNM0pBWTlzdXdpWE1ieFZVWXpqbU1EODJlNGJfTmdOTzFXWlNpYUJhbUlBUUMzSXowaW1QcjladTd0dEg3NkdobnRpVjhBTGpOX1FLMDNaaExEQk85TVplMHVycExWZWxtT0d1MlpEZW9lbEpNcFNrdW9qSkZwMWFISTZFemFYN3A0bmhzdjVNazNqLWtRY0VYVWxOSWZNX1BDNWlBSS1nUWEwQnBPSWN30gHwAUFVX3lxTE5WNlZxcGkwMHZjQi1WX3hpam83RUVxLTMxVnJzUGdYX3NIWHlLbWI0bEwtdkVQeEI0c0FBMFZxTXo3c1JoYVVwNGt3clp4MC0wRkExekhKdkRQS3M4T0Qyc3BSR1pzODVvSGJ1eTEtbGIwNDlXZ1hiN3EzbFVnaUpHRU1JSU1la0UtY3BjNWM4Ym4tSDNiZHhDcWZ1eXBlNnNhb2wxd18tV2NMdXVidUczSFo5ZzFGQ1Y4ck1pOExCb2E3dHhGWnVGcGdmV0lHdUxRWE9DUzgzUUVMbXlJOWl5ZjJ6ZXBTU0tFZjUzVm5zQw?oc=5",
+        "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app",
+        "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu",
+        "https://www.dezeen.com/2026/12/07/metas-muse-charm-design-team-interview",
+        "https://www.creativebloq.com/advice/when-brands-catfish-consumers-everyone-loses",
+        "https://www.creativeboom.com/inspiration/bug-funerals-anime-eyes-and-traditional-korean-paper-step-inside-hyeon-os-tender-painted-worlds",
+        "https://www.creativeboom.com/inspiration/jack-emery-has-turned-his-portfolio-into-a-playable-gta-inspired-city",
+        "https://www.printmag.com/daily-heller/the-daily-heller-is-time-to-retire-part-one",
+        "https://www.printmag.com/what-matters/what-matters",
+        "https://www.creativebloq.com/deals/from-a-cuddly-pikachu-tree-to-soft-winter-blankets-the-pokemon-center-holiday-collection-is-too-cute",
+        "https://www.creativebloq.com/deals/5-stocking-fillers-under-usd30-that-creatives-will-actually-appreciate"
+      ],
+      "stories": [
+        {
+          "title": "New York Philharmonic swaps its tilted monogram for a brand that belongs to the street",
+          "url": "https://www.creativeboom.com/news/new-york-philharmonic-swaps-its-tilted-monogram-for-a-brand-that-belongs-to-the-street",
+          "source": "Creative Boom",
+          "summary": "JKR’s rebrand for the orchestra puts it in the context of the city it serves. Orchestras don’t usually announce themselves with a pigeon playing the harp. But that’s one of the first things you’ll mee...",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-boom-new-york-philharmonic-swaps-its-tilted-monogram-for-a-brand-that-belon-2026-12-10",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "What happens when you put The Shining in the world of Virtual Insanity? Lisett Ledón’s illustrations might have some answers",
+          "url": "https://www.creativeboom.com/inspiration/what-happens-when-you-put-the-shining-in-the-world-of-virtual-insanity-lisett-ledons-illustrations-might-have-some-answers",
+          "source": "Creative Boom",
+          "summary": "Working in collage, illustration and motion, the Cuban-born creative brings unlikely characters and visual worlds together. A horse trots along, its rider sitting calmly in the saddle. Then, with a li...",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-boom-what-happens-when-you-put-the-shining-in-the-world-of-virtual-insanity-2026-12-10",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "The New York Philharmonic identity ain’t no stuffy orchestra rebrand",
+          "url": "https://www.creativebloq.com/news/the-new-york-philharmonic-identity-aint-no-stuffy-orchestra-rebrand",
+          "source": "Creative Bloq",
+          "summary": "The New York Philharmonic has entered a new chapter under Gustavo Dudamel, and it's launched a fresh identity to celebrate. With the iconic city and its people at the core of the brand, the Philharmonic’s new look distils community, proving the orchestra well and truly belongs to New York. There's no formula for creating one of the best rebrands , but The New York Philharmonic's identity is a prime example of contemp",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-the-new-york-philharmonic-identity-ain-t-no-stuffy-orchestra-rebrand-2026-12-10",
+          "flag": "Client reference"
+        },
+        {
+          "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+          "source": "The Verge",
+          "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The […]",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "openai-openai-says-chatgpt-has-new-interventions-for-conversations-involving-2026-12-10",
+          "flag": "Tool test"
+        },
+        {
+          "title": "Colourful new exhibition explores the lesser-known side of Tove Jansson",
+          "url": "https://www.creativeboom.com/news/colourful-new-exhibition-explores-the-lesser-known-side-of-tove-jansson",
+          "source": "Creative Boom",
+          "summary": "London-based organisation Assemble has designed a stunning new exhibition for the Quentin Blake Centre for Illustration. If Tove Jansson is known for one thing, it’s the Moomins. The troll-like charac...",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-boom-colourful-new-exhibition-explores-the-lesser-known-side-of-tove-jansso-2026-12-10",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "Quote of the Day by Frank Miller: \"The creator in charge of his creation...\"",
+          "url": "https://www.creativebloq.com/news/quote-of-the-day-by-frank-miller-the-creator-in-charge-of-his-creation-its-better-for-me-and-its-better-for-you",
+          "source": "Creative Bloq",
+          "summary": "The influence of Frank Miller is hard to overstate. From the the kinetic energy of Daredevil to his gritty reinvention of Batman in Dark Knight Returns, the stark noir contrasts of Sin City and the rich wide-format epic of 300, Miller's work helped redefine what comic-book art could look like and what stories it could tell. Miller, who died on Sunday 6 December aged 69, will be remembered not only as one of the great",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-quote-of-the-day-by-frank-miller-the-creator-in-charge-of-his-creati-2026-12-10",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "“People need people more than ever”: how Reddit’s enduring brand is shaped by community",
+          "url": "https://www.creativebloq.com/features/people-need-people-more-than-ever-how-reddits-enduring-brand-is-shaped-by-community",
+          "source": "Creative Bloq",
+          "summary": "Since its debut in 2005, Reddit has developed into the epicentre of the internet. A hub for online communities spanning everyday DIY advice to niche internet subcultures, its influence on the digital world has been nothing short of monumental. From its continued mission to serve its communities to its full-scale contemporary rebrand back in 2024, Reddit has successfully grown with the online world. But with a communi",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-people-need-people-more-than-ever-how-reddit-s-enduring-brand-is-sh-2026-12-10",
+          "flag": "Client reference"
+        },
+        {
+          "title": "E-ROE Website Check-up",
+          "url": "https://www.producthunt.com/products/e-roe-website-check-up",
+          "source": "Product Hunt",
+          "summary": "Seven HTML checks before you publish a webpage Discussion | Link",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "product-hunt-e-roe-website-check-up-2026-12-10",
+          "flag": "Tool test"
+        },
+        {
+          "title": "Schwartz swaps the fairytale gingerbread house for a very British street",
+          "url": "https://www.creativeboom.com/news/schwartz-swaps-the-fairytale-gingerbread-house-for-a-very-british-street",
+          "source": "Creative Boom",
+          "summary": "Food artist Michelle Wibowo spent three weeks baking terraces, semis, bungalows and flats for Schwartz’s Gingerbread Britain campaign. Over the last 12 months, it feels like I’ve written about one sub...",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-boom-schwartz-swaps-the-fairytale-gingerbread-house-for-a-very-british-stre-2026-12-10",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "Pixar's RenderMan 28 brings Toy Story 5 rendering to VFX pipelines",
+          "url": "https://www.creativebloq.com/news/pixars-renderman-28-brings-toy-story-5-rendering-to-vfx-pipelines",
+          "source": "Creative Bloq",
+          "summary": "We already rate Pixar's RenderMan as the best rendering software for animation. Used in the Disney-owned studio's own movies, and free for non-commercial use, it offers state of the art rendering tech and, since last year hybrid CPU and GPU rendering. Today, the software just got faster and more powerful with the release of RenderMan 28, which upgrades XPU and makes it more practical as a complete solution for featur",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-pixar-s-renderman-28-brings-toy-story-5-rendering-to-vfx-pipelines-2026-12-10",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "The New York Times is suing Elon Musk's SpaceXSI",
+          "url": "https://www.creativebloq.com/news/the-new-york-times-is-suing-elon-musks-spacexsi",
+          "source": "Creative Bloq",
+          "summary": "SpaceXAI – now SpaceXSI (SpaceX Super Intelligence) following Donald Trump's rebranding efforts – is facing legal action from The New York Times in what could be an important test case for how copyright law applies to AI training. The New York Times, which recently banned freelance photographers from using Photoshop 2027 over generative AI concerns, claims that Elon Musk's space exploration-turned-⁠artificial intelli",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-the-new-york-times-is-suing-elon-musk-s-spacexsi-2026-12-10",
+          "flag": "Client reference"
+        },
+        {
+          "title": "Why are people shaping their beards like the Heinz logo?",
+          "url": "https://www.creativeboom.com/news/why-are-brazilians-wearing-beards-inspired-by-the-heinz-logo",
+          "source": "Creative Boom",
+          "summary": "Africa Creative’s Heinz Trim campaign in Brazil encourages burger fans to shave their facial hair in a specific way. I grew a beard once, in my twenties. Not only did I look less like a hipster and mo...",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-boom-why-are-people-shaping-their-beards-like-the-heinz-logo-2026-12-10",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "From Libyan stamps to the language of home: inside the archive-driven graphic design of Bushra Mettawa",
+          "url": "https://www.creativeboom.com/inspiration/from-libyan-stamps-to-the-language-of-home-inside-the-archive-driven-graphic-design-of-bushra-mettawa",
+          "source": "Creative Boom",
+          "summary": "The Libyan designer explores the ties between language, identity and belonging through embroidered tapestries, sound installations and a growing archive of postage stamps. When Libyan graphic designer...",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-boom-from-libyan-stamps-to-the-language-of-home-inside-the-archive-driven-2026-12-10",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "The Daily Heller: Glenn Bray’s Raw Culture, Photographed and Organized",
+          "url": "https://www.printmag.com/daily-heller/the-daily-heller-glenn-bray",
+          "source": "PRINT Magazine",
+          "summary": "For over 50 years, Glenn Bray has been shining a spotlight on some of the most outrageous, powerful and subversive artists. The post The Daily Heller: Glenn Bray’s Raw Culture, Photographed and Organized appeared first on PRINT Magazine .",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "print-magazine-the-daily-heller-glenn-bray-s-raw-culture-photographed-and-organized-2026-12-10",
+          "flag": "Design-ops lesson"
+        },
+        {
+          "title": "Canva’s New Cora AI Turns Single Prompts Into Editable Campaigns Across Every Format - BitPinas",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1MU2R1MzlCOWJiNWx3eFJ6eFloVzJxT3VMVEtzRVQ0NUk4bEplN0V0UlZtOG10dk5NYXlKWkFva1Y2V05ldldUY21fWW1VWGlJd1hDZA?oc=5",
+          "source": "BitPinas",
+          "summary": "Canva’s New Cora AI Turns Single Prompts Into Editable Campaigns Across Every Format BitPinas",
+          "why": "Judge this change against a specific creative task, not the launch demo.",
+          "practical": "Try one non-sensitive brief and check what stays editable and what still needs manual cleanup.",
+          "fingerprint": "canva-canva-s-new-cora-ai-turns-single-prompts-into-editable-campaigns-acros-2026-12-10",
+          "flag": "Creative AI update",
+          "ai_event": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1MU2R1MzlCOWJiNWx3eFJ6eFloVzJxT3VMVEtzRVQ0NUk4bEplN0V0UlZtOG10dk5NYXlKWkFva1Y2V05ldldUY21fWW1VWGlJd1hDZA?oc=5"
+        },
+        {
+          "title": "Canva launches Cora AI after earlier tool struggled with costs and output quality - ET Enterprise AI",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSW43RENRSjZqcDRNdG9QQ3ZtMDZlN2psVlZHQU54NGx3bEhQU3I3TzNOaFE4UmZHclNIc01ZMlVWN1NNM0pBWTlzdXdpWE1ieFZVWXpqbU1EODJlNGJfTmdOTzFXWlNpYUJhbUlBUUMzSXowaW1QcjladTd0dEg3NkdobnRpVjhBTGpOX1FLMDNaaExEQk85TVplMHVycExWZWxtT0d1MlpEZW9lbEpNcFNrdW9qSkZwMWFISTZFemFYN3A0bmhzdjVNazNqLWtRY0VYVWxOSWZNX1BDNWlBSS1nUWEwQnBPSWN30gHwAUFVX3lxTE5WNlZxcGkwMHZjQi1WX3hpam83RUVxLTMxVnJzUGdYX3NIWHlLbWI0bEwtdkVQeEI0c0FBMFZxTXo3c1JoYVVwNGt3clp4MC0wRkExekhKdkRQS3M4T0Qyc3BSR1pzODVvSGJ1eTEtbGIwNDlXZ1hiN3EzbFVnaUpHRU1JSU1la0UtY3BjNWM4Ym4tSDNiZHhDcWZ1eXBlNnNhb2wxd18tV2NMdXVidUczSFo5ZzFGQ1Y4ck1pOExCb2E3dHhGWnVGcGdmV0lHdUxRWE9DUzgzUUVMbXlJOWl5ZjJ6ZXBTU0tFZjUzVm5zQw?oc=5",
+          "source": "ET Enterprise AI",
+          "summary": "Canva launches Cora AI after earlier tool struggled with costs and output quality ET Enterprise AI",
+          "why": "Judge this change against a specific creative task, not the launch demo.",
+          "practical": "Try one non-sensitive brief and check what stays editable and what still needs manual cleanup.",
+          "fingerprint": "canva-canva-launches-cora-ai-after-earlier-tool-struggled-with-costs-and-out-2026-12-10",
+          "flag": "Creative AI update",
+          "ai_event": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSW43RENRSjZqcDRNdG9QQ3ZtMDZlN2psVlZHQU54NGx3bEhQU3I3TzNOaFE4UmZHclNIc01ZMlVWN1NNM0pBWTlzdXdpWE1ieFZVWXpqbU1EODJlNGJfTmdOTzFXWlNpYUJhbUlBUUMzSXowaW1QcjladTd0dEg3NkdobnRpVjhBTGpOX1FLMDNaaExEQk85TVplMHVycExWZWxtT0d1MlpEZW9lbEpNcFNrdW9qSkZwMWFISTZFemFYN3A0bmhzdjVNazNqLWtRY0VYVWxOSWZNX1BDNWlBSS1nUWEwQnBPSWN30gHwAUFVX3lxTE5WNlZxcGkwMHZjQi1WX3hpam83RUVxLTMxVnJzUGdYX3NIWHlLbWI0bEwtdkVQeEI0c0FBMFZxTXo3c1JoYVVwNGt3clp4MC0wRkExekhKdkRQS3M4T0Qyc3BSR1pzODVvSGJ1eTEtbGIwNDlXZ1hiN3EzbFVnaUpHRU1JSU1la0UtY3BjNWM4Ym4tSDNiZHhDcWZ1eXBlNnNhb2wxd18tV2NMdXVidUczSFo5ZzFGQ1Y4ck1pOExCb2E3dHhGWnVGcGdmV0lHdUxRWE9DUzgzUUVMbXlJOWl5ZjJ6ZXBTU0tFZjUzVm5zQw?oc=5"
+        },
+        {
+          "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app",
+          "source": "Google Gemini Blog",
+          "summary": "a YouTube video showing Nano Banana 3 in Gemini",
+          "why": "Image edits are useful only if enough of the original stays consistent across variations.",
+          "practical": "Make one change to a fictional mockup, then compare typography, proportions and untouched details side by side.",
+          "fingerprint": "google-gemini-blog-introducing-nano-banana-3-and-a-fresh-new-image-experience-in-gemini-2026-12-10",
+          "flag": "Creative AI update",
+          "ai_event": "nano-banana-3"
+        },
+        {
+          "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
+          "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu",
+          "source": "Meta Newsroom",
+          "summary": "From booking a ski weekend in the French Alps to finding the fashion from your saved Reels in Milan, or sourcing handmade gifts at Berlin’s Christmas markets to suit the people on your list – Muse can help you get it done. And from today, Meta’s personal AI agent is available in the EU. It’s simple to use. Chat with Muse in the app or directly in WhatsApp, tell it what it needs to get done, check its output, and it t",
+          "why": "A regional rollout changes who can try the workflow, not which connected features their account has.",
+          "practical": "Check local connector availability with a fictional design brief before relying on it for production.",
+          "fingerprint": "meta-newsroom-meet-muse-your-personal-ai-agent-now-in-the-eu-2026-12-10",
+          "flag": "Creative AI update",
+          "ai_event": "meta-muse-eu-rollout"
+        },
+        {
+          "title": "Meta's Muse Charm goes on sale as design team seeks to \"build trust in the model\"",
+          "url": "https://www.dezeen.com/2026/12/07/metas-muse-charm-design-team-interview",
+          "source": "Dezeen",
+          "summary": "To build a design around its AI platform, Muse, Meta recruited two former Apple design execs. Here, they detail the device's design and the importance of hardware in making AI mainstream. The post Meta's Muse Charm goes on sale as design team seeks to \"build trust in the model\" appeared first on Dezeen .",
+          "why": "A regional rollout changes who can try the workflow, not which connected features their account has.",
+          "practical": "Check local connector availability with a fictional design brief before relying on it for production.",
+          "fingerprint": "dezeen-meta-s-muse-charm-goes-on-sale-as-design-team-seeks-to-build-trust-in-2026-12-10",
+          "flag": "Creative AI update",
+          "ai_event": "https://www.dezeen.com/2026/12/07/metas-muse-charm-design-team-interview"
+        },
+        {
+          "title": "When brands catfish consumers, everyone loses",
+          "url": "https://www.creativebloq.com/advice/when-brands-catfish-consumers-everyone-loses",
+          "source": "Creative Bloq",
+          "summary": "In certain spaces on social media, there’s a level of catfishing that’s pretty common. While some present a warts-and-all version of reality, many others choose to present a version of themselves that isn’t entirely true. Maybe they post a picture of themselves from 5 years ago. Or they painstakingly curate the best lighting or angles. When savvy Instagram users sense that a smoothing filter has been turned up to 10,",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-when-brands-catfish-consumers-everyone-loses-2026-12-10",
+          "flag": "Client reference"
+        },
+        {
+          "title": "Bug funerals, anime eyes and traditional Korean paper: step inside Hyeon O’s tender painted worlds",
+          "url": "https://www.creativeboom.com/inspiration/bug-funerals-anime-eyes-and-traditional-korean-paper-step-inside-hyeon-os-tender-painted-worlds",
+          "source": "Creative Boom",
+          "summary": "Inspired by childhood comics, webtoons and memories of the natural world, the Seoul-based artist paints figurine-like characters on traditional Korean paper. In ‘The Day of Mr Beetle’s Funeral’, a bug...",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-boom-bug-funerals-anime-eyes-and-traditional-korean-paper-step-inside-hye-2026-12-10",
+          "flag": "Moodboard fuel"
+        },
+        {
+          "title": "Jack Emery has turned his portfolio into a playable GTA-inspired city",
+          "url": "https://www.creativeboom.com/inspiration/jack-emery-has-turned-his-portfolio-into-a-playable-gta-inspired-city",
+          "source": "Creative Boom",
+          "summary": "The creative director has turned his accomplishments into an immersive experience in honour of Rockstar Games. Have you taken days off work to play the much-anticipated Grand Theft Auto 6? Repeatedly...",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-boom-jack-emery-has-turned-his-portfolio-into-a-playable-gta-inspired-city-2026-12-10",
+          "flag": "Moodboard fuel"
+        },
+        {
+          "title": "The Daily Heller: When Is it Time to Retire?!",
+          "url": "https://www.printmag.com/daily-heller/the-daily-heller-is-time-to-retire-part-one",
+          "source": "PRINT Magazine",
+          "summary": "Growing old is not easy, and retirement does not make it any easier. The post The Daily Heller: When Is it Time to Retire?! appeared first on PRINT Magazine .",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "print-magazine-the-daily-heller-when-is-it-time-to-retire-2026-12-10",
+          "flag": "Moodboard fuel"
+        },
+        {
+          "title": "What Matters to Teri Bradi",
+          "url": "https://www.printmag.com/what-matters/what-matters",
+          "source": "PRINT Magazine",
+          "summary": "Dagger agency president Teri Brady on thirty seconds of casino heroism, My Girl, caviar, and lady peas in this week's iteration of What Matters. The post What Matters to Teri Bradi appeared first on PRINT Magazine .",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "print-magazine-what-matters-to-teri-bradi-2026-12-10",
+          "flag": "Moodboard fuel"
+        },
+        {
+          "title": "From a cuddly Pikachu tree to soft winter blankets, the Pokémon Center holiday collection is too cute",
+          "url": "https://www.creativebloq.com/deals/from-a-cuddly-pikachu-tree-to-soft-winter-blankets-the-pokemon-center-holiday-collection-is-too-cute",
+          "source": "Creative Bloq",
+          "summary": "It's been a big year for Pokémon fans, with 30th-anniversary celebrations and brand collabs galore (I'm still annoyed about the Pokemon X Polaroid collab), so what better way to wrap up the festivities than with the latest Pokémon Center Holiday Collection drop? We were gifted a box of adorable goodies to check out, and as a huge Pokémon fan, even I wasn't prepared for just how stinking cute these plushes are. You ca",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-from-a-cuddly-pikachu-tree-to-soft-winter-blankets-the-pok-mon-center-2026-12-10",
+          "flag": "Moodboard fuel"
+        },
+        {
+          "title": "5 stocking fillers under $30 that creatives will appreciate",
+          "url": "https://www.creativebloq.com/deals/5-stocking-fillers-under-usd30-that-creatives-will-actually-appreciate",
+          "source": "Creative Bloq",
+          "summary": "With Christmas approaching faster than your next pay check, what do you give the creative professional in your life? There's always the best iPad or best drawing tablet , but they might set you back more than you hoped – and try fitting a 27-inch pen display into a stocking! For smaller gift ideas, we've picked out five creative stocking fillers that are small and economical but actually useful. They're handy little ",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-5-stocking-fillers-under-30-that-creatives-will-appreciate-2026-12-10",
+          "flag": "Moodboard fuel"
+        }
+      ]
     }
   ]
 }
