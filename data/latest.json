@@ -4,6 +4,38 @@
   "editor_note": "Today’s issue favors concrete workflow changes, visual systems and studio references over generic technology news. Automated fallback selection was used, so the source desk remains the final authority.",
   "ai_creativity": [
     {
+      "title": "Adobe integrates creative tools with Meta Muse, Microsoft Copilot and Claude - Social Samosa",
+      "source_title": "Adobe integrates creative tools with Meta Muse, Microsoft Copilot and Claude - Social Samosa",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdmxnRnJlUTdNY0xwOXktUE92S2hfdFUxNjBGWlpydmYwQi04ZkxQd014YU5QS1IydFhERExmQ3Njc3VPUjFJQ0s4MVBoUEZhVks2WnNjRS1oR25SY3ZMV3p5eWdFYVRDY3FCektNMHRZNUhNc0Izc2NLcXIyLXVpUm9hMl9WSVhPZmNiWUllZGlmLVZiOXkyTHpvRkg4VUtvS1ZBdm00R1PSAagBQVVfeXFMT3ZsZ0ZyZVE3TWNMcDl5LVBPdktoX3RVMTYwRlpacnZmMEItOGZMUHdNeGFOUEtSMnRYRERMZkNzY3N1T1IxSUNLODFQaFBGYVZLNlpzY0UtaEduUmN2TFd6eXlnRWFUQ2NxQnpLTTB0WTVITXNCM3NjS3FyMi11aVJvYTJfVklYT2ZjYllJZWRpZi1WYjl5Mkx6b0ZIOFVLb0tWQXZtNEdT?oc=5",
+      "source": "Social Samosa",
+      "published": "2026-12-11T06:37:29+00:00",
+      "company": "Adobe",
+      "summary": "Adobe integrates creative tools with Meta Muse, Microsoft Copilot and Claude Social Samosa",
+      "why": "A regional rollout changes who can try the workflow, not which connected features their account has.",
+      "practical": "Check local connector availability with a fictional design brief before relying on it for production.",
+      "fingerprint": "adobe-adobe-integrates-creative-tools-with-meta-muse-microsoft-copilot-and-2026-12-11",
+      "flag": "Creative AI update",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "beat": "AI + Creativity",
+      "ai_event": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdmxnRnJlUTdNY0xwOXktUE92S2hfdFUxNjBGWlpydmYwQi04ZkxQd014YU5QS1IydFhERExmQ3Njc3VPUjFJQ0s4MVBoUEZhVks2WnNjRS1oR25SY3ZMV3p5eWdFYVRDY3FCektNMHRZNUhNc0Izc2NLcXIyLXVpUm9hMl9WSVhPZmNiWUllZGlmLVZiOXkyTHpvRkg4VUtvS1ZBdm00R1PSAagBQVVfeXFMT3ZsZ0ZyZVE3TWNMcDl5LVBPdktoX3RVMTYwRlpacnZmMEItOGZMUHdNeGFOUEtSMnRYRERMZkNzY3N1T1IxSUNLODFQaFBGYVZLNlpzY0UtaEduUmN2TFd6eXlnRWFUQ2NxQnpLTTB0WTVITXNCM3NjS3FyMi11aVJvYTJfVklYT2ZjYllJZWRpZi1WYjl5Mkx6b0ZIOFVLb0tWQXZtNEdT?oc=5"
+    },
+    {
+      "title": "Canva introduces Cora to unify AI-powered creation across its Visual Suite - MediaBrief",
+      "source_title": "Canva introduces Cora to unify AI-powered creation across its Visual Suite - MediaBrief",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Sbnc5T3I1X2phUGpJcnMySjV5alR5bHhlbWc4eFNTWEFnVW5ldzhXRklsNkJsdHJ0QUphaDRPTlZNZlplcUlZR05NS1E3S1JFVXRINnRtRU8?oc=5",
+      "source": "MediaBrief",
+      "published": "2026-12-11T05:20:56+00:00",
+      "company": "Canva",
+      "summary": "Canva introduces Cora to unify AI-powered creation across its Visual Suite MediaBrief",
+      "why": "Judge this change against a specific creative task, not the launch demo.",
+      "practical": "Try one non-sensitive brief and check what stays editable and what still needs manual cleanup.",
+      "fingerprint": "canva-canva-introduces-cora-to-unify-ai-powered-creation-across-its-visual-s-2026-12-11",
+      "flag": "Creative AI update",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "beat": "AI + Creativity",
+      "ai_event": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Sbnc5T3I1X2phUGpJcnMySjV5alR5bHhlbWc4eFNTWEFnVW5ldzhXRklsNkJsdHJ0QUphaDRPTlZNZlplcUlZR05NS1E3S1JFVXRINnRtRU8?oc=5"
+    },
+    {
       "title": "Canva launches Cora, a new generation of AI for creatives - Nation Thailand",
       "source_title": "Canva launches Cora, a new generation of AI for creatives - Nation Thailand",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXbHM2Mk80REVfUGVQQW9na1BYb01DMnAxMkJzSzlKMzEwd1NlbHB3RXRNNmlPZzFKZGhhUjFlTVlXdERYVVBkcFMzSHdCbktVSk5xUFQ3SHE2Rl9ITHZBZUhmZlJhQQ?oc=5",
@@ -50,38 +82,6 @@
       "image": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Connectors_16_9_Blog-Image.jpg?fit=1920%2C1080",
       "beat": "AI + Creativity",
       "ai_event": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia"
-    },
-    {
-      "title": "Adobe rolls out Muse integration to US users, adds Copilot Cowork connector - A 90s Kid",
-      "source_title": "Adobe rolls out Muse integration to US users, adds Copilot Cowork connector - A 90s Kid",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNGFWTHk2MXpBQ2tLWGduazM2VGdDR2dSZ3l0eTdhRGF2VEV1TklFenBuRndfZWRYSnlvNDFIWVJQRFRmYnRTQ3JDLWVRU3I5U0toLTZtaGdtWWJJSl81RURFUkVTb05ZSktLVGdzV3diWm9BNnNJUk9EVW9GQ3hWTEpEU1VMZGY2ZTBMRzkycHM0T3NMTExaNzNYWC1VSnF4?oc=5",
-      "source": "A 90s Kid",
-      "published": "2026-12-10T22:36:07+00:00",
-      "company": "Adobe",
-      "summary": "Adobe rolls out Muse integration to US users, adds Copilot Cowork connector A 90s Kid",
-      "why": "A regional rollout changes who can try the workflow, not which connected features their account has.",
-      "practical": "Check local connector availability with a fictional design brief before relying on it for production.",
-      "fingerprint": "adobe-adobe-rolls-out-muse-integration-to-us-users-adds-copilot-cowork-conn-2026-12-11",
-      "flag": "Creative AI update",
-      "image": "",
-      "beat": "AI + Creativity",
-      "ai_event": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNGFWTHk2MXpBQ2tLWGduazM2VGdDR2dSZ3l0eTdhRGF2VEV1TklFenBuRndfZWRYSnlvNDFIWVJQRFRmYnRTQ3JDLWVRU3I5U0toLTZtaGdtWWJJSl81RURFUkVTb05ZSktLVGdzV3diWm9BNnNJUk9EVW9GQ3hWTEpEU1VMZGY2ZTBMRzkycHM0T3NMTExaNzNYWC1VSnF4?oc=5"
-    },
-    {
-      "title": "Adobe Brings Creative and Document Tools to Meta’s Muse AI Agent - Unite.AI",
-      "source_title": "Adobe Brings Creative and Document Tools to Meta’s Muse AI Agent - Unite.AI",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ2w3UUEyZkxYeWU5bmZIcGdpYjBhREpPMFNHQXNvWExOR18yV24tTklkdVRnYV9ScVY5UHJrSWNqdkVHOGFaZmVQR2FTUFV2V3NVZ3IweEZ2TzRhSUpialJnd3R0NnB5eFlxOVdZeFl6WUhNZkZDV0VoaTVQeGV4VnAwVHp6aFNscDVpSUFn?oc=5",
-      "source": "Unite.AI",
-      "published": "2026-12-10T21:40:04+00:00",
-      "company": "Adobe",
-      "summary": "Adobe Brings Creative and Document Tools to Meta’s Muse AI Agent Unite.AI",
-      "why": "A regional rollout changes who can try the workflow, not which connected features their account has.",
-      "practical": "Check local connector availability with a fictional design brief before relying on it for production.",
-      "fingerprint": "adobe-adobe-brings-creative-and-document-tools-to-meta-s-muse-ai-agent-uni-2026-12-11",
-      "flag": "Creative AI update",
-      "image": "",
-      "beat": "AI + Creativity",
-      "ai_event": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ2w3UUEyZkxYeWU5bmZIcGdpYjBhREpPMFNHQXNvWExOR18yV24tTklkdVRnYV9ScVY5UHJrSWNqdkVHOGFaZmVQR2FTUFV2V3NVZ3IweEZ2TzRhSUpialJnd3R0NnB5eFlxOVdZeFl6WUhNZkZDV0VoaTVQeGV4VnAwVHp6aFNscDVpSUFn?oc=5"
     }
   ],
   "top_stories": [
@@ -314,21 +314,6 @@
       "beat": "Graphic design"
     },
     {
-      "title": "What Matters to Teri Bradi",
-      "source_title": "What Matters to Teri Bradi",
-      "url": "https://www.printmag.com/what-matters/what-matters",
-      "source": "PRINT Magazine",
-      "published": "2026-12-08T18:44:37+00:00",
-      "company": "PRINT Magazine",
-      "summary": "Dagger agency president Teri Brady on thirty seconds of casino heroism, My Girl, caviar, and lady peas in this week's iteration of What Matters. The post What Matters to Teri Bradi appeared first on PRINT Magazine .",
-      "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
-      "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "print-magazine-what-matters-to-teri-bradi-2026-12-11",
-      "flag": "Moodboard fuel",
-      "image": "https://www.printmag.com/wp-content/uploads/2026/12/Teri_Brady.jpg",
-      "beat": "Graphic design"
-    },
-    {
       "title": "The SnowPod metal 3D printer just passed $8.5 million on Kickstarter",
       "source_title": "The SnowPod metal 3D printer just passed $8.5 million on Kickstarter",
       "url": "https://www.creativebloq.com/news/the-snowpod-metal-3d-printer-just-passed-usd8-5-million-on-kickstarter",
@@ -387,16 +372,31 @@
       "flag": "Moodboard fuel",
       "image": "https://cdn.mos.cms.futurecdn.net/dpy4LP9rn8kTZ7kAsfPeLo-1920-80.jpg",
       "beat": "Graphic design"
+    },
+    {
+      "title": "How adult animation got so good",
+      "source_title": "How adult animation got so good",
+      "url": "https://www.creativebloq.com/features/how-adult-animation-got-so-good",
+      "source": "Creative Bloq",
+      "published": "2026-12-10T09:00:00+00:00",
+      "company": "Creative Bloq",
+      "summary": "Adult cartoons have exploded over the last few years, and as the genre has matured, art styles and character designs are pushing new frontiers. To find out more about how this has developed, and how it's developing, we caught up with four artists and animators to learn more about a flourishing and evolving medium. If you're inspired, see our guide to the best animation software and the best laptops for animation. The",
+      "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+      "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+      "fingerprint": "creative-bloq-how-adult-animation-got-so-good-2026-12-11",
+      "flag": "Moodboard fuel",
+      "image": "https://cdn.mos.cms.futurecdn.net/F6g4XEGZgh6PAhFnwPR9aT-1920-80.jpg",
+      "beat": "Motion + video"
     }
   ],
   "watchlist": [
+    "Six Dezeen Award shortlisted and regional winning studios that use Programa software",
     "7 Branded Entertainment Projects Worth Watching From 2026 - ADWEEK",
     "Foster + Partners reveals pyramidal skyscraper for JPMorgan in Canary Wharf",
     "PUP Architects designs Devon cabin to feel like \"a well-made coat\"",
     "Studio Bark designs moveable timber homes that retreat with the coast",
     "Sans AI font designed to read as \"complete nonsense\" for machine learning",
-    "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
-    "Tod Williams and Billie Tsien win AIA Gold Medal for \"enduring civic impact\""
+    "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards"
   ],
   "weekly_issue": {
     "title": "The Week Stayed Open",
@@ -460,11 +460,6 @@
         "url": "https://www.printmag.com/daily-heller/the-daily-heller-is-time-to-retire-part-one"
       },
       {
-        "title": "What Matters to Teri Bradi",
-        "look_at": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-        "url": "https://www.printmag.com/what-matters/what-matters"
-      },
-      {
         "title": "The SnowPod metal 3D printer just passed $8.5 million on Kickstarter",
         "look_at": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
         "url": "https://www.creativebloq.com/news/the-snowpod-metal-3d-printer-just-passed-usd8-5-million-on-kickstarter"
@@ -483,6 +478,11 @@
         "title": "Commodore Callback 8020 review: a fun, nostalgic idea in search of a good phone",
         "look_at": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
         "url": "https://www.creativebloq.com/reviews/commodore-callback-8020-review-a-good-nostalgic-idea-in-search-of-a-good-phone"
+      },
+      {
+        "title": "How adult animation got so good",
+        "look_at": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+        "url": "https://www.creativebloq.com/features/how-adult-animation-got-so-good"
       }
     ],
     "watchlist": [
