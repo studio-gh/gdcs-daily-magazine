@@ -12609,6 +12609,321 @@
           "flag": "Moodboard fuel"
         }
       ]
+    },
+    {
+      "date": "2026-12-12",
+      "title": "The Daily Edit",
+      "fingerprints": [
+        "bp-o-studio-bookmark-s-identity-for-death-valley-nails-is-a-sumptuous-exerc-2026-12-12",
+        "openai-openai-says-gpt-6-3-astra-now-natively-understands-video-and-audio-2026-12-12",
+        "creative-boom-manual-rebrands-the-social-hub-and-it-s-about-time-2026-12-12",
+        "product-hunt-brandfetch-for-chatgpt-2026-12-12",
+        "creative-boom-maev-s-holiday-campaign-gives-dogs-a-proper-seat-at-the-table-2026-12-12",
+        "creative-bloq-injustice-3-fixes-the-biggest-design-complaint-about-the-series-2026-12-12",
+        "adweek-ads-of-the-week-10-campaigns-that-caught-our-eye-from-google-to-mcdo-2026-12-12",
+        "the-verge-the-best-microsd-express-card-for-the-switch-2-is-the-cheapest-one-you-2026-12-12",
+        "print-magazine-now-open-for-entries-print-awards-2027-2026-12-12",
+        "the-verge-matic-is-making-a-robot-with-arms-2026-12-12",
+        "creative-bloq-spyro-a-realm-beyond-s-new-world-is-so-big-the-original-trilogy-woul-2026-12-12",
+        "creative-boom-noah-gualtieri-turns-lunch-breaks-backyard-parties-and-everyday-oddit-2026-12-12",
+        "print-magazine-production-designer-christopher-glass-is-keeping-practical-worlds-aliv-2026-12-12",
+        "print-magazine-the-daily-heller-non-ai-words-that-we-can-treasure-2026-12-12",
+        "adobe-agentic-by-design-ai-that-works-the-way-you-create-adobe-for-busin-2026-12-12",
+        "canva-canva-s-new-cora-ai-agent-can-create-edit-and-manage-entire-design-p-2026-12-12",
+        "adobe-adobe-ai-assistant-integrations-what-each-does-neoteo-2026-12-12",
+        "canva-canva-s-new-ai-agent-what-physicians-can-do-with-it-passive-income-2026-12-12",
+        "canva-canva-overhauls-ai-architecture-to-launch-cost-efficient-design-assist-2026-12-12",
+        "print-magazine-the-daily-heller-acme-novelty-vs-chris-ware-and-the-exploding-box-2026-12-12",
+        "creative-bloq-don-t-wait-for-the-2027-ipads-here-are-3-reasons-why-i-d-buy-an-ipad-2026-12-12",
+        "creative-bloq-every-rtx-spark-pc-i-ve-tested-so-far-has-been-a-laptop-but-this-min-2026-12-12",
+        "creative-bloq-the-best-christmas-gifts-for-creatives-on-the-go-2026-12-12",
+        "creative-bloq-what-an-artist-really-wants-for-christmas-2026-12-12",
+        "creative-bloq-lady-gaga-s-dark-and-savage-witcher-4-character-is-dividing-gamers-2026-12-12"
+      ],
+      "urls": [
+        "https://bpando.org/2026/12/10/studio-bookmark-death-valley-nails-brand-identity-design",
+        "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+        "https://www.creativeboom.com/news/manuals-rebrand-for-the-social-hub-makes-time-the-main-ingredient",
+        "https://www.producthunt.com/products/brandfetch",
+        "https://www.creativeboom.com/news/maevs-holiday-campaign-gives-dogs-a-proper-seat-at-the-table",
+        "https://www.creativebloq.com/news/injustice-3-fixes-the-biggest-design-complaint-about-the-series",
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxQM2lwaDVUNTN5UGNZUWhFRnZqbFZVYy1CVWMzMXVhM19MMU9ENjVzMmtJcnl5NjAzdUoxODNPTkhfYldHTTBXNkRDOEtMLW5ZVzgwT0tGTHJ0aWphNTNZTmVpN2xsY0x2QmlsSmFIV1AzUHNWVlBIVUhIOTZGdFFMMFliR2pfV1kweER6ZjlqVjlDWU9PUk9TTWJ4VjBIWV9aTmd6QS1uZEswdTA3?oc=5",
+        "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
+        "https://www.printmag.com/print-awards-3/now-open-for-entries-print-awards-2027",
+        "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
+        "https://www.creativebloq.com/news/spyro-a-realm-beyonds-new-world-is-so-big-the-original-trilogy-would-fit-inside-its-first-region",
+        "https://www.creativeboom.com/inspiration/noah-gualtieri-turns-lunch-breaks-backyard-parties-and-everyday-oddities-into-intricate-drawings",
+        "https://www.printmag.com/film-and-motion-design/production-designer-christopher-glass",
+        "https://www.printmag.com/daily-heller/the-daily-heller-non-generative-words-that-we-can-treasure",
+        "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVDA3cWc0NW9yT3drTGFrQ0xwSDNRYmtEQXJNZF8tajJEejRJZDdOSUd6bVlJMGhIb0N3cGpxaHgzLVFkSTR6aUM1dm9XemhvcnhKcUpwcEJhNElzYjJHakY2MUdaSktvYTUzV3hlcVFZS1JhWE1SUk1MMXRTNnlkNkZ5UlZFQndfc2c?oc=5",
+        "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSEdGekRJZlF3MVZFZEJuLVNCRFZXSUVYajRRbWRRd1VaZm5BRkVHdm5NNlMxVUphcURWYk55X3ZoUEtIZHdlWExaZGxaUjBvbDU2dHhJcGJwTU03RzlPdDVxSU9meUliaFRlczZ5WGVlVXVfNlJaQUJvalZOSnVEdFE1NzRwMGJPRmc?oc=5",
+        "https://news.google.com/rss/articles/CBMifEFVX3lxTFBuV3ozblhDXzR0dTVrTWJCS24wb2ZiOTV2d3NHeUx2eUJubEFWdy1XVHg5U2tfZ1JhZktnbjV2R1B0UktieFFoX3NybnVZNk1nTnphOFUxTnBWMHd1Z0ZXNmFDc3RKdDV2Y1o1clZPQnRTUW14NzlOU0FMRVY?oc=5",
+        "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kNS1DVnlhZm9UaHZFLVJYcDdfbnJIa2d0eUhsOXZ4UjYtN1dGMVZTZ0g3bFhrcUsyQzJheFFfbHJzSDJqYUN5dEJxUDJsMGNDT05DREEwaWN2SHRScVlDdVoyYXJFM3U4T29fMw?oc=5",
+        "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQU9lQXlsMUtXQ1FfQ1FaOEZuQ3hqZVpVX1BhV3pxLXg3ckNLOUxGZktqQjFCWnU3VkZGS1NEcWJtM01MbUIyQUVhLXR4Z3lBZW92akxnVTN2ZFA0OHJVdWF3YWZyRjdDb2RwYm9XZHpNRXBvbXZlRHFyakJxTFhZUzB4RDVUYXBNQ29ON1RMSzFZcXo2T244ZklLSUpRNEx0cFppcW1Fc3BsdlpkQWRQbXo1cWZoRkxjcFdOcGZvei1WLWJTQlZfOTZLM09lVUxvMW5aVjc0VERzQnUxZ1k4SFdXdkVUYWRO0gHuAUFVX3lxTE1qQTBwMDdwMHdpa1lCSkYxZmlNVkRPUDdlOHdSM1Q5N2l4TnQ1QVF5QVVvVVFSYWw5SEdOY212WDFISEM4czRDYzFHUHBvVHBtdjVaVE4xNUltV09UQXNkUjNZUDJCTmE5N09BVHcySGtsYm83UkRwN2JVaWhOOWt1VDRzb2RmbUJMQzEwaDZZUF9OWEFPZkpWLWVyMWsxZFFTZElFNGMxZ0R1T1o1emZyYmJETjVkQ054Rlg4ck9pbFllLVJPYko5VGNMa2ZhVnJTN3ZxeUhjdUNnbDQ0MXAtOFhNb3JGQmNCd0xNSFE?oc=5",
+        "https://www.printmag.com/daily-heller/the-daily-heller-acme-novelty-vs-chris-ware-and-the-exploding-box",
+        "https://www.creativebloq.com/news/dont-wait-for-the-2027-ipads-here-are-3-reasons-why-id-buy-an-ipad-today",
+        "https://www.creativebloq.com/reviews/every-rtx-spark-pc-ive-tested-so-far-has-been-a-laptop-but-this-mini-pc-has-the-edge-over-all-of-them",
+        "https://www.creativebloq.com/deals/the-best-christmas-gifts-for-creatives-on-the-go",
+        "https://www.creativebloq.com/deals/what-an-artist-really-wants-for-christmas",
+        "https://www.creativebloq.com/news/lady-gagas-dark-and-savage-witcher-4-character-is-dividing-gamers"
+      ],
+      "stories": [
+        {
+          "title": "Studio Bookmark’s identity for Death Valley Nails is a sumptuous exercise in all that’s esoteric and beautiful",
+          "url": "https://bpando.org/2026/12/10/studio-bookmark-death-valley-nails-brand-identity-design",
+          "source": "BP&O",
+          "summary": "There’s been no shortage of projects I’ve loved this year, but as we approach the close of 2026 it’s safe to say that this one is, without a shadow of a doubt, hands down one of my absolute favourites. Usually even with those identities I shout from the rooftops about, there’s a tiny gripe here or there about something or The post Studio Bookmark’s identity for Death Valley Nails is a sumptuous exercise in all that’s",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "bp-o-studio-bookmark-s-identity-for-death-valley-nails-is-a-sumptuous-exerc-2026-12-12",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "source": "The Verge",
+          "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major […]",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "openai-openai-says-gpt-6-3-astra-now-natively-understands-video-and-audio-2026-12-12",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "Manual rebrands The Social Hub, and it’s about time",
+          "url": "https://www.creativeboom.com/news/manuals-rebrand-for-the-social-hub-makes-time-the-main-ingredient",
+          "source": "Creative Boom",
+          "summary": "The Amsterdam studio crafts a new identity for the hybrid hospitality brand, with a logo based on a 12-sided clockface. A hotel room. A coworking desk. A rooftop gig. A gym session. These are all thin...",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-boom-manual-rebrands-the-social-hub-and-it-s-about-time-2026-12-12",
+          "flag": "Client reference"
+        },
+        {
+          "title": "Brandfetch for ChatGPT",
+          "url": "https://www.producthunt.com/products/brandfetch",
+          "source": "Product Hunt",
+          "summary": "Real logos, colors, and fonts of 50M+ brands, in ChatGPT Discussion | Link",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "product-hunt-brandfetch-for-chatgpt-2026-12-12",
+          "flag": "Tool test"
+        },
+        {
+          "title": "Maev’s holiday campaign gives dogs a proper seat at the table",
+          "url": "https://www.creativeboom.com/news/maevs-holiday-campaign-gives-dogs-a-proper-seat-at-the-table",
+          "source": "Creative Boom",
+          "summary": "The dog food brand cast pups as guests of honour, with Rockwell-inspired photography, New York billboards and a broth pop-up. It’s a little odd if you think about it. Most of us love our dogs so much,...",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-boom-maev-s-holiday-campaign-gives-dogs-a-proper-seat-at-the-table-2026-12-12",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "Injustice 3 fixes the biggest design complaint about the series",
+          "url": "https://www.creativebloq.com/news/injustice-3-fixes-the-biggest-design-complaint-about-the-series",
+          "source": "Creative Bloq",
+          "summary": "Aside from Lady Gaga in The Witcher 4 , one of the most notable new trailers at the Game Awards 2026 from a character design perspective was Warner Bros Games' expedited reveal of Injustice 3. A decade after the previous sequel, the third installment will conclude NetherRealm Studios; fighting game series, which began back in 2013. The game brings more fan-favourite DC characters into to its alternate universe, with ",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-injustice-3-fixes-the-biggest-design-complaint-about-the-series-2026-12-12",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "Ads of the Week: 10 Campaigns That Caught Our Eye, From Google to McDonald’s - ADWEEK",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQM2lwaDVUNTN5UGNZUWhFRnZqbFZVYy1CVWMzMXVhM19MMU9ENjVzMmtJcnl5NjAzdUoxODNPTkhfYldHTTBXNkRDOEtMLW5ZVzgwT0tGTHJ0aWphNTNZTmVpN2xsY0x2QmlsSmFIV1AzUHNWVlBIVUhIOTZGdFFMMFliR2pfV1kweER6ZjlqVjlDWU9PUk9TTWJ4VjBIWV9aTmd6QS1uZEswdTA3?oc=5",
+          "source": "ADWEEK",
+          "summary": "Ads of the Week: 10 Campaigns That Caught Our Eye, From Google to McDonald’s ADWEEK",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "adweek-ads-of-the-week-10-campaigns-that-caught-our-eye-from-google-to-mcdo-2026-12-12",
+          "flag": "Client reference"
+        },
+        {
+          "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
+          "url": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
+          "source": "The Verge",
+          "summary": "Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games. While physically identical to microSD cards (aside from a small, somewhat easy-to-miss “EX” emblem etched onto the front of the card, as highlighted in the image above), microSD Express cards are significantly faster. They advertise a 4.4x increase […]",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "the-verge-the-best-microsd-express-card-for-the-switch-2-is-the-cheapest-one-you-2026-12-12",
+          "flag": "Tool test"
+        },
+        {
+          "title": "Now Open For Entries: PRINT Awards 2027",
+          "url": "https://www.printmag.com/print-awards-3/now-open-for-entries-print-awards-2027",
+          "source": "PRINT Magazine",
+          "summary": "From a single book cover to a full brand identity, we want to see the work you spent time getting right. Enter at the Early Bird rate through January 20th. The post Now Open For Entries: PRINT Awards 2027 appeared first on PRINT Magazine .",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "print-magazine-now-open-for-entries-print-awards-2027-2026-12-12",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "Matic is making a robot with arms",
+          "url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
+          "source": "The Verge",
+          "summary": "The company behind my favorite robot vacuum is making a robot housekeeper. A video posted to Matic's website and social media teases a small white robot with a flat head, a camera, and two large eyes, along with the tagline \"A helping hand.\" An accompanying image reveals the robot is about the size of a […]",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "the-verge-matic-is-making-a-robot-with-arms-2026-12-12",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "Spyro: A Realm Beyond's new world is so big, the original trilogy would fit inside its first region",
+          "url": "https://www.creativebloq.com/news/spyro-a-realm-beyonds-new-world-is-so-big-the-original-trilogy-would-fit-inside-its-first-region",
+          "source": "Creative Bloq",
+          "summary": "When Skylanders developer Toys for Bob released the first original Crash Bandicoot game in over a decade, Crash Bandicoot 4: It’s About Time , back in 2020, fans were clamouring for a new original Spyro game. “So in many ways, the community has really willed this into existence,” said studio head Paul Yan. “We are very, very happy to be attached to this and make manifest that into reality.” I sat down with the Toys f",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-spyro-a-realm-beyond-s-new-world-is-so-big-the-original-trilogy-woul-2026-12-12",
+          "flag": "Client reference"
+        },
+        {
+          "title": "Noah Gualtieri turns lunch breaks, backyard parties and everyday oddities into intricate drawings",
+          "url": "https://www.creativeboom.com/inspiration/noah-gualtieri-turns-lunch-breaks-backyard-parties-and-everyday-oddities-into-intricate-drawings",
+          "source": "Creative Boom",
+          "summary": "The Brooklyn-based artist’s process is refreshingly direct – no rough drafts, no eraser, just a pen and whatever happens to catch his eye. Noah Gualtieri has a habit of drawing when he should probably...",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-boom-noah-gualtieri-turns-lunch-breaks-backyard-parties-and-everyday-oddit-2026-12-12",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "Production Designer Christopher Glass is Keeping Practical Worlds Alive On Screen",
+          "url": "https://www.printmag.com/film-and-motion-design/production-designer-christopher-glass",
+          "source": "PRINT Magazine",
+          "summary": "The production designer for I Love Boosters, The Jungle Book, and others shares his creative journey and commitment to building physical worlds in-camera in the modern age of movie-making. The post Production Designer Christopher Glass is Keeping Practical Worlds Alive On Screen appeared first on PRINT Magazine .",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "print-magazine-production-designer-christopher-glass-is-keeping-practical-worlds-aliv-2026-12-12",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "The Daily Heller: Non-AI Words That We Can Treasure",
+          "url": "https://www.printmag.com/daily-heller/the-daily-heller-non-generative-words-that-we-can-treasure",
+          "source": "PRINT Magazine",
+          "summary": "'Words We Keep' is on a quest to 'bring back the best of the internet.' The post The Daily Heller: Non-AI Words That We Can Treasure appeared first on PRINT Magazine .",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "print-magazine-the-daily-heller-non-ai-words-that-we-can-treasure-2026-12-12",
+          "flag": "Design-ops lesson"
+        },
+        {
+          "title": "Agentic by Design: AI that works the way you create. - Adobe for Business",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVDA3cWc0NW9yT3drTGFrQ0xwSDNRYmtEQXJNZF8tajJEejRJZDdOSUd6bVlJMGhIb0N3cGpxaHgzLVFkSTR6aUM1dm9XemhvcnhKcUpwcEJhNElzYjJHakY2MUdaSktvYTUzV3hlcVFZS1JhWE1SUk1MMXRTNnlkNkZ5UlZFQndfc2c?oc=5",
+          "source": "Adobe for Business",
+          "summary": "Agentic by Design: AI that works the way you create. Adobe for Business",
+          "why": "Judge this change against a specific creative task, not the launch demo.",
+          "practical": "Try one non-sensitive brief and check what stays editable and what still needs manual cleanup.",
+          "fingerprint": "adobe-agentic-by-design-ai-that-works-the-way-you-create-adobe-for-busin-2026-12-12",
+          "flag": "Creative AI update",
+          "ai_event": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVDA3cWc0NW9yT3drTGFrQ0xwSDNRYmtEQXJNZF8tajJEejRJZDdOSUd6bVlJMGhIb0N3cGpxaHgzLVFkSTR6aUM1dm9XemhvcnhKcUpwcEJhNElzYjJHakY2MUdaSktvYTUzV3hlcVFZS1JhWE1SUk1MMXRTNnlkNkZ5UlZFQndfc2c?oc=5"
+        },
+        {
+          "title": "Canva’s new Cora AI agent can create, edit, and manage entire design projects for you - Yahoo Tech",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSEdGekRJZlF3MVZFZEJuLVNCRFZXSUVYajRRbWRRd1VaZm5BRkVHdm5NNlMxVUphcURWYk55X3ZoUEtIZHdlWExaZGxaUjBvbDU2dHhJcGJwTU03RzlPdDVxSU9meUliaFRlczZ5WGVlVXVfNlJaQUJvalZOSnVEdFE1NzRwMGJPRmc?oc=5",
+          "source": "Yahoo Tech",
+          "summary": "Canva’s new Cora AI agent can create, edit, and manage entire design projects for you Yahoo Tech",
+          "why": "Judge this change against a specific creative task, not the launch demo.",
+          "practical": "Try one non-sensitive brief and check what stays editable and what still needs manual cleanup.",
+          "fingerprint": "canva-canva-s-new-cora-ai-agent-can-create-edit-and-manage-entire-design-p-2026-12-12",
+          "flag": "Creative AI update",
+          "ai_event": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSEdGekRJZlF3MVZFZEJuLVNCRFZXSUVYajRRbWRRd1VaZm5BRkVHdm5NNlMxVUphcURWYk55X3ZoUEtIZHdlWExaZGxaUjBvbDU2dHhJcGJwTU03RzlPdDVxSU9meUliaFRlczZ5WGVlVXVfNlJaQUJvalZOSnVEdFE1NzRwMGJPRmc?oc=5"
+        },
+        {
+          "title": "Adobe AI assistant integrations: what each does - NeoTeo",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBuV3ozblhDXzR0dTVrTWJCS24wb2ZiOTV2d3NHeUx2eUJubEFWdy1XVHg5U2tfZ1JhZktnbjV2R1B0UktieFFoX3NybnVZNk1nTnphOFUxTnBWMHd1Z0ZXNmFDc3RKdDV2Y1o1clZPQnRTUW14NzlOU0FMRVY?oc=5",
+          "source": "NeoTeo",
+          "summary": "Adobe AI assistant integrations: what each does NeoTeo",
+          "why": "Judge this change against a specific creative task, not the launch demo.",
+          "practical": "Try one non-sensitive brief and check what stays editable and what still needs manual cleanup.",
+          "fingerprint": "adobe-adobe-ai-assistant-integrations-what-each-does-neoteo-2026-12-12",
+          "flag": "Creative AI update",
+          "ai_event": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBuV3ozblhDXzR0dTVrTWJCS24wb2ZiOTV2d3NHeUx2eUJubEFWdy1XVHg5U2tfZ1JhZktnbjV2R1B0UktieFFoX3NybnVZNk1nTnphOFUxTnBWMHd1Z0ZXNmFDc3RKdDV2Y1o1clZPQnRTUW14NzlOU0FMRVY?oc=5"
+        },
+        {
+          "title": "Canva’s New AI Agent: What Physicians Can Do With It - Passive Income MD",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kNS1DVnlhZm9UaHZFLVJYcDdfbnJIa2d0eUhsOXZ4UjYtN1dGMVZTZ0g3bFhrcUsyQzJheFFfbHJzSDJqYUN5dEJxUDJsMGNDT05DREEwaWN2SHRScVlDdVoyYXJFM3U4T29fMw?oc=5",
+          "source": "Passive Income MD",
+          "summary": "Canva’s New AI Agent: What Physicians Can Do With It Passive Income MD",
+          "why": "Judge this change against a specific creative task, not the launch demo.",
+          "practical": "Try one non-sensitive brief and check what stays editable and what still needs manual cleanup.",
+          "fingerprint": "canva-canva-s-new-ai-agent-what-physicians-can-do-with-it-passive-income-2026-12-12",
+          "flag": "Creative AI update",
+          "ai_event": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kNS1DVnlhZm9UaHZFLVJYcDdfbnJIa2d0eUhsOXZ4UjYtN1dGMVZTZ0g3bFhrcUsyQzJheFFfbHJzSDJqYUN5dEJxUDJsMGNDT05DREEwaWN2SHRScVlDdVoyYXJFM3U4T29fMw?oc=5"
+        },
+        {
+          "title": "Canva overhauls AI architecture to launch cost-efficient design assistant Cora - The Manila Times",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQU9lQXlsMUtXQ1FfQ1FaOEZuQ3hqZVpVX1BhV3pxLXg3ckNLOUxGZktqQjFCWnU3VkZGS1NEcWJtM01MbUIyQUVhLXR4Z3lBZW92akxnVTN2ZFA0OHJVdWF3YWZyRjdDb2RwYm9XZHpNRXBvbXZlRHFyakJxTFhZUzB4RDVUYXBNQ29ON1RMSzFZcXo2T244ZklLSUpRNEx0cFppcW1Fc3BsdlpkQWRQbXo1cWZoRkxjcFdOcGZvei1WLWJTQlZfOTZLM09lVUxvMW5aVjc0VERzQnUxZ1k4SFdXdkVUYWRO0gHuAUFVX3lxTE1qQTBwMDdwMHdpa1lCSkYxZmlNVkRPUDdlOHdSM1Q5N2l4TnQ1QVF5QVVvVVFSYWw5SEdOY212WDFISEM4czRDYzFHUHBvVHBtdjVaVE4xNUltV09UQXNkUjNZUDJCTmE5N09BVHcySGtsYm83UkRwN2JVaWhOOWt1VDRzb2RmbUJMQzEwaDZZUF9OWEFPZkpWLWVyMWsxZFFTZElFNGMxZ0R1T1o1emZyYmJETjVkQ054Rlg4ck9pbFllLVJPYko5VGNMa2ZhVnJTN3ZxeUhjdUNnbDQ0MXAtOFhNb3JGQmNCd0xNSFE?oc=5",
+          "source": "The Manila Times",
+          "summary": "Canva overhauls AI architecture to launch cost-efficient design assistant Cora The Manila Times",
+          "why": "Judge this change against a specific creative task, not the launch demo.",
+          "practical": "Try one non-sensitive brief and check what stays editable and what still needs manual cleanup.",
+          "fingerprint": "canva-canva-overhauls-ai-architecture-to-launch-cost-efficient-design-assist-2026-12-12",
+          "flag": "Creative AI update",
+          "ai_event": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQU9lQXlsMUtXQ1FfQ1FaOEZuQ3hqZVpVX1BhV3pxLXg3ckNLOUxGZktqQjFCWnU3VkZGS1NEcWJtM01MbUIyQUVhLXR4Z3lBZW92akxnVTN2ZFA0OHJVdWF3YWZyRjdDb2RwYm9XZHpNRXBvbXZlRHFyakJxTFhZUzB4RDVUYXBNQ29ON1RMSzFZcXo2T244ZklLSUpRNEx0cFppcW1Fc3BsdlpkQWRQbXo1cWZoRkxjcFdOcGZvei1WLWJTQlZfOTZLM09lVUxvMW5aVjc0VERzQnUxZ1k4SFdXdkVUYWRO0gHuAUFVX3lxTE1qQTBwMDdwMHdpa1lCSkYxZmlNVkRPUDdlOHdSM1Q5N2l4TnQ1QVF5QVVvVVFSYWw5SEdOY212WDFISEM4czRDYzFHUHBvVHBtdjVaVE4xNUltV09UQXNkUjNZUDJCTmE5N09BVHcySGtsYm83UkRwN2JVaWhOOWt1VDRzb2RmbUJMQzEwaDZZUF9OWEFPZkpWLWVyMWsxZFFTZElFNGMxZ0R1T1o1emZyYmJETjVkQ054Rlg4ck9pbFllLVJPYko5VGNMa2ZhVnJTN3ZxeUhjdUNnbDQ0MXAtOFhNb3JGQmNCd0xNSFE?oc=5"
+        },
+        {
+          "title": "The Daily Heller: ACME Novelty Vs. Chris Ware and the Exploding Box",
+          "url": "https://www.printmag.com/daily-heller/the-daily-heller-acme-novelty-vs-chris-ware-and-the-exploding-box",
+          "source": "PRINT Magazine",
+          "summary": "Ware's latest requires no signature. The post The Daily Heller: ACME Novelty Vs. Chris Ware and the Exploding Box appeared first on PRINT Magazine .",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "print-magazine-the-daily-heller-acme-novelty-vs-chris-ware-and-the-exploding-box-2026-12-12",
+          "flag": "Moodboard fuel"
+        },
+        {
+          "title": "Don’t wait for the 2027 iPads: Here are 3 reasons why I’d buy an iPad today",
+          "url": "https://www.creativebloq.com/news/dont-wait-for-the-2027-ipads-here-are-3-reasons-why-id-buy-an-ipad-today",
+          "source": "Creative Bloq",
+          "summary": "One of the things about being a tech journalist specialising in art, design and photography is that I get a lot of artists, designers and photographers asking me: what laptop/phone/tablet should I buy? Which you'd have to admit is a fair question, considering how many laptops, phones and tablets I review. In practice, though, there's rarely an easy or obvious answer. Instead, the poor recipient gets an endless barrag",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-don-t-wait-for-the-2027-ipads-here-are-3-reasons-why-i-d-buy-an-ipad-2026-12-12",
+          "flag": "Moodboard fuel"
+        },
+        {
+          "title": "Every RTX Spark PC I’ve tested so far has been a laptop – but this mini PC has the edge over all of them",
+          "url": "https://www.creativebloq.com/reviews/every-rtx-spark-pc-ive-tested-so-far-has-been-a-laptop-but-this-mini-pc-has-the-edge-over-all-of-them",
+          "source": "Creative Bloq",
+          "summary": "Every RTX Spark PC we’ve tested so far has been a laptop (and they’ve all been made by Asus, though MSI, Microsoft, and a lot of the other usual suspects make them too), so it’s good to see a desktop model emerge. This ProArt isn’t a tower case or even something like the Mac Studio, though, it’s something much smaller. We ran the GR1X (a name it’s tempting to pronounce as if the 1 were an i: Grix) through the Creativ",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-every-rtx-spark-pc-i-ve-tested-so-far-has-been-a-laptop-but-this-min-2026-12-12",
+          "flag": "Moodboard fuel"
+        },
+        {
+          "title": "The best Christmas gifts for creatives on the go",
+          "url": "https://www.creativebloq.com/deals/the-best-christmas-gifts-for-creatives-on-the-go",
+          "source": "Creative Bloq",
+          "summary": "If you're looking for Christmas gifts for the creative in your life, one avenue to explore is to think about things that will make their life easier when they travel or commute. Whether you're after something for a roving content creator, a digital artist who frequently works en plein air or a designer who commutes to and from a studio, travel gadgets and accessories are likely to be well received. Below we've picked",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-the-best-christmas-gifts-for-creatives-on-the-go-2026-12-12",
+          "flag": "Moodboard fuel"
+        },
+        {
+          "title": "What an artist really wants for Christmas",
+          "url": "https://www.creativebloq.com/deals/what-an-artist-really-wants-for-christmas",
+          "source": "Creative Bloq",
+          "summary": "Wondering what to get an artist for Christmas? Then you're in the right place, the Creative Bloq team spends many hours testing and writing about products for creatives all year long. Here, we've gathered some of our writer's most highly rated products to assemble an artist gift guide, with options for both traditional and digital artists. We've picked out some of the best art supplies for painting along with the bes",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-what-an-artist-really-wants-for-christmas-2026-12-12",
+          "flag": "Moodboard fuel"
+        },
+        {
+          "title": "Lady Gaga’s “dark and savage” Witcher 4 character is dividing gamers",
+          "url": "https://www.creativebloq.com/news/lady-gagas-dark-and-savage-witcher-4-character-is-dividing-gamers",
+          "source": "Creative Bloq",
+          "summary": "Lady Gaga will be in The Witcher 4. Developer CD PROJEKT RED revealed the actor and pop star's character in the game in a new cinematic trailer at The Game Awards 2026 in Los Angeles last night (below). Matthew Lewis, and Travis Fimmel also have roles, and the celebrity actors' in-game likenesses look strikingly realistic. That's testament to the game's visual fidelity, but is it what gamers want? Read our pick of th",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-lady-gaga-s-dark-and-savage-witcher-4-character-is-dividing-gamers-2026-12-12",
+          "flag": "Moodboard fuel"
+        }
+      ]
     }
   ]
 }
