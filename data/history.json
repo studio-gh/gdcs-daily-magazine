@@ -13428,6 +13428,297 @@
           "flag": "Moodboard fuel"
         }
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "title": "The Daily Edit",
+      "fingerprints": [
+        "creative-boom-made-identity-brings-the-bend-of-the-rhine-into-basel-s-beautiful-new-2026-12-15",
+        "creative-boom-lucas-dorado-s-visual-world-for-racquet-magazine-is-full-of-beauty-my-2026-12-15",
+        "creative-bloq-the-french-police-s-ironic-acab-logo-can-t-be-an-accident-2026-12-15",
+        "openai-openai-claims-chatgpt-will-use-your-computer-faster-than-you-can-with-2026-12-15",
+        "creative-boom-think-like-a-kid-and-draw-like-one-jesley-lau-makes-art-for-anyone-2026-12-15",
+        "adobe-could-miss-minutes-be-in-avengers-doomsday-we-created-an-animated-c-2026-12-15",
+        "adweek-adweek-creative-100-2027-now-open-for-nominations-adweek-2026-12-15",
+        "creative-boom-ellen-hanson-stretches-twists-and-distorts-fabric-to-make-paintings-t-2026-12-15",
+        "creative-bloq-create-your-own-avengers-doomsday-font-in-5-simple-steps-2026-12-15",
+        "creative-boom-lurpak-celebrates-the-imperfection-of-real-cooking-with-a-gloriously-c-2026-12-15",
+        "creative-boom-jussi-puikkonen-captures-the-peculiar-independence-of-finland-s-car-cu-2026-12-15",
+        "print-magazine-print-book-club-recap-seymour-chwast-2026-12-15",
+        "creative-boom-booms-shakes-2026-wrapped-a-year-of-consolidation-and-a-fresh-foc-2026-12-15",
+        "print-magazine-the-daily-heller-uncertainty-is-an-exact-science-2026-12-15",
+        "creative-bloq-historic-music-festival-s-viral-anti-ai-logo-sparks-fierce-debate-2026-12-15",
+        "google-gemini-blog-the-biggest-upgrade-to-gemini-live-yet-2026-12-15",
+        "openai-news-at-coderabbit-a-designer-turns-ideas-into-software-with-codex-2026-12-15",
+        "adobe-what-has-become-of-adobe-firefly-in-2026-foro3d-2026-12-15",
+        "midjourney-midjourney-v9-launches-with-thinking-mode-4k-upscaler-and-live-previe-2026-12-15",
+        "creative-bloq-quote-of-the-day-by-tim-minchin-art-is-not-just-content-ai-can-su-2026-12-15",
+        "creative-bloq-brad-bird-thinks-big-budget-animation-has-become-too-samey-and-ray-gu-2026-12-15",
+        "creative-bloq-huion-s-new-kamvas-12-gen-3-brings-pro-level-pen-tech-to-a-beginner-2026-12-15",
+        "creative-bloq-these-3d-optical-illusion-murals-have-been-blowing-minds-for-over-20-y-2026-12-15"
+      ],
+      "urls": [
+        "https://www.creativeboom.com/news/made-identity-brings-the-bend-of-the-rhine-into-basels-new-city-brand",
+        "https://www.creativeboom.com/inspiration/lucas-dorados-visual-world-for-racquet-magazine-is-full-of-beauty-mystery-and-nostalgia",
+        "https://www.creativebloq.com/news/the-french-polices-ironic-acab-logo-cant-be-an-accident",
+        "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+        "https://www.creativeboom.com/inspiration/think-like-a-kid-and-draw-like-one-jesley-lau-makes-art-for-anyone-whos-still-figuring-things-out",
+        "https://www.creativebloq.com/how-to/could-miss-minutes-be-in-avengers-doomsday-we-created-an-animated-countdown-using-adobe-after-effects",
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWWRfTWdaVlZoaWlJd1NlakxZODZ3YmR6Q21ZRFNHb1ozdzkwQWJlWUxtbEROWnJ5Q0pwWkd0NUs1cmtpMmFQZnpPUmJHaFNCVUh4bHFqdGpZTWJ0U2pHTmR6dU9FVUxkdlNfd2ZxSWFObDlLMnJJZlpqbnRUNWlNaGRscnlkdzN1cjJGQg?oc=5",
+        "https://www.creativeboom.com/inspiration/ellen-hanson-stretches-twists-and-distorts-fabric-to-make-paintings-that-mess-with-your-head",
+        "https://www.creativebloq.com/how-to/create-your-own-avengers-doomsday-font-in-5-simple-steps",
+        "https://www.creativeboom.com/news/lurpak-celebrates-the-imperfection-of-real-cooking-with-a-gloriously-chaotic-campaign",
+        "https://www.creativeboom.com/inspiration/jussi-puikkonen-captures-the-peculiar-independence-of-finlands-car-culture",
+        "https://www.printmag.com/book-club/print-book-club-recap-seymour-chwast",
+        "https://www.creativeboom.com/news/booms-shakes-2026-wrapped-from-industry-consolidation-to-a-new-focus-on-craft",
+        "https://www.printmag.com/daily-heller/the-daily-heller-uncertainty-is-an-exact-science",
+        "https://www.creativebloq.com/news/historic-music-festivals-anti-ai-logo-sparks-fierce-debate",
+        "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent",
+        "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcmVyRWktM1JIbzNNR1V4SGx6Q0UtQVBjalEyaXJ3SWp6Vm9hVzVKMmJxM25DbFVob3dndUViSm9zamJST1FUdHVma1RlcjlTQXdQRnk0Q2ZYazIzR2c1VDQwRUpIS2I3SjIzV3o1eV9maEVDNkp6NVJpWHJHdmx6amdKNWRLVG1x?oc=5",
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxNN19RbU9FMTZjRnREX1IwTVdNS3k3cXBZRThwekoySDNrVGZPZy1DM1AtNHp5Y3UxLTJQckd5YlNJSlU0ckdGdHVubXJSVXV1X2NoUHFEc084VG5FZXhQcUtRQ0sxVjRXVWluV01LbHNTdDZmak13RVkzM0RKeHJKMUZxSXN5a3FmVE9ESC1DVE5sd2JJWENSMWYzbFc?oc=5",
+        "https://www.creativebloq.com/news/quote-of-the-day-by-tim-minchin-art-is-not-just-content-ai-can-suck-my-b-lls",
+        "https://www.creativebloq.com/features/brad-bird-thinks-big-budget-animation-has-become-too-samey-and-ray-gunn-is-his-answer",
+        "https://www.creativebloq.com/news/huions-new-kamvas-12-gen-3-brings-pro-level-pen-tech-to-a-beginner-drawing-tablet",
+        "https://www.creativebloq.com/news/these-3d-optical-illusion-murals-have-been-blowing-minds-for-over-20-years"
+      ],
+      "stories": [
+        {
+          "title": "Made Identity brings the bend of the Rhine into Basel’s beautiful new city brand",
+          "url": "https://www.creativeboom.com/news/made-identity-brings-the-bend-of-the-rhine-into-basels-new-city-brand",
+          "source": "Creative Boom",
+          "summary": "Zurich agency Made Identity gives the Swiss city the unified branding it deserves. I’ve never been to Basel, Switzerland’s third-largest city, but I hear it’s lovely. Home to some 177,600 residents, i...",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-boom-made-identity-brings-the-bend-of-the-rhine-into-basel-s-beautiful-new-2026-12-15",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "Lucas Dorado’s visual world for Racquet Magazine is full of beauty, mystery and nostalgia",
+          "url": "https://www.creativeboom.com/inspiration/lucas-dorados-visual-world-for-racquet-magazine-is-full-of-beauty-mystery-and-nostalgia",
+          "source": "Creative Boom",
+          "summary": "The illustrator and motion artist from Lanzarote channelled his unique ‘night feeling’ into his identity for the Seaport Racquet Club. The world of tennis is full of visual cliches that a designer cou...",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-boom-lucas-dorado-s-visual-world-for-racquet-magazine-is-full-of-beauty-my-2026-12-15",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "The French police’s ironic ACAB logo can’t be an accident",
+          "url": "https://www.creativebloq.com/news/the-french-polices-ironic-acab-logo-cant-be-an-accident",
+          "source": "Creative Bloq",
+          "summary": "France's Police Nationale have released a new campaign slogan reading, \"Agir avec Courage Affronter avec Bravoure\" – ACAB for short. A phrase typically used by protesters to disavow law enforcement, the French police force's bold new campaign has stumped social media. Adorned with pro-police propaganda, the ACAB logo design reads as an almost comical juxtaposition, sparking rapturous mockery online. But a closer insp",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-the-french-police-s-ironic-acab-logo-can-t-be-an-accident-2026-12-15",
+          "flag": "Client reference"
+        },
+        {
+          "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+          "source": "The Verge",
+          "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, […]",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "openai-openai-claims-chatgpt-will-use-your-computer-faster-than-you-can-with-2026-12-15",
+          "flag": "Tool test"
+        },
+        {
+          "title": "‘Think like a kid and draw like one’: Jesley Lau makes art for anyone who’s still figuring things out",
+          "url": "https://www.creativeboom.com/inspiration/think-like-a-kid-and-draw-like-one-jesley-lau-makes-art-for-anyone-whos-still-figuring-things-out",
+          "source": "Creative Boom",
+          "summary": "The Hong Kong-born artist turns daily observations, private thoughts and the occasional existential wobble into warm, funny illustrations. For Jesley Lau, becoming an artist wasn’t exactly part of the...",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-boom-think-like-a-kid-and-draw-like-one-jesley-lau-makes-art-for-anyone-2026-12-15",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "Could Miss Minutes be in Avengers Doomsday? - We created an animated countdown using Adobe After Effects",
+          "url": "https://www.creativebloq.com/how-to/could-miss-minutes-be-in-avengers-doomsday-we-created-an-animated-countdown-using-adobe-after-effects",
+          "source": "Creative Bloq",
+          "summary": "Don't panic; there are no Avengers: Doomsday spoilers here. But as a huge Marvel nerd, I can't contain my excitement over the upcoming title, expected to be the biggest blockbuster since Endgame (can you believe this was over 7 years ago??). I found myself starting to literally count down the days until Doomsday after I pre-booked my cinema tickets, so I asked our resident artist Phoebe Shore to put together a Miss-M",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "adobe-could-miss-minutes-be-in-avengers-doomsday-we-created-an-animated-c-2026-12-15",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "ADWEEK Creative 100 2027 Now Open for Nominations - ADWEEK",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWWRfTWdaVlZoaWlJd1NlakxZODZ3YmR6Q21ZRFNHb1ozdzkwQWJlWUxtbEROWnJ5Q0pwWkd0NUs1cmtpMmFQZnpPUmJHaFNCVUh4bHFqdGpZTWJ0U2pHTmR6dU9FVUxkdlNfd2ZxSWFObDlLMnJJZlpqbnRUNWlNaGRscnlkdzN1cjJGQg?oc=5",
+          "source": "ADWEEK",
+          "summary": "ADWEEK Creative 100 2027 Now Open for Nominations ADWEEK",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "adweek-adweek-creative-100-2027-now-open-for-nominations-adweek-2026-12-15",
+          "flag": "Client reference"
+        },
+        {
+          "title": "Ellen Hanson stretches, twists and distorts fabric to make paintings that mess with your head",
+          "url": "https://www.creativeboom.com/inspiration/ellen-hanson-stretches-twists-and-distorts-fabric-to-make-paintings-that-mess-with-your-head",
+          "source": "Creative Boom",
+          "summary": "From underwater swimmers to Olympic figure skaters, the Mexico City-based artist paints on jersey and lycra, manipulating her canvases to create strange yet familiar scenes. Ellen Hanson is a Mexico C...",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-boom-ellen-hanson-stretches-twists-and-distorts-fabric-to-make-paintings-t-2026-12-15",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "Create your own Avengers: Doomsday font in 5 simple steps",
+          "url": "https://www.creativebloq.com/how-to/create-your-own-avengers-doomsday-font-in-5-simple-steps",
+          "source": "Creative Bloq",
+          "summary": "With Avengers: Doomsday mere days away (16 December, folks, hang in there), we're bursting with excitement, with seemingly nowhere to put it. If you want to channel your energy into something creative, why not try your hand at some Doomsday-inspired typography? In this tutorial, our arty whizz Phoebe Shore takes you through how to create your own custom fonts. All you'll need is your trusty drawing tablet and a stylu",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-create-your-own-avengers-doomsday-font-in-5-simple-steps-2026-12-15",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "Lurpak celebrates the imperfection of real cooking with a gloriously chaotic campaign",
+          "url": "https://www.creativeboom.com/news/lurpak-celebrates-the-imperfection-of-real-cooking-with-a-gloriously-chaotic-campaign",
+          "source": "Creative Boom",
+          "summary": "Created by House of Oddities, ‘Make It Yours’ recognises that great food doesn’t have to be perfect to be worth celebrating. At Christmas, there’s immense pressure to have everything perfect. After al...",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-boom-lurpak-celebrates-the-imperfection-of-real-cooking-with-a-gloriously-c-2026-12-15",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "Jussi Puikkonen captures the peculiar independence of Finland’s car culture",
+          "url": "https://www.creativeboom.com/inspiration/jussi-puikkonen-captures-the-peculiar-independence-of-finlands-car-culture",
+          "source": "Creative Boom",
+          "summary": "In his latest photo book, Jussi Puikkonen explores the hidden connections being made among Finnish motorists. With more young people choosing not to learn to drive, and fuel costs making people think...",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-boom-jussi-puikkonen-captures-the-peculiar-independence-of-finland-s-car-cu-2026-12-15",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "PRINT Book Club Recap: Seymour Chwast",
+          "url": "https://www.printmag.com/book-club/print-book-club-recap-seymour-chwast",
+          "source": "PRINT Magazine",
+          "summary": "In the latest PRINT Book Club, Seymour Chwast, cofounder of Push Pin Studios, discussed how a shy kid from Coney Island transformed into a lifelong designer who is still publishing at 95 years old, after seven decades of creative work. The post PRINT Book Club Recap: Seymour Chwast appeared first on PRINT Magazine .",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "print-magazine-print-book-club-recap-seymour-chwast-2026-12-15",
+          "flag": "Design-ops lesson"
+        },
+        {
+          "title": "Booms & Shakes: 2026 wrapped – a year of consolidation and a fresh focus on craft",
+          "url": "https://www.creativeboom.com/news/booms-shakes-2026-wrapped-from-industry-consolidation-to-a-new-focus-on-craft",
+          "source": "Creative Boom",
+          "summary": "We look at December’s big developments, then sum up the last 12 months as a whole for the creative industries. Strap in tight! When I launched Booms & Shakes in September 2025, I had two aims. First,...",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-boom-booms-shakes-2026-wrapped-a-year-of-consolidation-and-a-fresh-foc-2026-12-15",
+          "flag": "Design-ops lesson"
+        },
+        {
+          "title": "The Daily Heller: Uncertainty is an Exact Science",
+          "url": "https://www.printmag.com/daily-heller/the-daily-heller-uncertainty-is-an-exact-science",
+          "source": "PRINT Magazine",
+          "summary": "'Uncertainty and the Quantum Revolution' marks 100 years since Werner Heisenberg’s uncertainty principle was revealed. The post The Daily Heller: Uncertainty is an Exact Science appeared first on PRINT Magazine .",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "print-magazine-the-daily-heller-uncertainty-is-an-exact-science-2026-12-15",
+          "flag": "Design-ops lesson"
+        },
+        {
+          "title": "Historic music festival's viral anti-AI logo sparks fierce debate",
+          "url": "https://www.creativebloq.com/news/historic-music-festivals-anti-ai-logo-sparks-fierce-debate",
+          "source": "Creative Bloq",
+          "summary": "Eurovision logos often cause controversy. Now the song contest's precursor is provoking just as much discussion. The hand-drawn Sanremo 77 logo makes a striking anti-AI statement that's been embraced by some and gone over the heads of others, while graphic designers debate whether it's even really a logo. Brands are making their own version, and there are lots of memes and attempts to 'fix' the design. But does some ",
+          "why": "Judge this change against a specific creative task, not the launch demo.",
+          "practical": "Try one non-sensitive brief and check what stays editable and what still needs manual cleanup.",
+          "fingerprint": "creative-bloq-historic-music-festival-s-viral-anti-ai-logo-sparks-fierce-debate-2026-12-15",
+          "flag": "Creative AI update",
+          "ai_event": "https://www.creativebloq.com/news/historic-music-festivals-anti-ai-logo-sparks-fierce-debate"
+        },
+        {
+          "title": "The biggest upgrade to Gemini Live yet",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent",
+          "source": "Google Gemini Blog",
+          "summary": "Ask Gemini animation",
+          "why": "Judge this change against a specific creative task, not the launch demo.",
+          "practical": "Try one non-sensitive brief and check what stays editable and what still needs manual cleanup.",
+          "fingerprint": "google-gemini-blog-the-biggest-upgrade-to-gemini-live-yet-2026-12-15",
+          "flag": "Creative AI update",
+          "ai_event": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent"
+        },
+        {
+          "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+          "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+          "source": "OpenAI News",
+          "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+          "why": "Judge this change against a specific creative task, not the launch demo.",
+          "practical": "Try one non-sensitive brief and check what stays editable and what still needs manual cleanup.",
+          "fingerprint": "openai-news-at-coderabbit-a-designer-turns-ideas-into-software-with-codex-2026-12-15",
+          "flag": "Creative AI update",
+          "ai_event": "https://openai.com/business/customer-stories/coderabbit-design-production-codex"
+        },
+        {
+          "title": "What has become of Adobe Firefly in 2026? - Foro3D",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcmVyRWktM1JIbzNNR1V4SGx6Q0UtQVBjalEyaXJ3SWp6Vm9hVzVKMmJxM25DbFVob3dndUViSm9zamJST1FUdHVma1RlcjlTQXdQRnk0Q2ZYazIzR2c1VDQwRUpIS2I3SjIzV3o1eV9maEVDNkp6NVJpWHJHdmx6amdKNWRLVG1x?oc=5",
+          "source": "Foro3D",
+          "summary": "What has become of Adobe Firefly in 2026? Foro3D",
+          "why": "Judge this change against a specific creative task, not the launch demo.",
+          "practical": "Try one non-sensitive brief and check what stays editable and what still needs manual cleanup.",
+          "fingerprint": "adobe-what-has-become-of-adobe-firefly-in-2026-foro3d-2026-12-15",
+          "flag": "Creative AI update",
+          "ai_event": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcmVyRWktM1JIbzNNR1V4SGx6Q0UtQVBjalEyaXJ3SWp6Vm9hVzVKMmJxM25DbFVob3dndUViSm9zamJST1FUdHVma1RlcjlTQXdQRnk0Q2ZYazIzR2c1VDQwRUpIS2I3SjIzV3o1eV9maEVDNkp6NVJpWHJHdmx6amdKNWRLVG1x?oc=5"
+        },
+        {
+          "title": "Midjourney V9 launches with Thinking mode, 4K upscaler and live preview - Pasquale Pillitteri",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNN19RbU9FMTZjRnREX1IwTVdNS3k3cXBZRThwekoySDNrVGZPZy1DM1AtNHp5Y3UxLTJQckd5YlNJSlU0ckdGdHVubXJSVXV1X2NoUHFEc084VG5FZXhQcUtRQ0sxVjRXVWluV01LbHNTdDZmak13RVkzM0RKeHJKMUZxSXN5a3FmVE9ESC1DVE5sd2JJWENSMWYzbFc?oc=5",
+          "source": "Pasquale Pillitteri",
+          "summary": "Midjourney V9 launches with Thinking mode, 4K upscaler and live preview Pasquale Pillitteri",
+          "why": "Judge this change against a specific creative task, not the launch demo.",
+          "practical": "Try one non-sensitive brief and check what stays editable and what still needs manual cleanup.",
+          "fingerprint": "midjourney-midjourney-v9-launches-with-thinking-mode-4k-upscaler-and-live-previe-2026-12-15",
+          "flag": "Creative AI update",
+          "ai_event": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNN19RbU9FMTZjRnREX1IwTVdNS3k3cXBZRThwekoySDNrVGZPZy1DM1AtNHp5Y3UxLTJQckd5YlNJSlU0ckdGdHVubXJSVXV1X2NoUHFEc084VG5FZXhQcUtRQ0sxVjRXVWluV01LbHNTdDZmak13RVkzM0RKeHJKMUZxSXN5a3FmVE9ESC1DVE5sd2JJWENSMWYzbFc?oc=5"
+        },
+        {
+          "title": "Quote of the day by Tim Minchin: \"Art is not just content... AI can suck my b*lls\"",
+          "url": "https://www.creativebloq.com/news/quote-of-the-day-by-tim-minchin-art-is-not-just-content-ai-can-suck-my-b-lls",
+          "source": "Creative Bloq",
+          "summary": "It seems fair to say that opinions on AI are more polarised than ever. For every evangelist, there's someone who sees it as an existential threat to their career – or their species. And then, of course, there are the implications for creativity. AI can create ever more realistic content these days. Gone are the days of Will Smith eating spaghetti . Now it's harder than ever to spot an AI video, let alone image. And w",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-quote-of-the-day-by-tim-minchin-art-is-not-just-content-ai-can-su-2026-12-15",
+          "flag": "Client reference"
+        },
+        {
+          "title": "Brad Bird thinks big-budget animation has become too samey, and Ray Gunn is his answer",
+          "url": "https://www.creativebloq.com/features/brad-bird-thinks-big-budget-animation-has-become-too-samey-and-ray-gunn-is-his-answer",
+          "source": "Creative Bloq",
+          "summary": "Ray Gunn Director: Brad Bird (The Incredibles, Ratatouille, The Iron Giant) Studio: Skydance Animation / Cinesite Voice cast: Sam Rockwell, Scarlett Johansson, Tom Waits, Bobby Cannavale and Michelle Rodriguez Release: In select cinemas from 4 December 2026; Netflix from 18 December Quick read: Brad Bird discusses Ray Gunn, his Streamline Deco noir, in cinemas now and on Netflix from 18 December, and why animation ne",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-brad-bird-thinks-big-budget-animation-has-become-too-samey-and-ray-gu-2026-12-15",
+          "flag": "Moodboard fuel"
+        },
+        {
+          "title": "Huion's new Kamvas 12 (Gen 3) brings pro-level pen tech to a beginner drawing tablet",
+          "url": "https://www.creativebloq.com/news/huions-new-kamvas-12-gen-3-brings-pro-level-pen-tech-to-a-beginner-drawing-tablet",
+          "source": "Creative Bloq",
+          "summary": "Quick read: Huion Kamvas 12 (Gen 3) The Huion Kamvas 12 (Gen 3) is a 12.2-inch beginner pen display with the PenTech 4.0 stylus (16,384 pressure levels, 2g initial activation force), a fully laminated 1920 x 1200 screen and two physical dials, launching on 15 December for $239 / £219 with a stand ($229 / £209 for the tablet alone). Huion has announced the Kamvas 12 (Gen 3), a 12.2-inch pen display for beginners, art ",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-huion-s-new-kamvas-12-gen-3-brings-pro-level-pen-tech-to-a-beginner-2026-12-15",
+          "flag": "Moodboard fuel"
+        },
+        {
+          "title": "These 3D optical illusion murals have been blowing minds for over 20 years",
+          "url": "https://www.creativebloq.com/news/these-3d-optical-illusion-murals-have-been-blowing-minds-for-over-20-years",
+          "source": "Creative Bloq",
+          "summary": "Ah, optical illusions. We've been covering the things for a while here at Creative Bloq, and if I'm being honest, we're probably pretty jaded about them. It's just hard to keep being impressed by a thing-that-looks-like-another-thing. But sometimes, very occasionally, one turns up and blows us away. Carl Leck's trompe-l'œil murals have been popping up around Indianapolis for over 20 years, and each one is a portal to",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-these-3d-optical-illusion-murals-have-been-blowing-minds-for-over-20-y-2026-12-15",
+          "flag": "Moodboard fuel"
+        }
+      ]
     }
   ]
 }
