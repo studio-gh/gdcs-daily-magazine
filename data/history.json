@@ -13695,6 +13695,321 @@
           "flag": "Moodboard fuel"
         }
       ]
+    },
+    {
+      "date": "2026-12-16",
+      "title": "The Daily Edit",
+      "fingerprints": [
+        "creative-boom-instead-of-selling-the-object-i-turn-the-object-itself-into-a-piece-2026-12-16",
+        "creative-boom-lucas-dorado-s-visual-world-for-racquet-magazine-is-full-of-beauty-my-2026-12-16",
+        "openai-openai-s-new-ads-turn-a-single-day-into-a-movie-trailer-to-humanize-ch-2026-12-16",
+        "the-verge-bluesky-gets-an-edit-button-2026-12-16",
+        "creative-boom-made-identity-brings-the-bend-of-the-rhine-into-basel-s-beautiful-new-2026-12-16",
+        "the-verge-of-course-the-avengers-sat-down-with-kai-cenat-2026-12-16",
+        "creative-bloq-is-stunt-merch-the-ultimate-slept-on-branding-tool-2026-12-16",
+        "creative-boom-think-like-a-kid-and-draw-like-one-jesley-lau-makes-art-for-anyone-2026-12-16",
+        "creative-bloq-my-top-12-creative-gifts-under-50-that-will-deliver-before-christmas-2026-12-16",
+        "creative-bloq-want-some-doomsday-stocking-fillers-i-ve-found-some-epic-merch-2026-12-16",
+        "creative-boom-ellen-hanson-stretches-twists-and-distorts-fabric-to-make-paintings-t-2026-12-16",
+        "creative-boom-lurpak-celebrates-the-imperfection-of-real-cooking-with-a-gloriously-c-2026-12-16",
+        "creative-boom-jussi-puikkonen-captures-the-peculiar-independence-of-finland-s-car-cu-2026-12-16",
+        "print-magazine-print-book-club-recap-seymour-chwast-2026-12-16",
+        "figma-december-updates-to-the-figma-agent-2026-12-16",
+        "claude-changelog-claude-design-is-now-built-into-claude-2026-12-16",
+        "figma-the-future-of-web-design-connecting-figma-ai-and-wordpress-tekedia-2026-12-16",
+        "canva-canva-brings-22-ai-models-for-image-video-and-audio-generation-into-d-2026-12-16",
+        "canva-canva-relaunches-dream-lab-for-ai-video-generation-petapixel-2026-12-16",
+        "creative-boom-booms-shakes-2026-wrapped-a-year-of-consolidation-and-a-fresh-foc-2026-12-16",
+        "print-magazine-the-daily-heller-the-evil-genius-of-caricature-is-a-law-unto-himself-2026-12-16",
+        "print-magazine-the-daily-heller-uncertainty-is-an-exact-science-2026-12-16",
+        "creative-bloq-15-unusual-creative-christmas-gift-ideas-you-might-not-have-considered-2026-12-16",
+        "creative-bloq-these-10-indie-video-games-reminded-me-why-i-love-video-games-2026-12-16",
+        "creative-bloq-maxon-cinema-4d-2027-review-finally-some-features-that-might-make-yo-2026-12-16"
+      ],
+      "urls": [
+        "https://www.creativeboom.com/inspiration/instead-of-selling-the-object-i-turn-the-object-itself-into-a-piece-of-art-sainte-maria-on-finding-beauty-in-the-everyday",
+        "https://www.creativeboom.com/inspiration/lucas-dorados-visual-world-for-racquet-magazine-is-full-of-beauty-mystery-and-nostalgia",
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUTNwZGVZTGJsWVhEb01leGVNeXY3ZmZ0c1BNTkd5RnBKOG9CMUI0cGx6eEs3VVdWejhiYTlhcmFBRjg3c3J4WGxvSXp3anYtN0g5aTFnWEhiMXFhaDZHaXZQdHJKU25uMHpPalV1dUtpR1BuaE11ZUJrQWFqWXFCTzZlWWFOamJXTENHVnEwbXhCYmtzSGVwYzBpZEhQTUJlZmFrVWUyNUVMQ2Z6dlE?oc=5",
+        "https://www.theverge.com/tech/1056900/bluesky-post-edit-button",
+        "https://www.creativeboom.com/news/made-identity-brings-the-bend-of-the-rhine-into-basels-new-city-brand",
+        "https://www.theverge.com/entertainment/1056025/avenders-doomsday-kai-cenat-content-creators-streamers",
+        "https://www.creativebloq.com/features/is-stunt-merch-the-ultimate-slept-on-branding-tool",
+        "https://www.creativeboom.com/inspiration/think-like-a-kid-and-draw-like-one-jesley-lau-makes-art-for-anyone-whos-still-figuring-things-out",
+        "https://www.creativebloq.com/deals/my-top-12-creative-gifts-under-usd50-that-will-deliver-before-christmas",
+        "https://www.creativebloq.com/deals/want-some-doomsday-stocking-fillers-ive-found-some-epic-merch",
+        "https://www.creativeboom.com/inspiration/ellen-hanson-stretches-twists-and-distorts-fabric-to-make-paintings-that-mess-with-your-head",
+        "https://www.creativeboom.com/news/lurpak-celebrates-the-imperfection-of-real-cooking-with-a-gloriously-chaotic-campaign",
+        "https://www.creativeboom.com/inspiration/jussi-puikkonen-captures-the-peculiar-independence-of-finlands-car-culture",
+        "https://www.printmag.com/book-club/print-book-club-recap-seymour-chwast",
+        "https://www.figma.com/release-notes?title=december-updates-to-the-figma-agent",
+        "https://claude.com/changelog/claude-design-built-into-claude",
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNGZtM2pUOTEyM2pkM0lBN0l6dXN4T2NYVWVCQmVnS29tWDloakNmWUJGRzI5UjJQR0w0RFZqVkhUNWw2N2pseENFUzljRFNVV3VRQkZOZ1U1aDdET1BTeU5CUDM4TThyaGdmWEhGbXJqSnl3NTE4OHBwdEhXS0R3RWpfazloei1YWG44?oc=5",
+        "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPT29BMlNKQjJ0eEFrWFpyZ09FeVpqWXNVYnFOZDBEOHd3RnUzU3h6Skp4d1A3SEZDR1R2RE04QmpldEhYVGFraDVDTkxMSXFEaWlPSGFKVkFrQlVMMVhTekZ1YjVvUGl1MVNrSUV5Z25ZRjlvWVU3c2RveXVKN2M0QXNIWTdOcVFpakMtNll2NWJUU2laWmRfVFd1WGVxVUhJVlM4bmF3Z2NiR1J1WEd5ajhERWVwSl9rVnZ0YVR6bFJFLUtyU0pxMnF4WDBHNU1hZkpLQmFOM0JWcHlZTEZB0gHkAUFVX3lxTE5RdFJ0RnV5VTVvbU9HU0pzNHc1c1NONjhZZllsbWF1QmVnY1dYMXEtRDZnNVZSaXE1dWtGeXY4Qm1fU1lVUnp4eXlqZ0NfQzc3ZC01UnplOWdUbVlPbGk3eUoxbVIwUmFFQ01LdkF4cnY4cmpzU0ZfVURvSXZpV0pLalhsUk9IaWxaSlBSMDBvYUhiNlplM3Y4LTBmLWprcUNLbWRJbTcwYU1nNEFWXzJ4ZFdlelctbEw2LTEtbVVwM1A4Q0FoR3hKSHJjak1PTGItclpXajNzNjRKY3RxMmhUT1cweQ?oc=5",
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTDlETEphMWlJcFVUdGtjZkIxMVVHQUFvMTZnLXRhZmZsc1hjYktjaUpzTTM1Szg2UGVqaC1WbGMyX3QycFYxZEFkdFpoc2R1RmZTYWtWWlRYNG9pNmpIdU1fbERnamZacXBMLUNTU0NadEY3dzhQS09TZm0tajdySkkzZllSc2lpcnl0dg?oc=5",
+        "https://www.creativeboom.com/news/booms-shakes-2026-wrapped-from-industry-consolidation-to-a-new-focus-on-craft",
+        "https://www.printmag.com/daily-heller/the-daily-heller-the-evil-genius-of-caricature-is-a-law-unto-himself",
+        "https://www.printmag.com/daily-heller/the-daily-heller-uncertainty-is-an-exact-science",
+        "https://www.creativebloq.com/deals/12-unusual-creative-christmas-gift-ideas-you-might-not-have-considered",
+        "https://www.creativebloq.com/features/these-10-indie-video-games-reminded-me-why-i-love-video-games",
+        "https://www.creativebloq.com/reviews/maxon-cinema-4d-2027-review-finally-some-features-that-might-make-you-want-to-leave-autodesk-behind"
+      ],
+      "stories": [
+        {
+          "title": "‘Instead of selling the object, I turn the object itself into a piece of art’: Sainte Maria on finding beauty in the everyday",
+          "url": "https://www.creativeboom.com/inspiration/instead-of-selling-the-object-i-turn-the-object-itself-into-a-piece-of-art-sainte-maria-on-finding-beauty-in-the-everyday",
+          "source": "Creative Boom",
+          "summary": "Adopting the visual language of advertising, the illustrator turns fashion, packaging and everyday objects into crisp, playful paintings. Look through Sainte Maria’s work, and you might find yourself...",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-boom-instead-of-selling-the-object-i-turn-the-object-itself-into-a-piece-2026-12-16",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "Lucas Dorado’s visual world for Racquet Magazine is full of beauty, mystery and nostalgia",
+          "url": "https://www.creativeboom.com/inspiration/lucas-dorados-visual-world-for-racquet-magazine-is-full-of-beauty-mystery-and-nostalgia",
+          "source": "Creative Boom",
+          "summary": "The illustrator and motion artist from Lanzarote channelled his unique ‘night feeling’ into his identity for the Seaport Racquet Club. The world of tennis is full of visual cliches that a designer cou...",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-boom-lucas-dorado-s-visual-world-for-racquet-magazine-is-full-of-beauty-my-2026-12-16",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "OpenAI's New Ads Turn a Single Day Into a Movie Trailer to Humanize ChatGPT - ADWEEK",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUTNwZGVZTGJsWVhEb01leGVNeXY3ZmZ0c1BNTkd5RnBKOG9CMUI0cGx6eEs3VVdWejhiYTlhcmFBRjg3c3J4WGxvSXp3anYtN0g5aTFnWEhiMXFhaDZHaXZQdHJKU25uMHpPalV1dUtpR1BuaE11ZUJrQWFqWXFCTzZlWWFOamJXTENHVnEwbXhCYmtzSGVwYzBpZEhQTUJlZmFrVWUyNUVMQ2Z6dlE?oc=5",
+          "source": "ADWEEK",
+          "summary": "OpenAI's New Ads Turn a Single Day Into a Movie Trailer to Humanize ChatGPT ADWEEK",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "openai-openai-s-new-ads-turn-a-single-day-into-a-movie-trailer-to-humanize-ch-2026-12-16",
+          "flag": "Client reference"
+        },
+        {
+          "title": "Bluesky gets an edit button",
+          "url": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button",
+          "source": "The Verge",
+          "summary": "Bluesky is now testing a way to edit posts. The feature is available in beta, and you can access it from Settings > Beta features. The edit tool gives you five minutes to edit a post after you publish it. You can only correct text in the post. While you aren't able to edit images […]",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "the-verge-bluesky-gets-an-edit-button-2026-12-16",
+          "flag": "Tool test"
+        },
+        {
+          "title": "Made Identity brings the bend of the Rhine into Basel’s beautiful new city brand",
+          "url": "https://www.creativeboom.com/news/made-identity-brings-the-bend-of-the-rhine-into-basels-new-city-brand",
+          "source": "Creative Boom",
+          "summary": "Zurich agency Made Identity gives the Swiss city the unified branding it deserves. I’ve never been to Basel, Switzerland’s third-largest city, but I hear it’s lovely. Home to some 177,600 residents, i...",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-boom-made-identity-brings-the-bend-of-the-rhine-into-basel-s-beautiful-new-2026-12-16",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "Of course the Avengers sat down with Kai Cenat",
+          "url": "https://www.theverge.com/entertainment/1056025/avenders-doomsday-kai-cenat-content-creators-streamers",
+          "source": "The Verge",
+          "summary": "As common as it has become for people to insist that no one is interested in seeing more Marvel movies, the hype around Avengers: Doomsday has been building up in the days before its debut this Friday. As per usual, the film's cast has been doing softball chats with various news outlets, which has led […]",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "the-verge-of-course-the-avengers-sat-down-with-kai-cenat-2026-12-16",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "Is ‘stunt merch’ the ultimate slept on branding tool?",
+          "url": "https://www.creativebloq.com/features/is-stunt-merch-the-ultimate-slept-on-branding-tool",
+          "source": "Creative Bloq",
+          "summary": "It's recently been brought to my attention that Cheesecake Factory (yes, the chain restaurant) released a line of merch in collaboration with influencer Cole Poska. If this means nothing to you, that doesn't matter – it's just one of many in the ever-growing pile of social-first merch drops. What do I mean by this? Essentially, it's stunt merch made to cause a stir on socials and garner a bit of much-needed hype in t",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-is-stunt-merch-the-ultimate-slept-on-branding-tool-2026-12-16",
+          "flag": "Client reference"
+        },
+        {
+          "title": "‘Think like a kid and draw like one’: Jesley Lau makes art for anyone who’s still figuring things out",
+          "url": "https://www.creativeboom.com/inspiration/think-like-a-kid-and-draw-like-one-jesley-lau-makes-art-for-anyone-whos-still-figuring-things-out",
+          "source": "Creative Boom",
+          "summary": "The Hong Kong-born artist turns daily observations, private thoughts and the occasional existential wobble into warm, funny illustrations. For Jesley Lau, becoming an artist wasn’t exactly part of the...",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-boom-think-like-a-kid-and-draw-like-one-jesley-lau-makes-art-for-anyone-2026-12-16",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "My top 12 creative gifts under $50 that will deliver before Christmas",
+          "url": "https://www.creativebloq.com/deals/my-top-12-creative-gifts-under-usd50-that-will-deliver-before-christmas",
+          "source": "Creative Bloq",
+          "summary": "Christmas is next week, but it's not too late to get some awesome stocking stuffers delivered for you or a loved one in time. And I'm also not talking about plastic fantastic tat, destined for the landfill. Here are 13 really cool present ideas that I would personally own, that will get to you in time! From a Goose throw to a pair of excellent budget in-ear monitors that come with a bass boost switch, these are fun, ",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-my-top-12-creative-gifts-under-50-that-will-deliver-before-christmas-2026-12-16",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "Want some Doomsday stocking fillers? I’ve found some epic merch",
+          "url": "https://www.creativebloq.com/deals/want-some-doomsday-stocking-fillers-ive-found-some-epic-merch",
+          "source": "Creative Bloq",
+          "summary": "Just one more sleep until Avengers: Doomsday (at least for us in the UK), and as a huge Marvel nerd it feels like Christmas Eve! Is there such a thing as Doomsday-eve? EvesDay? Doomseve? Nevermind. To help channel some of my nervous excitement, I've put together a collection of exciting Doomsday merch below, all arriving before Christmas to help you plan for any movie theatre attire, stocking fillers, or general gift",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-want-some-doomsday-stocking-fillers-i-ve-found-some-epic-merch-2026-12-16",
+          "flag": "Client reference"
+        },
+        {
+          "title": "Ellen Hanson stretches, twists and distorts fabric to make paintings that mess with your head",
+          "url": "https://www.creativeboom.com/inspiration/ellen-hanson-stretches-twists-and-distorts-fabric-to-make-paintings-that-mess-with-your-head",
+          "source": "Creative Boom",
+          "summary": "From underwater swimmers to Olympic figure skaters, the Mexico City-based artist paints on jersey and lycra, manipulating her canvases to create strange yet familiar scenes. Ellen Hanson is a Mexico C...",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-boom-ellen-hanson-stretches-twists-and-distorts-fabric-to-make-paintings-t-2026-12-16",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "Lurpak celebrates the imperfection of real cooking with a gloriously chaotic campaign",
+          "url": "https://www.creativeboom.com/news/lurpak-celebrates-the-imperfection-of-real-cooking-with-a-gloriously-chaotic-campaign",
+          "source": "Creative Boom",
+          "summary": "Created by House of Oddities, ‘Make It Yours’ recognises that great food doesn’t have to be perfect to be worth celebrating. At Christmas, there’s immense pressure to have everything perfect. After al...",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-boom-lurpak-celebrates-the-imperfection-of-real-cooking-with-a-gloriously-c-2026-12-16",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "Jussi Puikkonen captures the peculiar independence of Finland’s car culture",
+          "url": "https://www.creativeboom.com/inspiration/jussi-puikkonen-captures-the-peculiar-independence-of-finlands-car-culture",
+          "source": "Creative Boom",
+          "summary": "In his latest photo book, Jussi Puikkonen explores the hidden connections being made among Finnish motorists. With more young people choosing not to learn to drive, and fuel costs making people think...",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-boom-jussi-puikkonen-captures-the-peculiar-independence-of-finland-s-car-cu-2026-12-16",
+          "flag": "Design-ops lesson"
+        },
+        {
+          "title": "PRINT Book Club Recap: Seymour Chwast",
+          "url": "https://www.printmag.com/book-club/print-book-club-recap-seymour-chwast",
+          "source": "PRINT Magazine",
+          "summary": "In the latest PRINT Book Club, Seymour Chwast, cofounder of Push Pin Studios, discussed how a shy kid from Coney Island transformed into a lifelong designer who is still publishing at 95 years old, after seven decades of creative work. The post PRINT Book Club Recap: Seymour Chwast appeared first on PRINT Magazine .",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "print-magazine-print-book-club-recap-seymour-chwast-2026-12-16",
+          "flag": "Design-ops lesson"
+        },
+        {
+          "title": "December updates to the Figma agent",
+          "url": "https://www.figma.com/release-notes?title=december-updates-to-the-figma-agent",
+          "source": "Figma Release Notes",
+          "summary": "New ways to work with the Figma agent.",
+          "why": "Judge this change against a specific creative task, not the launch demo.",
+          "practical": "Try one non-sensitive brief and check what stays editable and what still needs manual cleanup.",
+          "fingerprint": "figma-december-updates-to-the-figma-agent-2026-12-16",
+          "flag": "Creative AI update",
+          "ai_event": "https://www.figma.com/release-notes?title=december-updates-to-the-figma-agent"
+        },
+        {
+          "title": "Claude Design is now built into Claude",
+          "url": "https://claude.com/changelog/claude-design-built-into-claude",
+          "source": "Claude Changelog",
+          "summary": "Claude Design is now built into Claude is a fresh signal from Claude Changelog.",
+          "why": "Judge this change against a specific creative task, not the launch demo.",
+          "practical": "Try one non-sensitive brief and check what stays editable and what still needs manual cleanup.",
+          "fingerprint": "claude-changelog-claude-design-is-now-built-into-claude-2026-12-16",
+          "flag": "Creative AI update",
+          "ai_event": "https://claude.com/changelog/claude-design-built-into-claude"
+        },
+        {
+          "title": "The Future of Web Design: Connecting Figma, AI and WordPress - Tekedia",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNGZtM2pUOTEyM2pkM0lBN0l6dXN4T2NYVWVCQmVnS29tWDloakNmWUJGRzI5UjJQR0w0RFZqVkhUNWw2N2pseENFUzljRFNVV3VRQkZOZ1U1aDdET1BTeU5CUDM4TThyaGdmWEhGbXJqSnl3NTE4OHBwdEhXS0R3RWpfazloei1YWG44?oc=5",
+          "source": "Tekedia",
+          "summary": "The Future of Web Design: Connecting Figma, AI and WordPress Tekedia",
+          "why": "Judge this change against a specific creative task, not the launch demo.",
+          "practical": "Try one non-sensitive brief and check what stays editable and what still needs manual cleanup.",
+          "fingerprint": "figma-the-future-of-web-design-connecting-figma-ai-and-wordpress-tekedia-2026-12-16",
+          "flag": "Creative AI update",
+          "ai_event": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNGZtM2pUOTEyM2pkM0lBN0l6dXN4T2NYVWVCQmVnS29tWDloakNmWUJGRzI5UjJQR0w0RFZqVkhUNWw2N2pseENFUzljRFNVV3VRQkZOZ1U1aDdET1BTeU5CUDM4TThyaGdmWEhGbXJqSnl3NTE4OHBwdEhXS0R3RWpfazloei1YWG44?oc=5"
+        },
+        {
+          "title": "Canva brings 22 AI models for image, video and audio generation into Dream Lab - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPT29BMlNKQjJ0eEFrWFpyZ09FeVpqWXNVYnFOZDBEOHd3RnUzU3h6Skp4d1A3SEZDR1R2RE04QmpldEhYVGFraDVDTkxMSXFEaWlPSGFKVkFrQlVMMVhTekZ1YjVvUGl1MVNrSUV5Z25ZRjlvWVU3c2RveXVKN2M0QXNIWTdOcVFpakMtNll2NWJUU2laWmRfVFd1WGVxVUhJVlM4bmF3Z2NiR1J1WEd5ajhERWVwSl9rVnZ0YVR6bFJFLUtyU0pxMnF4WDBHNU1hZkpLQmFOM0JWcHlZTEZB0gHkAUFVX3lxTE5RdFJ0RnV5VTVvbU9HU0pzNHc1c1NONjhZZllsbWF1QmVnY1dYMXEtRDZnNVZSaXE1dWtGeXY4Qm1fU1lVUnp4eXlqZ0NfQzc3ZC01UnplOWdUbVlPbGk3eUoxbVIwUmFFQ01LdkF4cnY4cmpzU0ZfVURvSXZpV0pLalhsUk9IaWxaSlBSMDBvYUhiNlplM3Y4LTBmLWprcUNLbWRJbTcwYU1nNEFWXzJ4ZFdlelctbEw2LTEtbVVwM1A4Q0FoR3hKSHJjak1PTGItclpXajNzNjRKY3RxMmhUT1cweQ?oc=5",
+          "source": "The Economic Times",
+          "summary": "Canva brings 22 AI models for image, video and audio generation into Dream Lab The Economic Times",
+          "why": "Judge this change against a specific creative task, not the launch demo.",
+          "practical": "Try one non-sensitive brief and check what stays editable and what still needs manual cleanup.",
+          "fingerprint": "canva-canva-brings-22-ai-models-for-image-video-and-audio-generation-into-d-2026-12-16",
+          "flag": "Creative AI update",
+          "ai_event": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPT29BMlNKQjJ0eEFrWFpyZ09FeVpqWXNVYnFOZDBEOHd3RnUzU3h6Skp4d1A3SEZDR1R2RE04QmpldEhYVGFraDVDTkxMSXFEaWlPSGFKVkFrQlVMMVhTekZ1YjVvUGl1MVNrSUV5Z25ZRjlvWVU3c2RveXVKN2M0QXNIWTdOcVFpakMtNll2NWJUU2laWmRfVFd1WGVxVUhJVlM4bmF3Z2NiR1J1WEd5ajhERWVwSl9rVnZ0YVR6bFJFLUtyU0pxMnF4WDBHNU1hZkpLQmFOM0JWcHlZTEZB0gHkAUFVX3lxTE5RdFJ0RnV5VTVvbU9HU0pzNHc1c1NONjhZZllsbWF1QmVnY1dYMXEtRDZnNVZSaXE1dWtGeXY4Qm1fU1lVUnp4eXlqZ0NfQzc3ZC01UnplOWdUbVlPbGk3eUoxbVIwUmFFQ01LdkF4cnY4cmpzU0ZfVURvSXZpV0pLalhsUk9IaWxaSlBSMDBvYUhiNlplM3Y4LTBmLWprcUNLbWRJbTcwYU1nNEFWXzJ4ZFdlelctbEw2LTEtbVVwM1A4Q0FoR3hKSHJjak1PTGItclpXajNzNjRKY3RxMmhUT1cweQ?oc=5"
+        },
+        {
+          "title": "Canva Relaunches Dream Lab for AI Video Generation - PetaPixel",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTDlETEphMWlJcFVUdGtjZkIxMVVHQUFvMTZnLXRhZmZsc1hjYktjaUpzTTM1Szg2UGVqaC1WbGMyX3QycFYxZEFkdFpoc2R1RmZTYWtWWlRYNG9pNmpIdU1fbERnamZacXBMLUNTU0NadEY3dzhQS09TZm0tajdySkkzZllSc2lpcnl0dg?oc=5",
+          "source": "PetaPixel",
+          "summary": "Canva Relaunches Dream Lab for AI Video Generation PetaPixel",
+          "why": "Judge this change against a specific creative task, not the launch demo.",
+          "practical": "Try one non-sensitive brief and check what stays editable and what still needs manual cleanup.",
+          "fingerprint": "canva-canva-relaunches-dream-lab-for-ai-video-generation-petapixel-2026-12-16",
+          "flag": "Creative AI update",
+          "ai_event": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTDlETEphMWlJcFVUdGtjZkIxMVVHQUFvMTZnLXRhZmZsc1hjYktjaUpzTTM1Szg2UGVqaC1WbGMyX3QycFYxZEFkdFpoc2R1RmZTYWtWWlRYNG9pNmpIdU1fbERnamZacXBMLUNTU0NadEY3dzhQS09TZm0tajdySkkzZllSc2lpcnl0dg?oc=5"
+        },
+        {
+          "title": "Booms & Shakes: 2026 wrapped – a year of consolidation and a fresh focus on craft",
+          "url": "https://www.creativeboom.com/news/booms-shakes-2026-wrapped-from-industry-consolidation-to-a-new-focus-on-craft",
+          "source": "Creative Boom",
+          "summary": "We look at December’s big developments, then sum up the last 12 months as a whole for the creative industries. Strap in tight! When I launched Booms & Shakes in September 2025, I had two aims. First,...",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-boom-booms-shakes-2026-wrapped-a-year-of-consolidation-and-a-fresh-foc-2026-12-16",
+          "flag": "Moodboard fuel"
+        },
+        {
+          "title": "The Daily Heller: The Evil Genius of Caricature is a Law Unto Himself",
+          "url": "https://www.printmag.com/daily-heller/the-daily-heller-the-evil-genius-of-caricature-is-a-law-unto-himself",
+          "source": "PRINT Magazine",
+          "summary": "'Law and Disorder' is a tome for its times. The post The Daily Heller: The Evil Genius of Caricature is a Law Unto Himself appeared first on PRINT Magazine .",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "print-magazine-the-daily-heller-the-evil-genius-of-caricature-is-a-law-unto-himself-2026-12-16",
+          "flag": "Moodboard fuel"
+        },
+        {
+          "title": "The Daily Heller: Uncertainty is an Exact Science",
+          "url": "https://www.printmag.com/daily-heller/the-daily-heller-uncertainty-is-an-exact-science",
+          "source": "PRINT Magazine",
+          "summary": "'Uncertainty and the Quantum Revolution' marks 100 years since Werner Heisenberg’s uncertainty principle was revealed. The post The Daily Heller: Uncertainty is an Exact Science appeared first on PRINT Magazine .",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "print-magazine-the-daily-heller-uncertainty-is-an-exact-science-2026-12-16",
+          "flag": "Moodboard fuel"
+        },
+        {
+          "title": "15 unusual creative Christmas gift ideas you might not have considered",
+          "url": "https://www.creativebloq.com/deals/12-unusual-creative-christmas-gift-ideas-you-might-not-have-considered",
+          "source": "Creative Bloq",
+          "summary": "If you're looking for a Christmas gift for a creative's office or studio, you might be struggling to think of something different – or something that they don't already have. Well, you're in the right place because we've picked out some less-obvious ideas for tech-oriented presents. From desktop solutions to upgrade a creative workstation to innovations for the home, these gadgets cover a range of budgets and they ca",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-15-unusual-creative-christmas-gift-ideas-you-might-not-have-considered-2026-12-16",
+          "flag": "Moodboard fuel"
+        },
+        {
+          "title": "These 10 indie video games reminded me why I love video games",
+          "url": "https://www.creativebloq.com/features/these-10-indie-video-games-reminded-me-why-i-love-video-games",
+          "source": "Creative Bloq",
+          "summary": "Quick read: 10 best indie games of 2026 1. Big Hops 2. Big Walk 3. Denshattack! 4. Mina the Hollower 5. Mixtape 6. Mythmatch 7. Perfect Tides: Station to Station 8. Queen's Domain 9. Tanuki: Pon's Summer 10. Titanium Court It's been a huge year for gaming, especially for the big blockbusters, as you may have seen from our list of the 10 best video games of 2026 . But even with the unstoppable juggernaut of GTA 6, one",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-these-10-indie-video-games-reminded-me-why-i-love-video-games-2026-12-16",
+          "flag": "Moodboard fuel"
+        },
+        {
+          "title": "Maxon Cinema 4D 2027 review: Finally, some features that might make you want to leave Autodesk behind",
+          "url": "https://www.creativebloq.com/reviews/maxon-cinema-4d-2027-review-finally-some-features-that-might-make-you-want-to-leave-autodesk-behind",
+          "source": "Creative Bloq",
+          "summary": "Cinema 4D has been making headlines since the release of version 2027. Most notably, you can now use ChatGPT and Claude to speed up 3D art in Cinema 4D . Embracing AI in a creative discipline will get mixed responses, but these smart capabilities shouldn't be the reason an artist switches to Cinema 4D. With version 2027, Maxon has built upon an already impressive toolset to provide its strongest offering so far. To c",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-maxon-cinema-4d-2027-review-finally-some-features-that-might-make-yo-2026-12-16",
+          "flag": "Moodboard fuel"
+        }
+      ]
     }
   ]
 }
