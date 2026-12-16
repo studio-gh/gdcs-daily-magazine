@@ -4,6 +4,38 @@
   "editor_note": "Today’s issue favors concrete workflow changes, visual systems and studio references over generic technology news. Automated fallback selection was used, so the source desk remains the final authority.",
   "ai_creativity": [
     {
+      "title": "Muse is Now in India and Connects People with the Brands they Love and Use Daily",
+      "source_title": "Muse is Now in India and Connects People with the Brands they Love and Use Daily",
+      "url": "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily",
+      "source": "Meta Newsroom",
+      "published": "2026-12-16T05:24:13+00:00",
+      "company": "Meta Newsroom",
+      "summary": "Connectors and Website Experiences Available At Launch. The post Muse is Now in India and Connects People with the Brands they Love and Use Daily appeared first on Meta Newsroom .",
+      "why": "A regional rollout changes who can try the workflow, not which connected features their account has.",
+      "practical": "Check local connector availability with a fictional design brief before relying on it for production.",
+      "fingerprint": "meta-newsroom-muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-2026-12-16",
+      "flag": "Creative AI update",
+      "image": "https://about.fb.com/wp-content/uploads/2026/11/Meta-logo.png?fit=2174%2C1216",
+      "beat": "AI + Creativity",
+      "ai_event": "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily"
+    },
+    {
+      "title": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
+      "source_title": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
+      "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone",
+      "source": "Meta Newsroom",
+      "published": "2026-12-16T05:16:27+00:00",
+      "company": "Meta Newsroom",
+      "summary": "Muse, Meta’s personal AI agent is now available in India. The post Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone appeared first on Meta Newsroom .",
+      "why": "A regional rollout changes who can try the workflow, not which connected features their account has.",
+      "practical": "Check local connector availability with a fictional design brief before relying on it for production.",
+      "fingerprint": "meta-newsroom-muse-is-now-available-in-india-the-world-s-first-personal-ai-agent-bu-2026-12-16",
+      "flag": "Creative AI update",
+      "image": "https://about.fb.com/wp-content/uploads/2026/12/India_Jolly_01_16x9b2.png?fit=2720%2C1530",
+      "beat": "AI + Creativity",
+      "ai_event": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone"
+    },
+    {
       "title": "December updates to the Figma agent",
       "source_title": "December updates to the Figma agent",
       "url": "https://www.figma.com/release-notes?title=december-updates-to-the-figma-agent",
@@ -34,54 +66,6 @@
       "image": "https://assets.claude.com/f66071070c4701ea2c37fc01b3c0f83623cf29d3.jpg?w=2400&h=1260&fit=crop",
       "beat": "AI + Creativity",
       "ai_event": "https://claude.com/changelog/claude-design-built-into-claude"
-    },
-    {
-      "title": "The Future of Web Design: Connecting Figma, AI and WordPress - Tekedia",
-      "source_title": "The Future of Web Design: Connecting Figma, AI and WordPress - Tekedia",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNGZtM2pUOTEyM2pkM0lBN0l6dXN4T2NYVWVCQmVnS29tWDloakNmWUJGRzI5UjJQR0w0RFZqVkhUNWw2N2pseENFUzljRFNVV3VRQkZOZ1U1aDdET1BTeU5CUDM4TThyaGdmWEhGbXJqSnl3NTE4OHBwdEhXS0R3RWpfazloei1YWG44?oc=5",
-      "source": "Tekedia",
-      "published": "2026-12-15T21:56:55+00:00",
-      "company": "Figma",
-      "summary": "The Future of Web Design: Connecting Figma, AI and WordPress Tekedia",
-      "why": "Judge this change against a specific creative task, not the launch demo.",
-      "practical": "Try one non-sensitive brief and check what stays editable and what still needs manual cleanup.",
-      "fingerprint": "figma-the-future-of-web-design-connecting-figma-ai-and-wordpress-tekedia-2026-12-16",
-      "flag": "Creative AI update",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "beat": "AI + Creativity",
-      "ai_event": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNGZtM2pUOTEyM2pkM0lBN0l6dXN4T2NYVWVCQmVnS29tWDloakNmWUJGRzI5UjJQR0w0RFZqVkhUNWw2N2pseENFUzljRFNVV3VRQkZOZ1U1aDdET1BTeU5CUDM4TThyaGdmWEhGbXJqSnl3NTE4OHBwdEhXS0R3RWpfazloei1YWG44?oc=5"
-    },
-    {
-      "title": "Canva brings 22 AI models for image, video and audio generation into Dream Lab - The Economic Times",
-      "source_title": "Canva brings 22 AI models for image, video and audio generation into Dream Lab - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPT29BMlNKQjJ0eEFrWFpyZ09FeVpqWXNVYnFOZDBEOHd3RnUzU3h6Skp4d1A3SEZDR1R2RE04QmpldEhYVGFraDVDTkxMSXFEaWlPSGFKVkFrQlVMMVhTekZ1YjVvUGl1MVNrSUV5Z25ZRjlvWVU3c2RveXVKN2M0QXNIWTdOcVFpakMtNll2NWJUU2laWmRfVFd1WGVxVUhJVlM4bmF3Z2NiR1J1WEd5ajhERWVwSl9rVnZ0YVR6bFJFLUtyU0pxMnF4WDBHNU1hZkpLQmFOM0JWcHlZTEZB0gHkAUFVX3lxTE5RdFJ0RnV5VTVvbU9HU0pzNHc1c1NONjhZZllsbWF1QmVnY1dYMXEtRDZnNVZSaXE1dWtGeXY4Qm1fU1lVUnp4eXlqZ0NfQzc3ZC01UnplOWdUbVlPbGk3eUoxbVIwUmFFQ01LdkF4cnY4cmpzU0ZfVURvSXZpV0pLalhsUk9IaWxaSlBSMDBvYUhiNlplM3Y4LTBmLWprcUNLbWRJbTcwYU1nNEFWXzJ4ZFdlelctbEw2LTEtbVVwM1A4Q0FoR3hKSHJjak1PTGItclpXajNzNjRKY3RxMmhUT1cweQ?oc=5",
-      "source": "The Economic Times",
-      "published": "2026-12-15T18:13:06+00:00",
-      "company": "Canva",
-      "summary": "Canva brings 22 AI models for image, video and audio generation into Dream Lab The Economic Times",
-      "why": "Judge this change against a specific creative task, not the launch demo.",
-      "practical": "Try one non-sensitive brief and check what stays editable and what still needs manual cleanup.",
-      "fingerprint": "canva-canva-brings-22-ai-models-for-image-video-and-audio-generation-into-d-2026-12-16",
-      "flag": "Creative AI update",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "beat": "AI + Creativity",
-      "ai_event": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPT29BMlNKQjJ0eEFrWFpyZ09FeVpqWXNVYnFOZDBEOHd3RnUzU3h6Skp4d1A3SEZDR1R2RE04QmpldEhYVGFraDVDTkxMSXFEaWlPSGFKVkFrQlVMMVhTekZ1YjVvUGl1MVNrSUV5Z25ZRjlvWVU3c2RveXVKN2M0QXNIWTdOcVFpakMtNll2NWJUU2laWmRfVFd1WGVxVUhJVlM4bmF3Z2NiR1J1WEd5ajhERWVwSl9rVnZ0YVR6bFJFLUtyU0pxMnF4WDBHNU1hZkpLQmFOM0JWcHlZTEZB0gHkAUFVX3lxTE5RdFJ0RnV5VTVvbU9HU0pzNHc1c1NONjhZZllsbWF1QmVnY1dYMXEtRDZnNVZSaXE1dWtGeXY4Qm1fU1lVUnp4eXlqZ0NfQzc3ZC01UnplOWdUbVlPbGk3eUoxbVIwUmFFQ01LdkF4cnY4cmpzU0ZfVURvSXZpV0pLalhsUk9IaWxaSlBSMDBvYUhiNlplM3Y4LTBmLWprcUNLbWRJbTcwYU1nNEFWXzJ4ZFdlelctbEw2LTEtbVVwM1A4Q0FoR3hKSHJjak1PTGItclpXajNzNjRKY3RxMmhUT1cweQ?oc=5"
-    },
-    {
-      "title": "Canva Relaunches Dream Lab for AI Video Generation - PetaPixel",
-      "source_title": "Canva Relaunches Dream Lab for AI Video Generation - PetaPixel",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTDlETEphMWlJcFVUdGtjZkIxMVVHQUFvMTZnLXRhZmZsc1hjYktjaUpzTTM1Szg2UGVqaC1WbGMyX3QycFYxZEFkdFpoc2R1RmZTYWtWWlRYNG9pNmpIdU1fbERnamZacXBMLUNTU0NadEY3dzhQS09TZm0tajdySkkzZllSc2lpcnl0dg?oc=5",
-      "source": "PetaPixel",
-      "published": "2026-12-15T15:37:07+00:00",
-      "company": "Canva",
-      "summary": "Canva Relaunches Dream Lab for AI Video Generation PetaPixel",
-      "why": "Judge this change against a specific creative task, not the launch demo.",
-      "practical": "Try one non-sensitive brief and check what stays editable and what still needs manual cleanup.",
-      "fingerprint": "canva-canva-relaunches-dream-lab-for-ai-video-generation-petapixel-2026-12-16",
-      "flag": "Creative AI update",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "beat": "AI + Creativity",
-      "ai_event": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTDlETEphMWlJcFVUdGtjZkIxMVVHQUFvMTZnLXRhZmZsc1hjYktjaUpzTTM1Szg2UGVqaC1WbGMyX3QycFYxZEFkdFpoc2R1RmZTYWtWWlRYNG9pNmpIdU1fbERnamZacXBMLUNTU0NadEY3dzhQS09TZm0tajdySkkzZllSc2lpcnl0dg?oc=5"
     }
   ],
   "top_stories": [
@@ -116,18 +100,18 @@
       "beat": "Motion + video"
     },
     {
-      "title": "OpenAI's New Ads Turn a Single Day Into a Movie Trailer to Humanize ChatGPT - ADWEEK",
-      "source_title": "OpenAI's New Ads Turn a Single Day Into a Movie Trailer to Humanize ChatGPT - ADWEEK",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUTNwZGVZTGJsWVhEb01leGVNeXY3ZmZ0c1BNTkd5RnBKOG9CMUI0cGx6eEs3VVdWejhiYTlhcmFBRjg3c3J4WGxvSXp3anYtN0g5aTFnWEhiMXFhaDZHaXZQdHJKU25uMHpPalV1dUtpR1BuaE11ZUJrQWFqWXFCTzZlWWFOamJXTENHVnEwbXhCYmtzSGVwYzBpZEhQTUJlZmFrVWUyNUVMQ2Z6dlE?oc=5",
-      "source": "ADWEEK",
-      "published": "2026-12-15T15:31:20+00:00",
-      "company": "Openai",
-      "summary": "OpenAI's New Ads Turn a Single Day Into a Movie Trailer to Humanize ChatGPT ADWEEK",
+      "title": "Is ‘stunt merch’ the ultimate slept on branding tool?",
+      "source_title": "Is ‘stunt merch’ the ultimate slept on branding tool?",
+      "url": "https://www.creativebloq.com/features/is-stunt-merch-the-ultimate-slept-on-branding-tool",
+      "source": "Creative Bloq",
+      "published": "2026-12-15T15:00:00+00:00",
+      "company": "Creative Bloq",
+      "summary": "It's recently been brought to my attention that Cheesecake Factory (yes, the chain restaurant) released a line of merch in collaboration with influencer Cole Poska. If this means nothing to you, that doesn't matter – it's just one of many in the ever-growing pile of social-first merch drops. What do I mean by this? Essentially, it's stunt merch made to cause a stir on socials and garner a bit of much-needed hype in t",
       "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
       "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "openai-openai-s-new-ads-turn-a-single-day-into-a-movie-trailer-to-humanize-ch-2026-12-16",
+      "fingerprint": "creative-bloq-is-stunt-merch-the-ultimate-slept-on-branding-tool-2026-12-16",
       "flag": "Client reference",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image": "https://cdn.mos.cms.futurecdn.net/Vy7Ueimx4RLyB2ycd8aN8U-1920-80.jpg",
       "beat": "Social + campaigns"
     },
     {
@@ -176,18 +160,18 @@
       "beat": "Motion + video"
     },
     {
-      "title": "Is ‘stunt merch’ the ultimate slept on branding tool?",
-      "source_title": "Is ‘stunt merch’ the ultimate slept on branding tool?",
-      "url": "https://www.creativebloq.com/features/is-stunt-merch-the-ultimate-slept-on-branding-tool",
+      "title": "Want some Doomsday stocking fillers? I’ve found some epic merch",
+      "source_title": "Want some Doomsday stocking fillers? I’ve found some epic merch",
+      "url": "https://www.creativebloq.com/deals/want-some-doomsday-stocking-fillers-ive-found-some-epic-merch",
       "source": "Creative Bloq",
-      "published": "2026-12-15T15:00:00+00:00",
+      "published": "2026-12-15T16:00:00+00:00",
       "company": "Creative Bloq",
-      "summary": "It's recently been brought to my attention that Cheesecake Factory (yes, the chain restaurant) released a line of merch in collaboration with influencer Cole Poska. If this means nothing to you, that doesn't matter – it's just one of many in the ever-growing pile of social-first merch drops. What do I mean by this? Essentially, it's stunt merch made to cause a stir on socials and garner a bit of much-needed hype in t",
+      "summary": "Just one more sleep until Avengers: Doomsday (at least for us in the UK), and as a huge Marvel nerd it feels like Christmas Eve! Is there such a thing as Doomsday-eve? EvesDay? Doomseve? Nevermind. To help channel some of my nervous excitement, I've put together a collection of exciting Doomsday merch below, all arriving before Christmas to help you plan for any movie theatre attire, stocking fillers, or general gift",
       "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
       "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "creative-bloq-is-stunt-merch-the-ultimate-slept-on-branding-tool-2026-12-16",
+      "fingerprint": "creative-bloq-want-some-doomsday-stocking-fillers-i-ve-found-some-epic-merch-2026-12-16",
       "flag": "Client reference",
-      "image": "https://cdn.mos.cms.futurecdn.net/Vy7Ueimx4RLyB2ycd8aN8U-1920-80.jpg",
+      "image": "https://cdn.mos.cms.futurecdn.net/bijMwChF7WxXMDkBHk5uEX-1920-80.jpg",
       "beat": "Social + campaigns"
     },
     {
@@ -221,21 +205,6 @@
       "beat": "Motion + video"
     },
     {
-      "title": "Want some Doomsday stocking fillers? I’ve found some epic merch",
-      "source_title": "Want some Doomsday stocking fillers? I’ve found some epic merch",
-      "url": "https://www.creativebloq.com/deals/want-some-doomsday-stocking-fillers-ive-found-some-epic-merch",
-      "source": "Creative Bloq",
-      "published": "2026-12-15T16:00:00+00:00",
-      "company": "Creative Bloq",
-      "summary": "Just one more sleep until Avengers: Doomsday (at least for us in the UK), and as a huge Marvel nerd it feels like Christmas Eve! Is there such a thing as Doomsday-eve? EvesDay? Doomseve? Nevermind. To help channel some of my nervous excitement, I've put together a collection of exciting Doomsday merch below, all arriving before Christmas to help you plan for any movie theatre attire, stocking fillers, or general gift",
-      "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
-      "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "creative-bloq-want-some-doomsday-stocking-fillers-i-ve-found-some-epic-merch-2026-12-16",
-      "flag": "Client reference",
-      "image": "https://cdn.mos.cms.futurecdn.net/bijMwChF7WxXMDkBHk5uEX-1920-80.jpg",
-      "beat": "Social + campaigns"
-    },
-    {
       "title": "Ellen Hanson stretches, twists and distorts fabric to make paintings that mess with your head",
       "source_title": "Ellen Hanson stretches, twists and distorts fabric to make paintings that mess with your head",
       "url": "https://www.creativeboom.com/inspiration/ellen-hanson-stretches-twists-and-distorts-fabric-to-make-paintings-that-mess-with-your-head",
@@ -263,6 +232,21 @@
       "fingerprint": "creative-boom-lurpak-celebrates-the-imperfection-of-real-cooking-with-a-gloriously-c-2026-12-16",
       "flag": "Feature candidate",
       "image": "https://media.creativeboom.com/18ff362b-2a74-4cb9-87be-9b2ceb931897/conversions/eba564db2be058e79cc4cf1937ac68ce519ae230-medium.webp",
+      "beat": "Graphic design"
+    },
+    {
+      "title": "‘That’s me! LET’S MEET!’ Stefani Nedelcheva on making it as a freelance designer",
+      "source_title": "‘That’s me! LET’S MEET!’ Stefani Nedelcheva on making it as a freelance designer",
+      "url": "https://www.creativeboom.com/inspiration/thats-me-lets-meet-stefani-nedelcheva-on-making-it-as-a-freelance-designer",
+      "source": "Creative Boom",
+      "published": "2026-12-16T06:45:00+00:00",
+      "company": "Creative Boom",
+      "summary": "From a chance encounter that landed her dream record-shop commission to hand-drawn posters and creative partnerships, the Sofia-based designer is carving out a practice built on curiosity, collaborati...",
+      "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+      "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+      "fingerprint": "creative-boom-that-s-me-let-s-meet-stefani-nedelcheva-on-making-it-as-a-freelanc-2026-12-16",
+      "flag": "Design-ops lesson",
+      "image": "https://media.creativeboom.com/8a046b66-b5ae-4dac-a8ab-d43b9098b9ae/conversions/fecf08841e19fb63b92cd71f033bfe1dae682211-medium.webp",
       "beat": "Graphic design"
     },
     {
@@ -390,13 +374,13 @@
     }
   ],
   "watchlist": [
+    "HCCH unveils pavilion in Chongqing with “geological” roof made from synthetics",
     "Asko packs clothes washing, drying, ironing and storing into 0.76 square metres",
     "Pelli Clarke & Partners gives contemporary take on old New York with terracotta-clad skyscraper",
     "Dubai's oldest standing building reopens after \"almost invisible\" restoration",
     "Heatherwick's Humanise campaign releases spoof \"Bland Bloc\" Christmas toy advert",
     "Architecture and design groups ask New York state to support AI transparency",
-    "\"There’s no end in sight for iPhone\" Apple CEO tells Dezeen in exclusive interview",
-    "Institutional European buildings star in first major redesign of Euro banknotes"
+    "\"There’s no end in sight for iPhone\" Apple CEO tells Dezeen in exclusive interview"
   ],
   "weekly_issue": null,
   "generation_method": "deterministic-fallback",
