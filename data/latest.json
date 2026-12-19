@@ -2,7 +2,24 @@
   "date": "2026-12-19",
   "issue_title": "The Daily Edit",
   "editor_note": "Today’s issue favors concrete workflow changes, visual systems and studio references over generic technology news. Automated fallback selection was used, so the source desk remains the final authority.",
-  "ai_creativity": [],
+  "ai_creativity": [
+    {
+      "title": "Canva AI Features: Capabilities, Pricing, and What G2 Users Say - G2 Learn Hub",
+      "source_title": "Canva AI Features: Capabilities, Pricing, and What G2 Users Say - G2 Learn Hub",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5WTmRhdGI1N1lDOUdaV2l0SmtaTWt0SUNOWGEtUkt3YzJKTENTSXNWbFFnTmNLVF9kZktiVVlOQzR6X3Jpcy1TR3Itc0hYb2vSAV9BVV95cUxQUGxZel8xNF8xZHk0NTRqSUxXQ21pUDFrN1BjY2JybXdvOUxWMWdJaUJOZzBONVpNRnRwa0dMZDNhX0g3VzdWUkl3c25KRjFBZk9RekYzMnpMVmNDQ3VRaw?oc=5",
+      "source": "G2 Learn Hub",
+      "published": "2026-12-19T11:37:17+00:00",
+      "company": "Canva",
+      "summary": "Canva AI Features: Capabilities, Pricing, and What G2 Users Say G2 Learn Hub",
+      "why": "Judge this change against a specific creative task, not the launch demo.",
+      "practical": "Try one non-sensitive brief and check what stays editable and what still needs manual cleanup.",
+      "fingerprint": "canva-canva-ai-features-capabilities-pricing-and-what-g2-users-say-g2-l-2026-12-19",
+      "flag": "Creative AI update",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "beat": "AI + Creativity",
+      "ai_event": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5WTmRhdGI1N1lDOUdaV2l0SmtaTWt0SUNOWGEtUkt3YzJKTENTSXNWbFFnTmNLVF9kZktiVVlOQzR6X3Jpcy1TR3Itc0hYb2vSAV9BVV95cUxQUGxZel8xNF8xZHk0NTRqSUxXQ21pUDFrN1BjY2JybXdvOUxWMWdJaUJOZzBONVpNRnRwa0dMZDNhX0g3VzdWUkl3c25KRjFBZk9RekYzMnpMVmNDQ3VRaw?oc=5"
+    }
+  ],
   "top_stories": [
     {
       "title": "Blackletter, burgers and British eccentricity: Interstate gives Byron a new lease of life",
@@ -140,36 +157,6 @@
       "beat": "Graphic design"
     },
     {
-      "title": "The Daily Heller: Not Nothing to Speak Of",
-      "source_title": "The Daily Heller: Not Nothing to Speak Of",
-      "url": "https://www.printmag.com/daily-heller/the-daily-heller-nothing-to-speak-of",
-      "source": "PRINT Magazine",
-      "published": "2026-12-18T12:00:00+00:00",
-      "company": "PRINT Magazine",
-      "summary": "The goal: Single-use products that work well and then disappear. The post The Daily Heller: Not Nothing to Speak Of appeared first on PRINT Magazine .",
-      "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
-      "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "print-magazine-the-daily-heller-not-nothing-to-speak-of-2026-12-19",
-      "flag": "Feature candidate",
-      "image": "https://www.printmag.com/wp-content/uploads/2026/12/Nothing-cup-3-folded-closed.jpg",
-      "beat": "Graphic design"
-    },
-    {
-      "title": "The Daily Heller: The Milton Glaser Show …",
-      "source_title": "The Daily Heller: The Milton Glaser Show …",
-      "url": "https://www.printmag.com/daily-heller/the-daily-heller-the-milton-glaser-show",
-      "source": "PRINT Magazine",
-      "published": "2026-12-17T12:00:00+00:00",
-      "company": "PRINT Magazine",
-      "summary": "Glaser's career had a huge influence on Eastern Europe. The post The Daily Heller: The Milton Glaser Show … appeared first on PRINT Magazine .",
-      "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
-      "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "print-magazine-the-daily-heller-the-milton-glaser-show-2026-12-19",
-      "flag": "Design-ops lesson",
-      "image": "https://www.printmag.com/wp-content/uploads/2026/12/001-2.jpg",
-      "beat": "Graphic design"
-    },
-    {
       "title": "HeyGen Identity Vault",
       "source_title": "HeyGen Identity Vault",
       "url": "https://www.producthunt.com/products/heygen",
@@ -180,7 +167,7 @@
       "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
       "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
       "fingerprint": "product-hunt-heygen-identity-vault-2026-12-19",
-      "flag": "Design-ops lesson",
+      "flag": "Feature candidate",
       "image": "",
       "beat": "Graphic design"
     },
@@ -213,10 +200,7 @@
       "flag": "Design-ops lesson",
       "image": "https://cdn.mos.cms.futurecdn.net/8UrpEHWyYauSbrxpxNKxRW-1920-80.jpg",
       "beat": "Graphic design"
-    }
-  ],
-  "campaigns": [],
-  "inspiration": [
+    },
     {
       "title": "From Alien to The Witcher, this artist's pencil sketches capture movie and game characters in a different light",
       "source_title": "From Alien to The Witcher, this artist's pencil sketches capture movie and game characters in a different light",
@@ -228,7 +212,7 @@
       "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
       "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
       "fingerprint": "creative-bloq-from-alien-to-the-witcher-this-artist-s-pencil-sketches-capture-movie-2026-12-19",
-      "flag": "Moodboard fuel",
+      "flag": "Design-ops lesson",
       "image": "https://cdn.mos.cms.futurecdn.net/JLPi8QUQtvHqaQhywtGj2G-1920-80.jpg",
       "beat": "Motion + video"
     },
@@ -243,10 +227,13 @@
       "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
       "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
       "fingerprint": "creative-bloq-disconnect-this-christmas-with-these-inspirational-analogue-gift-ideas-2026-12-19",
-      "flag": "Moodboard fuel",
+      "flag": "Design-ops lesson",
       "image": "https://cdn.mos.cms.futurecdn.net/tKAfk2d74mwN42nxo8K85W-1920-80.jpg",
       "beat": "Graphic design"
-    },
+    }
+  ],
+  "campaigns": [],
+  "inspiration": [
     {
       "title": "The Tesla Cybercab is causing chaos already",
       "source_title": "The Tesla Cybercab is causing chaos already",
@@ -282,10 +269,10 @@
     "Street bisects limestone-clad conference centre in Nîmes by 3XN",
     "Arca debuts The Woodshop with Nicolas Schuybroek-designed installation",
     "PUP Architects creates self-designed studio in wood-clad shipping container",
+    "Newkid's Toronto office features a 24-foot-long table",
     "The top 10 home interiors of 2026",
     "This week we launched our review of 2026",
-    "JPG.Arq clads compact lake house with corrugated metal in São Paulo",
-    "Complete our 2026 audience survey for the chance to win a cash prize"
+    "JPG.Arq clads compact lake house with corrugated metal in São Paulo"
   ],
   "weekly_issue": null,
   "generation_method": "deterministic-fallback",

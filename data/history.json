@@ -14602,13 +14602,12 @@
         "creative-boom-how-illustrator-jake-foreman-swapped-agency-life-for-4am-sketching-ses-2026-12-19",
         "creative-bloq-5-games-from-the-game-awards-2026-that-i-want-to-play-more-of-2026-12-19",
         "creative-boom-how-valeria-duque-turns-photographs-into-embroidered-works-of-art-2026-12-19",
-        "print-magazine-the-daily-heller-not-nothing-to-speak-of-2026-12-19",
-        "print-magazine-the-daily-heller-the-milton-glaser-show-2026-12-19",
         "product-hunt-heygen-identity-vault-2026-12-19",
         "the-verge-it-sure-looks-like-lg-tried-to-cheat-on-tv-benchmarks-earlier-this-yea-2026-12-19",
         "creative-bloq-what-is-frutiger-jolly-the-tacky-y2k-trend-we-love-to-hate-2026-12-19",
         "creative-bloq-from-alien-to-the-witcher-this-artist-s-pencil-sketches-capture-movie-2026-12-19",
         "creative-bloq-disconnect-this-christmas-with-these-inspirational-analogue-gift-ideas-2026-12-19",
+        "canva-canva-ai-features-capabilities-pricing-and-what-g2-users-say-g2-l-2026-12-19",
         "creative-bloq-the-tesla-cybercab-is-causing-chaos-already-2026-12-19",
         "creative-bloq-inside-the-artist-s-sketchbook-matteo-piana-reveals-his-black-and-whi-2026-12-19"
       ],
@@ -14622,13 +14621,12 @@
         "https://www.creativeboom.com/inspiration/how-illustrator-jake-foreman-swapped-agency-life-for-4am-sketching-sessions-and-a-global-client-list",
         "https://www.creativebloq.com/news/5-games-from-the-game-awards-2026-that-i-want-to-play-more-of",
         "https://www.creativeboom.com/inspiration/how-valeria-duque-turns-photographs-into-embroidered-works-of-art",
-        "https://www.printmag.com/daily-heller/the-daily-heller-nothing-to-speak-of",
-        "https://www.printmag.com/daily-heller/the-daily-heller-the-milton-glaser-show",
         "https://www.producthunt.com/products/heygen",
         "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
         "https://www.creativebloq.com/news/what-is-frutiger-jolly-the-tacky-y2k-trend-we-love-to-hate",
         "https://www.creativebloq.com/features/from-alien-to-the-witcher-this-artists-pencil-sketches-capture-movie-and-game-characters-in-a-different-light",
         "https://www.creativebloq.com/deals/disconnect-this-christmas-with-these-inspirational-analogue-gift-ideas",
+        "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5WTmRhdGI1N1lDOUdaV2l0SmtaTWt0SUNOWGEtUkt3YzJKTENTSXNWbFFnTmNLVF9kZktiVVlOQzR6X3Jpcy1TR3Itc0hYb2vSAV9BVV95cUxQUGxZel8xNF8xZHk0NTRqSUxXQ21pUDFrN1BjY2JybXdvOUxWMWdJaUJOZzBONVpNRnRwa0dMZDNhX0g3VzdWUkl3c25KRjFBZk9RekYzMnpMVmNDQ3VRaw?oc=5",
         "https://www.creativebloq.com/news/the-tesla-cybercab-is-causing-chaos-already",
         "https://www.creativebloq.com/features/inside-the-artists-sketchbook-matteo-piana-reveals-his-black-and-white-drawings"
       ],
@@ -14724,26 +14722,6 @@
           "flag": "Feature candidate"
         },
         {
-          "title": "The Daily Heller: Not Nothing to Speak Of",
-          "url": "https://www.printmag.com/daily-heller/the-daily-heller-nothing-to-speak-of",
-          "source": "PRINT Magazine",
-          "summary": "The goal: Single-use products that work well and then disappear. The post The Daily Heller: Not Nothing to Speak Of appeared first on PRINT Magazine .",
-          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
-          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-          "fingerprint": "print-magazine-the-daily-heller-not-nothing-to-speak-of-2026-12-19",
-          "flag": "Feature candidate"
-        },
-        {
-          "title": "The Daily Heller: The Milton Glaser Show …",
-          "url": "https://www.printmag.com/daily-heller/the-daily-heller-the-milton-glaser-show",
-          "source": "PRINT Magazine",
-          "summary": "Glaser's career had a huge influence on Eastern Europe. The post The Daily Heller: The Milton Glaser Show … appeared first on PRINT Magazine .",
-          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
-          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-          "fingerprint": "print-magazine-the-daily-heller-the-milton-glaser-show-2026-12-19",
-          "flag": "Design-ops lesson"
-        },
-        {
           "title": "HeyGen Identity Vault",
           "url": "https://www.producthunt.com/products/heygen",
           "source": "Product Hunt",
@@ -14751,7 +14729,7 @@
           "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
           "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
           "fingerprint": "product-hunt-heygen-identity-vault-2026-12-19",
-          "flag": "Design-ops lesson"
+          "flag": "Feature candidate"
         },
         {
           "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
@@ -14781,7 +14759,7 @@
           "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
           "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
           "fingerprint": "creative-bloq-from-alien-to-the-witcher-this-artist-s-pencil-sketches-capture-movie-2026-12-19",
-          "flag": "Moodboard fuel"
+          "flag": "Design-ops lesson"
         },
         {
           "title": "Disconnect this Christmas with these inspirational analogue gift ideas",
@@ -14791,7 +14769,18 @@
           "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
           "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
           "fingerprint": "creative-bloq-disconnect-this-christmas-with-these-inspirational-analogue-gift-ideas-2026-12-19",
-          "flag": "Moodboard fuel"
+          "flag": "Design-ops lesson"
+        },
+        {
+          "title": "Canva AI Features: Capabilities, Pricing, and What G2 Users Say - G2 Learn Hub",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5WTmRhdGI1N1lDOUdaV2l0SmtaTWt0SUNOWGEtUkt3YzJKTENTSXNWbFFnTmNLVF9kZktiVVlOQzR6X3Jpcy1TR3Itc0hYb2vSAV9BVV95cUxQUGxZel8xNF8xZHk0NTRqSUxXQ21pUDFrN1BjY2JybXdvOUxWMWdJaUJOZzBONVpNRnRwa0dMZDNhX0g3VzdWUkl3c25KRjFBZk9RekYzMnpMVmNDQ3VRaw?oc=5",
+          "source": "G2 Learn Hub",
+          "summary": "Canva AI Features: Capabilities, Pricing, and What G2 Users Say G2 Learn Hub",
+          "why": "Judge this change against a specific creative task, not the launch demo.",
+          "practical": "Try one non-sensitive brief and check what stays editable and what still needs manual cleanup.",
+          "fingerprint": "canva-canva-ai-features-capabilities-pricing-and-what-g2-users-say-g2-l-2026-12-19",
+          "flag": "Creative AI update",
+          "ai_event": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5WTmRhdGI1N1lDOUdaV2l0SmtaTWt0SUNOWGEtUkt3YzJKTENTSXNWbFFnTmNLVF9kZktiVVlOQzR6X3Jpcy1TR3Itc0hYb2vSAV9BVV95cUxQUGxZel8xNF8xZHk0NTRqSUxXQ21pUDFrN1BjY2JybXdvOUxWMWdJaUJOZzBONVpNRnRwa0dMZDNhX0g3VzdWUkl3c25KRjFBZk9RekYzMnpMVmNDQ3VRaw?oc=5"
         },
         {
           "title": "The Tesla Cybercab is causing chaos already",
