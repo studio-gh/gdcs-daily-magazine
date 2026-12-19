@@ -1,87 +1,9 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "issue_title": "The Daily Edit",
   "editor_note": "Today’s issue favors concrete workflow changes, visual systems and studio references over generic technology news. Automated fallback selection was used, so the source desk remains the final authority.",
-  "ai_creativity": [
-    {
-      "title": "What agentic AI actually means for creatives",
-      "source_title": "What agentic AI actually means for creatives",
-      "url": "https://www.creativebloq.com/features/what-agentic-ai-actually-means-for-creatives",
-      "source": "Creative Bloq",
-      "published": "2026-12-18T09:00:00+00:00",
-      "company": "Creative Bloq",
-      "summary": "Forget asking AI to generate a picture of a cat wearing sunglasses. The next thing is getting it to open Photoshop, edit the picture, resize it for Instagram and save the file while you get on with something more interesting. This is the age of agentic AI. As a creative, at least some of the software you use is probably in the process of introducing an AI assistant, or letting you connect an external AI agent. Adobe,",
-      "why": "Judge this change against a specific creative task, not the launch demo.",
-      "practical": "Try one non-sensitive brief and check what stays editable and what still needs manual cleanup.",
-      "fingerprint": "creative-bloq-what-agentic-ai-actually-means-for-creatives-2026-12-18",
-      "flag": "Creative AI update",
-      "image": "https://cdn.mos.cms.futurecdn.net/JLak6RTt3pEN4mNuyppXwT-1920-80.jpg",
-      "beat": "AI + Creativity",
-      "ai_event": "https://www.creativebloq.com/features/what-agentic-ai-actually-means-for-creatives"
-    },
-    {
-      "title": "Managed authorization for Figma in ChatGPT",
-      "source_title": "Managed authorization for Figma in ChatGPT",
-      "url": "https://www.figma.com/release-notes?title=managed-authorization-for-figma-in-chatgpt",
-      "source": "Figma Release Notes",
-      "published": "2026-12-17T00:00:00+00:00",
-      "company": "Figma",
-      "summary": "Admins on Figma Enterprise and Organization plans with SAML SSO configured can now set up the Figma plugin once for their team using OpenAI-issued identity or Okta Cross App Access.",
-      "why": "The handoff is an editable canvas rather than a screenshot or flattened export.",
-      "practical": "In an approved scratch file, compare one layout change made in ChatGPT with the same change made directly in Figma.",
-      "fingerprint": "figma-managed-authorization-for-figma-in-chatgpt-2026-12-18",
-      "flag": "Creative AI update",
-      "image": "https://cdn.sanity.io/images/599r6htc/regionalized/342e17642c7afa81206490b0dd21c3e5724ae040-2400x1260.png?w=1200&q=70&fit=max&auto=format",
-      "beat": "AI + Creativity",
-      "ai_event": "https://www.figma.com/release-notes?title=managed-authorization-for-figma-in-chatgpt"
-    }
-  ],
+  "ai_creativity": [],
   "top_stories": [
-    {
-      "title": "Bold Scandinavia’s sharp, smart, and site-specific new identity for Stockholm art gallery Bonniers Konsthall",
-      "source_title": "Bold Scandinavia’s sharp, smart, and site-specific new identity for Stockholm art gallery Bonniers Konsthall",
-      "url": "https://bpando.org/2026/12/16/bold-scandinavia-art-gallery-bonniers-konsthall",
-      "source": "BP&O",
-      "published": "2026-12-16T09:15:29+00:00",
-      "company": "BP&O",
-      "summary": "Bonniers Konsthall is a contemporary art institution in central Stockholm, Sweden. It was established in 2006 by Jeanette Bonnier, whose family lends it their name, but its roots go back to the Maria Bonnier Dahlin Foundation, founded in 1985 to support young Swedish artists through an annual grant. Today, the non-profit institution presents exhibitions by both established and emerging Swedish The post Bold Scandinav",
-      "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
-      "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "bp-o-bold-scandinavia-s-sharp-smart-and-site-specific-new-identity-for-st-2026-12-18",
-      "flag": "Feature candidate",
-      "image": "https://bpando.org/wp-content/uploads/bold-scandinavia-bonniers-konsthall-brand-identity-design-bpo-review-wordmark-orange-1024x576.avif",
-      "beat": "Graphic design"
-    },
-    {
-      "title": "Spark 2027: learn from the people behind Eurovision, Twitch and Red Bull Symphonic in Barcelona",
-      "source_title": "Spark 2027: learn from the people behind Eurovision, Twitch and Red Bull Symphonic in Barcelona",
-      "url": "https://www.creativeboom.com/news/spark-2027-learn-from-the-creatives-behind-eurovision-twitch-and-red-bull-symphonic-in-barcelona",
-      "source": "Creative Boom",
-      "published": "2026-12-16T08:00:00+00:00",
-      "company": "Creative Boom",
-      "summary": "It’s the international event where film, gaming, music and design swap their best ideas. And Creative Boom readers can get in for free! A lighting designer, a wildlife filmmaker, an orchestra conducto...",
-      "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
-      "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "creative-boom-spark-2027-learn-from-the-people-behind-eurovision-twitch-and-red-bu-2026-12-18",
-      "flag": "Feature candidate",
-      "image": "https://media.creativeboom.com/c5ce734b-3af7-48c0-ac00-2f37fb5bf649/conversions/0be950155bb54ed29fa6f8afb932376c8f2ceea1-medium.webp",
-      "beat": "Motion + video"
-    },
-    {
-      "title": "Say hello to the founding partners backing independent journalism",
-      "source_title": "Say hello to the founding partners backing independent journalism",
-      "url": "https://www.creativeboom.com/news/founding-partners-launch",
-      "source": "Creative Boom",
-      "published": "2026-12-16T15:00:00+00:00",
-      "company": "Creative Boom",
-      "summary": "Some of the industry’s finest agencies and studios have joined Creative Boom as founding partners. It’s all part of our drive to do even more for the creative community. Here’s what it all means. Twel...",
-      "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
-      "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "creative-boom-say-hello-to-the-founding-partners-backing-independent-journalism-2026-12-18",
-      "flag": "Client reference",
-      "image": "https://media.creativeboom.com/105f7644-9526-4a17-ac8c-660416f97e53/conversions/71946e342f4cb95c0a0deab00c6fa6ade7937a9d-medium.webp",
-      "beat": "Social + campaigns"
-    },
     {
       "title": "Blackletter, burgers and British eccentricity: Interstate gives Byron a new lease of life",
       "source_title": "Blackletter, burgers and British eccentricity: Interstate gives Byron a new lease of life",
@@ -92,9 +14,99 @@
       "summary": "Lord Byron, as in the British second-wave Romantic poet, is who we have to thank for the concept that it’s actually cooler to stand at the side of the dancefloor looking aloof than it is to be flailing around in the thick of it. That’s because, yes, he was deemed to be pretty cool; but also simply because he couldn’t The post Blackletter, burgers and British eccentricity: Interstate gives Byron a new lease of life ap",
       "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
       "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "bp-o-blackletter-burgers-and-british-eccentricity-interstate-gives-byron-2026-12-18",
+      "fingerprint": "bp-o-blackletter-burgers-and-british-eccentricity-interstate-gives-byron-2026-12-19",
       "flag": "Feature candidate",
       "image": "https://bpando.org/wp-content/uploads/byron-interstate-brand-identity-design-bpo-review-logo-wordmark-black-1024x576.avif",
+      "beat": "Graphic design"
+    },
+    {
+      "title": "Ikea's ingenious wardrobe jacket has Ryan Air trembling",
+      "source_title": "Ikea's ingenious wardrobe jacket has Ryan Air trembling",
+      "url": "https://www.creativebloq.com/news/ikeas-ingenious-wardrobe-jacket-has-ryan-air-trembling",
+      "source": "Creative Bloq",
+      "published": "2026-12-19T13:21:31+00:00",
+      "company": "Creative Bloq",
+      "summary": "Watch out Balenciaga, there's a new contender in the world of oversized puffer jacket design. The Swedish furniture brand Ikea has come up with a coat so big that's not intended to hang in a wardrobe. It is a wardrobe. The Storage Collection makes Ikea's home organisation solutions wearable, including its PAX wardrobe system, SKUBB organisers, and TJUGO and SPANTAD ranges. They're all cunningly disguised in an oversi",
+      "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+      "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+      "fingerprint": "creative-bloq-ikea-s-ingenious-wardrobe-jacket-has-ryan-air-trembling-2026-12-19",
+      "flag": "Feature candidate",
+      "image": "https://cdn.mos.cms.futurecdn.net/Th69Z62acEEvHHH9UVogNd-1920-80.jpg",
+      "beat": "Motion + video"
+    },
+    {
+      "title": "Ads of the Week: 7 Campaigns That Caught Our Eye, From Uber to ChatGPT - ADWEEK",
+      "source_title": "Ads of the Week: 7 Campaigns That Caught Our Eye, From Uber to ChatGPT - ADWEEK",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTkdoYl9TbmNtVExOSHdfdzkzcmxxX2s3N0tWUVhkUEhNZVUwTDVXVmdvWkE0SXlydlNQYXRTRVRBZXJZQk11eEtxZmdoWjlnTjZLNlo5dW44cTc2UXI3aE50eHR1VjUzYnl0MlVfc1JySTZTdzlyTVZNY2dRY1RsaTU4ZV91dEJpZWdESmtUem92bWdPbjh4TlZ5NVhwMUlHS2NwLTBB?oc=5",
+      "source": "ADWEEK",
+      "published": "2026-12-18T11:00:00+00:00",
+      "company": "ADWEEK",
+      "summary": "Ads of the Week: 7 Campaigns That Caught Our Eye, From Uber to ChatGPT ADWEEK",
+      "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+      "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+      "fingerprint": "adweek-ads-of-the-week-7-campaigns-that-caught-our-eye-from-uber-to-chatgpt-2026-12-19",
+      "flag": "Client reference",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "beat": "Social + campaigns"
+    },
+    {
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "source_title": "ChatGPT’s Skydive voice control is now on Windows",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "source": "The Verge",
+      "published": "2026-12-18T23:04:08+00:00",
+      "company": "The Verge",
+      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]",
+      "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+      "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+      "fingerprint": "the-verge-chatgpt-s-skydive-voice-control-is-now-on-windows-2026-12-19",
+      "flag": "Tool test",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+      "beat": "Tools + workflow"
+    },
+    {
+      "title": "Following an ‘Alien philosophy’, Evi O believes that every book needs its own language",
+      "source_title": "Following an ‘Alien philosophy’, Evi O believes that every book needs its own language",
+      "url": "https://www.creativeboom.com/inspiration/following-an-alien-philosophy-evi-o-believes-that-every-book-needs-its-own-language",
+      "source": "Creative Boom",
+      "published": "2026-12-17T07:15:00+00:00",
+      "company": "Creative Boom",
+      "summary": "After a decade at Penguin Books and years running a larger studio, the designer returned to working solo, bringing a collaborative approach to books in contemporary Australian publishing. Evi O has a...",
+      "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+      "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+      "fingerprint": "creative-boom-following-an-alien-philosophy-evi-o-believes-that-every-book-needs-2026-12-19",
+      "flag": "Feature candidate",
+      "image": "https://media.creativeboom.com/f5fbf30c-35cf-4900-aa7c-bfa6aae55240/conversions/43560a00e7c478316815543785bc8c6210798886-medium.webp",
+      "beat": "Graphic design"
+    },
+    {
+      "title": "Of course AI can’t make GTA VI",
+      "source_title": "Of course AI can’t make GTA VI",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "source": "The Verge",
+      "published": "2026-12-19T14:00:00+00:00",
+      "company": "The Verge",
+      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
+      "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+      "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+      "fingerprint": "the-verge-of-course-ai-can-t-make-gta-vi-2026-12-19",
+      "flag": "Feature candidate",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+      "beat": "Motion + video"
+    },
+    {
+      "title": "How illustrator Jake Foreman swapped agency life for 4am sketching sessions and a global client list",
+      "source_title": "How illustrator Jake Foreman swapped agency life for 4am sketching sessions and a global client list",
+      "url": "https://www.creativeboom.com/inspiration/how-illustrator-jake-foreman-swapped-agency-life-for-4am-sketching-sessions-and-a-global-client-list",
+      "source": "Creative Boom",
+      "published": "2026-12-17T07:30:00+00:00",
+      "company": "Creative Boom",
+      "summary": "The Adelaide illustrator who went from graffiti, tattoos, and agency work to clients like Apple, Spotify, and Wieden+Kennedy, creating surreal, stippled posters that read like pocket-sized pep talks....",
+      "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+      "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+      "fingerprint": "creative-boom-how-illustrator-jake-foreman-swapped-agency-life-for-4am-sketching-ses-2026-12-19",
+      "flag": "Feature candidate",
+      "image": "https://media.creativeboom.com/ede1e85c-b40f-4268-b3a7-dc995aa958d3/conversions/a937972220b2410e3dc40345560600624905289f-medium.webp",
       "beat": "Graphic design"
     },
     {
@@ -107,85 +119,10 @@
       "summary": "With The Game Awards and 2026 just about wrapped up, it's been another big year for video games. Grand Theft Auto 6 finally dropped, and we’ve also seen a slew of other great titles, including Resident Evil Requiem and 007 First Light . We've been looking back at the best games of 2026 , and there's plenty to be excited about, from big-budget adventures to smaller games with seriously inventive ideas. Now it's time t",
       "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
       "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "creative-bloq-5-games-from-the-game-awards-2026-that-i-want-to-play-more-of-2026-12-18",
+      "fingerprint": "creative-bloq-5-games-from-the-game-awards-2026-that-i-want-to-play-more-of-2026-12-19",
       "flag": "Feature candidate",
       "image": "https://cdn.mos.cms.futurecdn.net/AkGtN9dAuseEG72ESur9K8-1920-80.jpg",
       "beat": "Motion + video"
-    },
-    {
-      "title": "Ads of the Week: 7 Campaigns That Caught Our Eye, From Uber to ChatGPT - ADWEEK",
-      "source_title": "Ads of the Week: 7 Campaigns That Caught Our Eye, From Uber to ChatGPT - ADWEEK",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQaGV1UmFSOG8yYUJQRmxIN25jMkdqTkpJU09kc3ZwNlB1blBzY0dOQUlPaHdfLTRTMkZ6aUFGcG92UXdpZUNrYnQ0M1dkdzZXMHJIeEtMdmRhdW9GLXd2NGJISmtPMDdYRU9WSzI3VzJMc3lGMFFHNDZfTko5cGxaZmRSMG5iNnU4eGlYLUxNcF9zZjdvYzVRbThlZHhETGhJNXk2cFZrTFJzakZyLUJwRXNIbEVyQkI2T0M0cUllU05yeUpVLTk1bWdTa0g1dzExY2FDQzJ5dVZHM2NuMmxDRlNvT2V4S3hFUVppQldqOHUzOFVjdk4wSA?oc=5",
-      "source": "ADWEEK",
-      "published": "2026-12-18T11:00:00+00:00",
-      "company": "ADWEEK",
-      "summary": "Ads of the Week: 7 Campaigns That Caught Our Eye, From Uber to ChatGPT ADWEEK",
-      "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
-      "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "adweek-ads-of-the-week-7-campaigns-that-caught-our-eye-from-uber-to-chatgpt-2026-12-18",
-      "flag": "Client reference",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "beat": "Social + campaigns"
-    },
-    {
-      "title": "Following an ‘Alien philosophy’, Evi O believes that every book needs its own language",
-      "source_title": "Following an ‘Alien philosophy’, Evi O believes that every book needs its own language",
-      "url": "https://www.creativeboom.com/inspiration/following-an-alien-philosophy-evi-o-believes-that-every-book-needs-its-own-language",
-      "source": "Creative Boom",
-      "published": "2026-12-17T07:15:00+00:00",
-      "company": "Creative Boom",
-      "summary": "After a decade at Penguin Books and years running a larger studio, the designer returned to working solo, bringing a collaborative approach to books in contemporary Australian publishing. Evi O has a...",
-      "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
-      "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "creative-boom-following-an-alien-philosophy-evi-o-believes-that-every-book-needs-2026-12-18",
-      "flag": "Feature candidate",
-      "image": "https://media.creativeboom.com/f5fbf30c-35cf-4900-aa7c-bfa6aae55240/conversions/43560a00e7c478316815543785bc8c6210798886-medium.webp",
-      "beat": "Graphic design"
-    },
-    {
-      "title": "The first live-action Zelda movie footage is coming next week",
-      "source_title": "The first live-action Zelda movie footage is coming next week",
-      "url": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
-      "source": "The Verge",
-      "published": "2026-12-18T14:21:39+00:00",
-      "company": "The Verge",
-      "summary": "Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda movie. The company says that the stream \"will feature footage from the film, giving a first look at the […]",
-      "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
-      "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "the-verge-the-first-live-action-zelda-movie-footage-is-coming-next-week-2026-12-18",
-      "flag": "Feature candidate",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/G59oahJWkAAai0d.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-      "beat": "Motion + video"
-    },
-    {
-      "title": "Come in and sit down: DNCO delivers a welcoming identity for Kettle’s Yard at 70",
-      "source_title": "Come in and sit down: DNCO delivers a welcoming identity for Kettle’s Yard at 70",
-      "url": "https://www.creativeboom.com/news/come-in-and-sit-down-dnco-delivers-a-welcoming-identity-for-kettles-yard-at-70",
-      "source": "Creative Boom",
-      "published": "2026-12-16T07:30:00+00:00",
-      "company": "Creative Boom",
-      "summary": "DNCO’s circular anniversary identity invites you to slow down, look again. To say that Kettle’s Yard is a modern art gallery within the University of Cambridge doesn’t quite give you the full picture....",
-      "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
-      "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "creative-boom-come-in-and-sit-down-dnco-delivers-a-welcoming-identity-for-kettle-s-2026-12-18",
-      "flag": "Feature candidate",
-      "image": "https://media.creativeboom.com/405f8982-ca04-44ad-b56a-a1c83fc80844/conversions/46bd48a3248bb710dd4e1c0580b248edc6810810-medium.webp",
-      "beat": "Graphic design"
-    },
-    {
-      "title": "How illustrator Jake Foreman swapped agency life for 4am sketching sessions and a global client list",
-      "source_title": "How illustrator Jake Foreman swapped agency life for 4am sketching sessions and a global client list",
-      "url": "https://www.creativeboom.com/inspiration/how-illustrator-jake-foreman-swapped-agency-life-for-4am-sketching-sessions-and-a-global-client-list",
-      "source": "Creative Boom",
-      "published": "2026-12-17T07:30:00+00:00",
-      "company": "Creative Boom",
-      "summary": "The Adelaide illustrator who went from graffiti, tattoos, and agency work to clients like Apple, Spotify, and Wieden+Kennedy, creating surreal, stippled posters that read like pocket-sized pep talks....",
-      "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
-      "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "creative-boom-how-illustrator-jake-foreman-swapped-agency-life-for-4am-sketching-ses-2026-12-18",
-      "flag": "Feature candidate",
-      "image": "https://media.creativeboom.com/ede1e85c-b40f-4268-b3a7-dc995aa958d3/conversions/a937972220b2410e3dc40345560600624905289f-medium.webp",
-      "beat": "Graphic design"
     },
     {
       "title": "How Valeria Duque turns photographs into embroidered works of art",
@@ -197,39 +134,9 @@
       "summary": "Combining her two great loves, the Medellin-based photographer uses thread to add colour, texture and meaning to images inspired by the natural world. Valeria Duque has a habit of seeing a photograph...",
       "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
       "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "creative-boom-how-valeria-duque-turns-photographs-into-embroidered-works-of-art-2026-12-18",
-      "flag": "Design-ops lesson",
+      "fingerprint": "creative-boom-how-valeria-duque-turns-photographs-into-embroidered-works-of-art-2026-12-19",
+      "flag": "Feature candidate",
       "image": "https://media.creativeboom.com/cf4c273c-6f60-4117-b759-5e7cc084b624/conversions/3304d8b32129e5ef3568f2aeb24c22075fdfbda6-medium.webp",
-      "beat": "Graphic design"
-    },
-    {
-      "title": "‘Not taking everything quite so seriously’: inside Sqwashed’s bold, comic-book collages",
-      "source_title": "‘Not taking everything quite so seriously’: inside Sqwashed’s bold, comic-book collages",
-      "url": "https://www.creativeboom.com/inspiration/not-taking-everything-quite-so-seriously-inside-sqwasheds-bold-comic-book-collages",
-      "source": "Creative Boom",
-      "published": "2026-12-16T07:00:00+00:00",
-      "company": "Creative Boom",
-      "summary": "Sqwashed pushes ordinary photographs into something silly, colourful and strange, from tennis matches to a self-portrait made after some difficult news. “I’m not a sporty person in the slightest,” say...",
-      "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
-      "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "creative-boom-not-taking-everything-quite-so-seriously-inside-sqwashed-s-bold-co-2026-12-18",
-      "flag": "Design-ops lesson",
-      "image": "https://media.creativeboom.com/4929001d-91dc-484d-94d8-c8b5091b744c/conversions/2279a43eb75b261a698a8df38826ecffe8417fac-medium.webp",
-      "beat": "Graphic design"
-    },
-    {
-      "title": "‘That’s me! LET’S MEET!’ Stefani Nedelcheva on making it as a freelance designer",
-      "source_title": "‘That’s me! LET’S MEET!’ Stefani Nedelcheva on making it as a freelance designer",
-      "url": "https://www.creativeboom.com/inspiration/thats-me-lets-meet-stefani-nedelcheva-on-making-it-as-a-freelance-designer",
-      "source": "Creative Boom",
-      "published": "2026-12-16T06:45:00+00:00",
-      "company": "Creative Boom",
-      "summary": "From a chance encounter that landed her dream record-shop commission to hand-drawn posters and creative partnerships, the Sofia-based designer is carving out a practice built on curiosity, collaborati...",
-      "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
-      "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "creative-boom-that-s-me-let-s-meet-stefani-nedelcheva-on-making-it-as-a-freelanc-2026-12-18",
-      "flag": "Design-ops lesson",
-      "image": "https://media.creativeboom.com/8a046b66-b5ae-4dac-a8ab-d43b9098b9ae/conversions/fecf08841e19fb63b92cd71f033bfe1dae682211-medium.webp",
       "beat": "Graphic design"
     },
     {
@@ -242,14 +149,11 @@
       "summary": "The goal: Single-use products that work well and then disappear. The post The Daily Heller: Not Nothing to Speak Of appeared first on PRINT Magazine .",
       "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
       "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "print-magazine-the-daily-heller-not-nothing-to-speak-of-2026-12-18",
-      "flag": "Design-ops lesson",
-      "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/Nothing-cup-3-folded-closed.jpg?fit=2560%2C1707&quality=89&ssl=1",
+      "fingerprint": "print-magazine-the-daily-heller-not-nothing-to-speak-of-2026-12-19",
+      "flag": "Feature candidate",
+      "image": "https://www.printmag.com/wp-content/uploads/2026/12/Nothing-cup-3-folded-closed.jpg",
       "beat": "Graphic design"
-    }
-  ],
-  "campaigns": [],
-  "inspiration": [
+    },
     {
       "title": "The Daily Heller: The Milton Glaser Show …",
       "source_title": "The Daily Heller: The Milton Glaser Show …",
@@ -260,25 +164,73 @@
       "summary": "Glaser's career had a huge influence on Eastern Europe. The post The Daily Heller: The Milton Glaser Show … appeared first on PRINT Magazine .",
       "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
       "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "print-magazine-the-daily-heller-the-milton-glaser-show-2026-12-18",
-      "flag": "Moodboard fuel",
+      "fingerprint": "print-magazine-the-daily-heller-the-milton-glaser-show-2026-12-19",
+      "flag": "Design-ops lesson",
       "image": "https://www.printmag.com/wp-content/uploads/2026/12/001-2.jpg",
       "beat": "Graphic design"
     },
     {
-      "title": "The Daily Heller: Comics With and Without Malice Toward All",
-      "source_title": "The Daily Heller: Comics With and Without Malice Toward All",
-      "url": "https://www.printmag.com/daily-heller/the-daily-heller-7",
-      "source": "PRINT Magazine",
-      "published": "2026-12-16T12:00:00+00:00",
-      "company": "PRINT Magazine",
-      "summary": "Drew Friedman on his 'Misanthropic Funnies.' The post The Daily Heller: Comics With and Without Malice Toward All appeared first on PRINT Magazine .",
+      "title": "HeyGen Identity Vault",
+      "source_title": "HeyGen Identity Vault",
+      "url": "https://www.producthunt.com/products/heygen",
+      "source": "Product Hunt",
+      "published": "2026-12-18T14:53:02+00:00",
+      "company": "Product Hunt",
+      "summary": "Protect your likeness from unauthorized AI avatar creation Discussion | Link",
       "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
       "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "print-magazine-the-daily-heller-comics-with-and-without-malice-toward-all-2026-12-18",
-      "flag": "Moodboard fuel",
-      "image": "https://www.printmag.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-15-at-4.00.06-PM-1.png",
+      "fingerprint": "product-hunt-heygen-identity-vault-2026-12-19",
+      "flag": "Design-ops lesson",
+      "image": "",
       "beat": "Graphic design"
+    },
+    {
+      "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+      "source_title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+      "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+      "source": "The Verge",
+      "published": "2026-12-19T14:00:00+00:00",
+      "company": "The Verge",
+      "summary": "A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings' name alongside references to its measurement tests. I'm sure the discovery was surprising, and in the video, senior display tester Samuel Breton says they […]",
+      "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+      "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+      "fingerprint": "the-verge-it-sure-looks-like-lg-tried-to-cheat-on-tv-benchmarks-earlier-this-yea-2026-12-19",
+      "flag": "Design-ops lesson",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/rtings-firmware-featured.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "beat": "Motion + video"
+    },
+    {
+      "title": "What is Frutiger Jolly, the tacky Y2K trend we love to hate",
+      "source_title": "What is Frutiger Jolly, the tacky Y2K trend we love to hate",
+      "url": "https://www.creativebloq.com/news/what-is-frutiger-jolly-the-tacky-y2k-trend-we-love-to-hate",
+      "source": "Creative Bloq",
+      "published": "2026-12-19T10:00:00+00:00",
+      "company": "Creative Bloq",
+      "summary": "Ask a creative to name some of the most famous design movements across the decades, and they'll likely name one of the usual suspects – Impressionism, Art Deco, Pop Art or Postmodernism, to name just a few. What they're unlikely to say is Frutiger Aero. One of the most influential design movements of the internet era, Frutiger Aero typically brings back major nostalgia. But I think I've found something that's going t",
+      "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+      "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+      "fingerprint": "creative-bloq-what-is-frutiger-jolly-the-tacky-y2k-trend-we-love-to-hate-2026-12-19",
+      "flag": "Design-ops lesson",
+      "image": "https://cdn.mos.cms.futurecdn.net/8UrpEHWyYauSbrxpxNKxRW-1920-80.jpg",
+      "beat": "Graphic design"
+    }
+  ],
+  "campaigns": [],
+  "inspiration": [
+    {
+      "title": "From Alien to The Witcher, this artist's pencil sketches capture movie and game characters in a different light",
+      "source_title": "From Alien to The Witcher, this artist's pencil sketches capture movie and game characters in a different light",
+      "url": "https://www.creativebloq.com/features/from-alien-to-the-witcher-this-artists-pencil-sketches-capture-movie-and-game-characters-in-a-different-light",
+      "source": "Creative Bloq",
+      "published": "2026-12-19T09:00:00+00:00",
+      "company": "Creative Bloq",
+      "summary": "Also known as Tentacles and Teeth, Richard is a Dallas-based illustrator, designer, concept artist and art director. He began his career at Ritual Entertainment, eventually becoming a freelance artist. He has worked for Marvel, Magic: The Gathering and Dungeons & Dragons, and films such as Hellboy and Logan. SKELETOR (Image credit: Richard Luong) “Skeletor is one of my favourite characters to draw. The whole of MOTU ",
+      "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+      "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+      "fingerprint": "creative-bloq-from-alien-to-the-witcher-this-artist-s-pencil-sketches-capture-movie-2026-12-19",
+      "flag": "Moodboard fuel",
+      "image": "https://cdn.mos.cms.futurecdn.net/JLPi8QUQtvHqaQhywtGj2G-1920-80.jpg",
+      "beat": "Motion + video"
     },
     {
       "title": "Disconnect this Christmas with these inspirational analogue gift ideas",
@@ -290,7 +242,7 @@
       "summary": "Christmas is the perfect time of year for a digital detox. For some creatives, it might be the only day they're not expected to respond to messages from a client or boss. With that mind, while the best drawing tablet or an iPad for drawing could make a great present, analogue gifts could be just as welcome. We've reviewed a lot of traditional art gear here at Creative Bloq, from the best art supplies for painting , t",
       "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
       "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "creative-bloq-disconnect-this-christmas-with-these-inspirational-analogue-gift-ideas-2026-12-18",
+      "fingerprint": "creative-bloq-disconnect-this-christmas-with-these-inspirational-analogue-gift-ideas-2026-12-19",
       "flag": "Moodboard fuel",
       "image": "https://cdn.mos.cms.futurecdn.net/tKAfk2d74mwN42nxo8K85W-1920-80.jpg",
       "beat": "Graphic design"
@@ -305,7 +257,7 @@
       "summary": "Ah, the Tesla Cybercab , possibly the ultimate subscription trap. The autonomous electric car was launched in Miami a week ago, and it's already been causing chaos and panic among lowly pedestrians and cyclists and challenges for law enforcement. As shown in video captured by passersby and reported on local TV, one Cybercab decided to take the pedestrian Beachwalk in Miami Beach, causing cyclists, joggers and parents",
       "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
       "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "creative-bloq-the-tesla-cybercab-is-causing-chaos-already-2026-12-18",
+      "fingerprint": "creative-bloq-the-tesla-cybercab-is-causing-chaos-already-2026-12-19",
       "flag": "Moodboard fuel",
       "image": "https://cdn.mos.cms.futurecdn.net/Mwy4ssSgyd9UX4kA8JEZCg-1920-80.jpg",
       "beat": "Motion + video"
@@ -320,116 +272,22 @@
       "summary": "Matteo Piana is an Italian illustrator, comic book artist and concept artist with over 250 publications to his credit, ranging from illustrated books and comics to board games. He has been teaching at various schools and academies for 26 years, and has worked for clients including Disney, Lucasfilm, Oxford University Press, Humanoids, Dupuis and many others. He loves concept art, with a particular passion for environ",
       "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
       "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "creative-bloq-inside-the-artist-s-sketchbook-matteo-piana-reveals-his-black-and-whi-2026-12-18",
+      "fingerprint": "creative-bloq-inside-the-artist-s-sketchbook-matteo-piana-reveals-his-black-and-whi-2026-12-19",
       "flag": "Moodboard fuel",
       "image": "https://cdn.mos.cms.futurecdn.net/TXsRntz3LB2C5FJYcRkQDF-1920-80.jpg",
       "beat": "Motion + video"
     }
   ],
   "watchlist": [
+    "Street bisects limestone-clad conference centre in Nîmes by 3XN",
+    "Arca debuts The Woodshop with Nicolas Schuybroek-designed installation",
     "PUP Architects creates self-designed studio in wood-clad shipping container",
+    "The top 10 home interiors of 2026",
+    "This week we launched our review of 2026",
     "JPG.Arq clads compact lake house with corrugated metal in São Paulo",
-    "007 First Light is getting a sequel",
-    "Complete our 2026 audience survey for the chance to win a cash prize",
-    "Dezeen Showroom's 10 most popular products of 2026",
-    "The top 10 staircases of 2026",
-    "Can the Guggenheim Abu Dhabi repeat the Bilbao effect?"
+    "Complete our 2026 audience survey for the chance to win a cash prize"
   ],
-  "weekly_issue": {
-    "title": "The Week Stayed Open",
-    "theme": "The strongest creative signals favored usable systems and specific visual decisions over novelty alone.",
-    "editors_letter": "This automated holding edition preserves the week’s strongest verified signals. Its selections passed source, freshness and duplicate checks even though the AI editorial pass was unavailable.",
-    "cover_story": {
-      "headline": "Bold Scandinavia’s sharp, smart, and site-specific new identity for Stockholm art gallery Bonniers Konsthall",
-      "dek": "The signal is specific enough to test, reference or discuss in a creative-team context.",
-      "body": "Bonniers Konsthall is a contemporary art institution in central Stockholm, Sweden. It was established in 2006 by Jeanette Bonnier, whose family lends it their name, but its roots go back to the Maria Bonnier Dahlin Foundation, founded in 1985 to support young Swedish artists through an annual grant. Today, the non-profit institution presents exhibitions by both established and emerging Swedish The post Bold Scandinav",
-      "takeaway": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief."
-    },
-    "tool_radar": [
-      {
-        "title": "Bold Scandinavia’s sharp, smart, and site-specific new identity for Stockholm art gallery Bonniers Konsthall",
-        "recommendation": "Watch",
-        "note": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-        "url": "https://bpando.org/2026/12/16/bold-scandinavia-art-gallery-bonniers-konsthall"
-      },
-      {
-        "title": "Spark 2027: learn from the people behind Eurovision, Twitch and Red Bull Symphonic in Barcelona",
-        "recommendation": "Watch",
-        "note": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-        "url": "https://www.creativeboom.com/news/spark-2027-learn-from-the-creatives-behind-eurovision-twitch-and-red-bull-symphonic-in-barcelona"
-      },
-      {
-        "title": "Say hello to the founding partners backing independent journalism",
-        "recommendation": "Watch",
-        "note": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-        "url": "https://www.creativeboom.com/news/founding-partners-launch"
-      },
-      {
-        "title": "Blackletter, burgers and British eccentricity: Interstate gives Byron a new lease of life",
-        "recommendation": "Watch",
-        "note": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-        "url": "https://bpando.org/2026/12/17/byron-burgers-britishness-interstate"
-      },
-      {
-        "title": "5 games from The Game Awards 2026 that I want to play more of",
-        "recommendation": "Watch",
-        "note": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-        "url": "https://www.creativebloq.com/news/5-games-from-the-game-awards-2026-that-i-want-to-play-more-of"
-      }
-    ],
-    "studio_signals": [],
-    "steal_this_move": {
-      "title": "Preserve editability",
-      "origin": "This week’s tool signals",
-      "method": "Test what remains changeable after generation.",
-      "exercise": "Hand one generated asset to a teammate and measure the revision cost."
-    },
-    "debate": {
-      "question": "Is finished-looking output hiding production debt?",
-      "side_a": "Speed expands exploration.",
-      "side_b": "Flattened output moves cost downstream.",
-      "position": "Judge the working file, not only the preview."
-    },
-    "moodboard": [
-      {
-        "title": "The Daily Heller: The Milton Glaser Show …",
-        "look_at": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-        "url": "https://www.printmag.com/daily-heller/the-daily-heller-the-milton-glaser-show"
-      },
-      {
-        "title": "The Daily Heller: Comics With and Without Malice Toward All",
-        "look_at": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-        "url": "https://www.printmag.com/daily-heller/the-daily-heller-7"
-      },
-      {
-        "title": "Disconnect this Christmas with these inspirational analogue gift ideas",
-        "look_at": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-        "url": "https://www.creativebloq.com/deals/disconnect-this-christmas-with-these-inspirational-analogue-gift-ideas"
-      },
-      {
-        "title": "The Tesla Cybercab is causing chaos already",
-        "look_at": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-        "url": "https://www.creativebloq.com/news/the-tesla-cybercab-is-causing-chaos-already"
-      },
-      {
-        "title": "Inside the artist's sketchbook: Matteo Piana reveals his black-and-white drawings",
-        "look_at": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-        "url": "https://www.creativebloq.com/features/inside-the-artists-sketchbook-matteo-piana-reveals-his-black-and-white-drawings"
-      }
-    ],
-    "watchlist": [
-      "Ads of the Week: 7 Campaigns That Caught Our Eye, From Uber to ChatGPT - ADWEEK",
-      "Following an ‘Alien philosophy’, Evi O believes that every book needs its own language",
-      "The first live-action Zelda movie footage is coming next week",
-      "Come in and sit down: DNCO delivers a welcoming identity for Kettle’s Yard at 70",
-      "How illustrator Jake Foreman swapped agency life for 4am sketching sessions and a global client list"
-    ],
-    "team_actions": [
-      "Test one tool on a live brief.",
-      "Save one visual reference with a written reason.",
-      "Discuss the debate question in critique."
-    ]
-  },
+  "weekly_issue": null,
   "generation_method": "deterministic-fallback",
   "candidate_count": 60
 }
