@@ -2,38 +2,21 @@
   "date": "2026-12-20",
   "issue_title": "The Daily Edit",
   "editor_note": "Today’s issue favors concrete workflow changes, visual systems and studio references over generic technology news. Automated fallback selection was used, so the source desk remains the final authority.",
-  "ai_creativity": [
-    {
-      "title": "Adobe Brings Campaign Approvals and Analytics Into ChatGPT - https://www.thekeyword.co/",
-      "source_title": "Adobe Brings Campaign Approvals and Analytics Into ChatGPT - https://www.thekeyword.co/",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xWGl2aGZ4WlAzQ2ljTFR4RkhnaEpvYUl0N3JYN0FablVFdzNBeHZWbFQ5T1BOcWtuaGZrS0tDRjZ5c0xMNXVJdGFaQ19rQVBLTU80VGt3dHVfSTBIemVzUnJIXzktaWFjT2ZjOXI5OA?oc=5",
-      "source": "Google News: creative tools",
-      "published": "2026-12-20T10:36:00+00:00",
-      "company": "Adobe",
-      "summary": "Adobe Brings Campaign Approvals and Analytics Into ChatGPT https://www.thekeyword.co/",
-      "why": "Judge this change against a specific creative task, not the launch demo.",
-      "practical": "Try one non-sensitive brief and check what stays editable and what still needs manual cleanup.",
-      "fingerprint": "adobe-adobe-brings-campaign-approvals-and-analytics-into-chatgpt-https-w-2026-12-20",
-      "flag": "Creative AI update",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "beat": "AI + Creativity",
-      "ai_event": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xWGl2aGZ4WlAzQ2ljTFR4RkhnaEpvYUl0N3JYN0FablVFdzNBeHZWbFQ5T1BOcWtuaGZrS0tDRjZ5c0xMNXVJdGFaQ19rQVBLTU80VGt3dHVfSTBIemVzUnJIXzktaWFjT2ZjOXI5OA?oc=5"
-    }
-  ],
+  "ai_creativity": [],
   "top_stories": [
     {
-      "title": "5 reasons Apple's new iPad mini is a creative's best friend",
-      "source_title": "5 reasons Apple's new iPad mini is a creative's best friend",
-      "url": "https://www.creativebloq.com/features/5-reasons-apples-new-ipad-mini-is-a-creatives-best-friend",
-      "source": "Creative Bloq",
-      "published": "2026-12-20T10:00:00+00:00",
-      "company": "Creative Bloq",
-      "summary": "Back in November, Apple dropped a brand-new iPad mini, much to the delight of fans. With its lightweight, dinky design, the mini has become a favourite among creatives on the go who want a reliable companion to jot down bright ideas and scribble out impromptu sketches. While the right iPad for drawing will depend on your creative needs, there are plenty of reasons to love the mini. If you've been on the fence about t",
+      "title": "The Daily Heller: Not Nothing to Speak Of",
+      "source_title": "The Daily Heller: Not Nothing to Speak Of",
+      "url": "https://www.printmag.com/daily-heller/the-daily-heller-nothing-to-speak-of",
+      "source": "PRINT Magazine",
+      "published": "2026-12-18T12:00:00+00:00",
+      "company": "PRINT Magazine",
+      "summary": "The goal: Single-use products that work well and then disappear. The post The Daily Heller: Not Nothing to Speak Of appeared first on PRINT Magazine .",
       "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
       "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "creative-bloq-5-reasons-apple-s-new-ipad-mini-is-a-creative-s-best-friend-2026-12-20",
+      "fingerprint": "print-magazine-the-daily-heller-not-nothing-to-speak-of-2026-12-20",
       "flag": "Feature candidate",
-      "image": "https://cdn.mos.cms.futurecdn.net/FV9ydNssm6u6qzqgb7CFyV-1920-80.jpg",
+      "image": "https://www.printmag.com/wp-content/uploads/2026/12/Nothing-cup-3-folded-closed.jpg",
       "beat": "Graphic design"
     },
     {
@@ -67,18 +50,18 @@
       "beat": "Tools + workflow"
     },
     {
-      "title": "I predicted 2026’s biggest graphic design trends. Here’s what I got wrong",
-      "source_title": "I predicted 2026’s biggest graphic design trends. Here’s what I got wrong",
-      "url": "https://www.creativebloq.com/news/i-predicted-2026s-biggest-graphic-design-trends-heres-what-i-got-wrong",
+      "title": "5 reasons Apple's new iPad mini is a creative's best friend",
+      "source_title": "5 reasons Apple's new iPad mini is a creative's best friend",
+      "url": "https://www.creativebloq.com/features/5-reasons-apples-new-ipad-mini-is-a-creatives-best-friend",
       "source": "Creative Bloq",
-      "published": "2026-12-19T19:00:00+00:00",
+      "published": "2026-12-20T10:00:00+00:00",
       "company": "Creative Bloq",
-      "summary": "Every December, journalists do something fairly reckless: we tell you what’s going to happen in the year to come. This doesn't always pan out perfectly. I’ve learned this the hard way, having predicted in 2019 that 2020 would be a “great year for creatives”. More importantly, few of us actually look back to see how our predictions turned out. So this year, I’ve decided to go in for some for radical honesty. On 23 Dec",
+      "summary": "Back in November, Apple dropped a brand-new iPad mini, much to the delight of fans. With its lightweight, dinky design, the mini has become a favourite among creatives on the go who want a reliable companion to jot down bright ideas and scribble out impromptu sketches. While the right iPad for drawing will depend on your creative needs, there are plenty of reasons to love the mini. If you've been on the fence about t",
       "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
       "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "creative-bloq-i-predicted-2026-s-biggest-graphic-design-trends-here-s-what-i-got-wr-2026-12-20",
+      "fingerprint": "creative-bloq-5-reasons-apple-s-new-ipad-mini-is-a-creative-s-best-friend-2026-12-20",
       "flag": "Feature candidate",
-      "image": "https://cdn.mos.cms.futurecdn.net/eYks5BTufTPSPdeEimjqJ5-1920-80.jpg",
+      "image": "https://cdn.mos.cms.futurecdn.net/FV9ydNssm6u6qzqgb7CFyV-1920-80.jpg",
       "beat": "Graphic design"
     },
     {
@@ -97,18 +80,18 @@
       "beat": "Motion + video"
     },
     {
-      "title": "HeyGen Identity Vault",
-      "source_title": "HeyGen Identity Vault",
-      "url": "https://www.producthunt.com/products/heygen",
-      "source": "Product Hunt",
-      "published": "2026-12-18T14:53:02+00:00",
-      "company": "Product Hunt",
-      "summary": "Protect your likeness from unauthorized AI avatar creation Discussion | Link",
+      "title": "I predicted 2026’s biggest graphic design trends. Here’s what I got wrong",
+      "source_title": "I predicted 2026’s biggest graphic design trends. Here’s what I got wrong",
+      "url": "https://www.creativebloq.com/news/i-predicted-2026s-biggest-graphic-design-trends-heres-what-i-got-wrong",
+      "source": "Creative Bloq",
+      "published": "2026-12-19T19:00:00+00:00",
+      "company": "Creative Bloq",
+      "summary": "Every December, journalists do something fairly reckless: we tell you what’s going to happen in the year to come. This doesn't always pan out perfectly. I’ve learned this the hard way, having predicted in 2019 that 2020 would be a “great year for creatives”. More importantly, few of us actually look back to see how our predictions turned out. So this year, I’ve decided to go in for some for radical honesty. On 23 Dec",
       "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
       "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "product-hunt-heygen-identity-vault-2026-12-20",
+      "fingerprint": "creative-bloq-i-predicted-2026-s-biggest-graphic-design-trends-here-s-what-i-got-wr-2026-12-20",
       "flag": "Feature candidate",
-      "image": "",
+      "image": "https://cdn.mos.cms.futurecdn.net/eYks5BTufTPSPdeEimjqJ5-1920-80.jpg",
       "beat": "Graphic design"
     },
     {
@@ -127,6 +110,21 @@
       "beat": "Motion + video"
     },
     {
+      "title": "HeyGen Identity Vault",
+      "source_title": "HeyGen Identity Vault",
+      "url": "https://www.producthunt.com/products/heygen",
+      "source": "Product Hunt",
+      "published": "2026-12-18T14:53:02+00:00",
+      "company": "Product Hunt",
+      "summary": "Protect your likeness from unauthorized AI avatar creation Discussion | Link",
+      "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+      "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+      "fingerprint": "product-hunt-heygen-identity-vault-2026-12-20",
+      "flag": "Feature candidate",
+      "image": "",
+      "beat": "Graphic design"
+    },
+    {
       "title": "What is Frutiger Jolly, the tacky Y2K trend we love to hate",
       "source_title": "What is Frutiger Jolly, the tacky Y2K trend we love to hate",
       "url": "https://www.creativebloq.com/news/what-is-frutiger-jolly-the-tacky-y2k-trend-we-love-to-hate",
@@ -139,21 +137,6 @@
       "fingerprint": "creative-bloq-what-is-frutiger-jolly-the-tacky-y2k-trend-we-love-to-hate-2026-12-20",
       "flag": "Feature candidate",
       "image": "https://cdn.mos.cms.futurecdn.net/8UrpEHWyYauSbrxpxNKxRW-1920-80.jpg",
-      "beat": "Graphic design"
-    },
-    {
-      "title": "Disconnect this Christmas with these inspirational analogue gift ideas",
-      "source_title": "Disconnect this Christmas with these inspirational analogue gift ideas",
-      "url": "https://www.creativebloq.com/deals/disconnect-this-christmas-with-these-inspirational-analogue-gift-ideas",
-      "source": "Creative Bloq",
-      "published": "2026-12-18T17:00:00+00:00",
-      "company": "Creative Bloq",
-      "summary": "Christmas is the perfect time of year for a digital detox. For some creatives, it might be the only day they're not expected to respond to messages from a client or boss. With that mind, while the best drawing tablet or an iPad for drawing could make a great present, analogue gifts could be just as welcome. We've reviewed a lot of traditional art gear here at Creative Bloq, from the best art supplies for painting , t",
-      "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
-      "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "creative-bloq-disconnect-this-christmas-with-these-inspirational-analogue-gift-ideas-2026-12-20",
-      "flag": "Feature candidate",
-      "image": "https://cdn.mos.cms.futurecdn.net/tKAfk2d74mwN42nxo8K85W-1920-80.jpg",
       "beat": "Graphic design"
     },
     {
@@ -217,6 +200,24 @@
       "beat": "Motion + video"
     },
     {
+      "title": "Disconnect this Christmas with these inspirational analogue gift ideas",
+      "source_title": "Disconnect this Christmas with these inspirational analogue gift ideas",
+      "url": "https://www.creativebloq.com/deals/disconnect-this-christmas-with-these-inspirational-analogue-gift-ideas",
+      "source": "Creative Bloq",
+      "published": "2026-12-18T17:00:00+00:00",
+      "company": "Creative Bloq",
+      "summary": "Christmas is the perfect time of year for a digital detox. For some creatives, it might be the only day they're not expected to respond to messages from a client or boss. With that mind, while the best drawing tablet or an iPad for drawing could make a great present, analogue gifts could be just as welcome. We've reviewed a lot of traditional art gear here at Creative Bloq, from the best art supplies for painting , t",
+      "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+      "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+      "fingerprint": "creative-bloq-disconnect-this-christmas-with-these-inspirational-analogue-gift-ideas-2026-12-20",
+      "flag": "Design-ops lesson",
+      "image": "https://cdn.mos.cms.futurecdn.net/tKAfk2d74mwN42nxo8K85W-1920-80.jpg",
+      "beat": "Graphic design"
+    }
+  ],
+  "campaigns": [],
+  "inspiration": [
+    {
       "title": "The Tesla Cybercab is causing chaos already",
       "source_title": "The Tesla Cybercab is causing chaos already",
       "url": "https://www.creativebloq.com/news/the-tesla-cybercab-is-causing-chaos-already",
@@ -227,13 +228,10 @@
       "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
       "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
       "fingerprint": "creative-bloq-the-tesla-cybercab-is-causing-chaos-already-2026-12-20",
-      "flag": "Design-ops lesson",
+      "flag": "Moodboard fuel",
       "image": "https://cdn.mos.cms.futurecdn.net/Mwy4ssSgyd9UX4kA8JEZCg-1920-80.jpg",
       "beat": "Motion + video"
-    }
-  ],
-  "campaigns": [],
-  "inspiration": [
+    },
     {
       "title": "Inside the artist's sketchbook: Matteo Piana reveals his black-and-white drawings",
       "source_title": "Inside the artist's sketchbook: Matteo Piana reveals his black-and-white drawings",
@@ -247,6 +245,21 @@
       "fingerprint": "creative-bloq-inside-the-artist-s-sketchbook-matteo-piana-reveals-his-black-and-whi-2026-12-20",
       "flag": "Moodboard fuel",
       "image": "https://cdn.mos.cms.futurecdn.net/TXsRntz3LB2C5FJYcRkQDF-1920-80.jpg",
+      "beat": "Motion + video"
+    },
+    {
+      "title": "Canva Unveils 20,000 Video Templates to Elevate YouTube Shorts Creation - Small Business Trends",
+      "source_title": "Canva Unveils 20,000 Video Templates to Elevate YouTube Shorts Creation - Small Business Trends",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYVNCemxRN2tIRHRGeGFqLXJEdGFiRl9zeW53ZVg4N1J4ZmVaakk5bWNxQnJGWm5EUVZ6cmRKeEZnTmxQcTV5d1B0RFJULUdNRVBQMTJ6V3VmQ0l1SkhGVmdrOHJxeEV6YUxaX1NMREJYeGdmSVNpS1RwcGgwS3NPbXN5Q1VDWl9jZzR3M2NucWZuUEd0eUwyYWpYZ09mLVk?oc=5",
+      "source": "Small Business Trends",
+      "published": "2026-12-20T15:58:00+00:00",
+      "company": "Canva",
+      "summary": "Canva Unveils 20,000 Video Templates to Elevate YouTube Shorts Creation Small Business Trends",
+      "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+      "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+      "fingerprint": "canva-canva-unveils-20-000-video-templates-to-elevate-youtube-shorts-creatio-2026-12-20",
+      "flag": "Moodboard fuel",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "beat": "Motion + video"
     }
   ],
