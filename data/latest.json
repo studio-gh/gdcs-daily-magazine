@@ -63,7 +63,7 @@
       "practical": "Try one non-sensitive brief and check what stays editable and what still needs manual cleanup.",
       "fingerprint": "adobe-adobe-puts-photoshop-and-firefly-to-work-in-chatgpt-for-marketing-lb-2026-12-22",
       "flag": "Creative AI update",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image": "",
       "beat": "AI + Creativity",
       "ai_event": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbmtpaEd0cHpaSGVMbFZtZDdjMFdhSkd5QVpxTmVvU1FySnVlbkMwcU00TzFzYXQ0TVB1Nm5UcE1xSXlpNmdTeldfTUJOTTB1aDVqU3h0TUxOY3FVdm5LbVFzWFJncTctcEdxRXg2bzB2VVMwTjFUMzZvVmdHZkItZG9RT2Nad1liTTR2Y2N5QndEeFBUQlRZ?oc=5"
     },
@@ -79,7 +79,7 @@
       "practical": "Try one non-sensitive brief and check what stays editable and what still needs manual cleanup.",
       "fingerprint": "adobe-salesforce-vs-adobe-which-ai-software-stock-has-the-edge-tradingv-2026-12-22",
       "flag": "Creative AI update",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image": "",
       "beat": "AI + Creativity",
       "ai_event": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMWNEbFlpbHlNb09mdVhWZmNOU0pTaXJ5S0p2YURVY3VrM1VBVVNtdV9RRUZfWWJ5MlB1ZmlaV3N0MUM4VjBCelA2MnpaaENpRVYyclZHQXZOR1RBd2ZpUVNVcFlZa21WZGZreVRLUVRNaVFtLURQVk0tdkpoMk5kWDdwOWVheUJpYkFjTUVkVUdld3ZSOVRleHN3TWF1QUFGd0xsSXpWcS1VVktEUWFVQWNB?oc=5"
     }
@@ -131,18 +131,18 @@
       "beat": "Social + campaigns"
     },
     {
-      "title": "GPT-Ada",
-      "source_title": "GPT-Ada",
-      "url": "https://www.producthunt.com/products/openai",
-      "source": "Product Hunt",
-      "published": "2026-12-21T14:55:25+00:00",
-      "company": "Product Hunt",
-      "summary": "OpenAI's new frontier model for chips, code and robots Discussion | Link",
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "source_title": "Mathematicians challenge OpenAI to show its receipts",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "source": "The Verge",
+      "published": "2026-12-22T19:43:10+00:00",
+      "company": "Openai",
+      "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest […]",
       "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
       "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "product-hunt-gpt-ada-2026-12-22",
+      "fingerprint": "openai-mathematicians-challenge-openai-to-show-its-receipts-2026-12-22",
       "flag": "Tool test",
-      "image": "",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
       "beat": "Tools + workflow"
     },
     {
@@ -191,18 +191,18 @@
       "beat": "Social + campaigns"
     },
     {
-      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "source_title": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "source": "The Verge",
-      "published": "2026-12-22T13:27:18+00:00",
-      "company": "The Verge",
-      "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources […]",
+      "title": "GPT-Ada",
+      "source_title": "GPT-Ada",
+      "url": "https://www.producthunt.com/products/openai",
+      "source": "Product Hunt",
+      "published": "2026-12-21T14:55:25+00:00",
+      "company": "Product Hunt",
+      "summary": "OpenAI's new frontier model for chips, code and robots Discussion | Link",
       "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
       "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "the-verge-google-admits-ai-search-is-making-far-fewer-people-visit-websites-2026-12-22",
+      "fingerprint": "product-hunt-gpt-ada-2026-12-22",
       "flag": "Tool test",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "image": "",
       "beat": "Tools + workflow"
     },
     {
@@ -251,18 +251,18 @@
       "beat": "Social + campaigns"
     },
     {
-      "title": "The smart home in 2026 was all talk",
-      "source_title": "The smart home in 2026 was all talk",
-      "url": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk",
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "source_title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
       "source": "The Verge",
-      "published": "2026-12-22T12:00:00+00:00",
+      "published": "2026-12-22T13:27:18+00:00",
       "company": "The Verge",
-      "summary": "Most mornings, when I say \"Alexa, make me a coffee grande,\" my smart Bosch espresso machine brews the Americano-style beverage without a problem. But once in a while, Alexa responds, \"I'd love to, but I'm fresh out of arms and a coffee maker,\" or shows me an AI-generated image of a coffee grinder. That's the […]",
+      "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources […]",
       "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
       "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "the-verge-the-smart-home-in-2026-was-all-talk-2026-12-22",
+      "fingerprint": "the-verge-google-admits-ai-search-is-making-far-fewer-people-visit-websites-2026-12-22",
       "flag": "Tool test",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/SMART-HOME.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
       "beat": "Tools + workflow"
     },
     {
@@ -336,8 +336,8 @@
     "\"I'm glad I started my practice before sustainability jargon\" says Anupama Kundoo as Museo ICO exhibition opens",
     "Celsius Ovens by Asko among 12 new products on Dezeen Showroom",
     "Steel-clad home in Melbourne deliberately \"gives little to the street\"",
-    "Fetch's Microdrama Success Has It Rethinking Big-Ticket Ads - ADWEEK",
-    "The top home extensions of 2026"
+    "Schorn Architects connects \"treehouses\" with suspended bridge above riverside pavilion in Iowa",
+    "Fetch's Microdrama Success Has It Rethinking Big-Ticket Ads - ADWEEK"
   ],
   "weekly_issue": null,
   "generation_method": "deterministic-fallback",
