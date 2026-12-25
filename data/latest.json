@@ -9,11 +9,11 @@
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbjdWZ1dRajFJX0ZMU3Z6SzUwZ1JXSHBYVHNqZW1WY1V2QlVkRExCLVdaWDU3amtaMWpPdE9ObXRWckxLa0Y2NWgtS1JfZ3laWFJFRnNDRlBOSGdRbWRTaXBPdFFqNy1falQ3XzFkNC1ZaThKLUlJV0FKdExTUmE0REdRX1A?oc=5",
       "source": "International Business Times Australia",
       "published": "2026-12-25T11:56:48+00:00",
-      "company": "Adobe",
+      "company": "Canva",
       "summary": "10 Best Logo Design Apps in 2027: Canva, Adobe and Free Affinity Lead as AI Tools Turn Anyone Into a Designer International Business Times Australia",
       "why": "Judge this change against a specific creative task, not the launch demo.",
       "practical": "Try one non-sensitive brief and check what stays editable and what still needs manual cleanup.",
-      "fingerprint": "adobe-10-best-logo-design-apps-in-2027-canva-adobe-and-free-affinity-lead-2026-12-25",
+      "fingerprint": "canva-10-best-logo-design-apps-in-2027-canva-adobe-and-free-affinity-lead-2026-12-25",
       "flag": "Creative AI update",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "beat": "AI + Creativity",
@@ -310,6 +310,21 @@
       "flag": "Moodboard fuel",
       "image": "https://cdn.mos.cms.futurecdn.net/bMhPu2b8FjeFuRsnZCdiY-1920-80.png",
       "beat": "Motion + video"
+    },
+    {
+      "title": "What 2026 got wrong (and what it got right), according to creatives",
+      "source_title": "What 2026 got wrong (and what it got right), according to creatives",
+      "url": "https://www.creativebloq.com/features/what-2026-got-wrong-and-what-it-got-right-according-to-creatives",
+      "source": "Creative Bloq",
+      "published": "2026-12-23T13:57:20+00:00",
+      "company": "Creative Bloq",
+      "summary": "This week, I've spent a lot of time looking forwards: writing articles, for instance, on what the biggest graphic design trends and tech trends will be in 2027. It's the sort of thing we all like to read at this time of year, and it's fun to speculate. But before we charge headlong into the coming year, it's also worth taking a look back at the one we've just had. Because in many ways, 2026 was a strange old beast. A",
+      "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+      "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+      "fingerprint": "creative-bloq-what-2026-got-wrong-and-what-it-got-right-according-to-creatives-2026-12-25",
+      "flag": "Moodboard fuel",
+      "image": "https://cdn.mos.cms.futurecdn.net/GEV4XFYYJscaS2GUy7XKX-1920-80.jpg",
+      "beat": "Graphic design"
     }
   ],
   "watchlist": [
@@ -391,6 +406,11 @@
         "title": "Still need a gift? 6 digital presents for film buffs, font nerds and art lovers",
         "look_at": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
         "url": "https://www.creativebloq.com/deals/still-need-a-gift-6-digital-presents-for-film-buffs-font-nerds-and-art-lovers"
+      },
+      {
+        "title": "What 2026 got wrong (and what it got right), according to creatives",
+        "look_at": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+        "url": "https://www.creativebloq.com/features/what-2026-got-wrong-and-what-it-got-right-according-to-creatives"
       }
     ],
     "watchlist": [

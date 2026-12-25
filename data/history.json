@@ -15381,12 +15381,13 @@
         "creative-bloq-what-santa-claus-can-teach-brands-about-staying-true-without-standing-2026-12-25",
         "creative-bloq-the-google-logo-redesign-is-so-subtle-that-almost-nobody-noticed-2026-12-25",
         "creative-bloq-5-tips-to-instantly-improve-your-drawing-skills-2026-12-25",
-        "adobe-10-best-logo-design-apps-in-2027-canva-adobe-and-free-affinity-lead-2026-12-25",
+        "canva-10-best-logo-design-apps-in-2027-canva-adobe-and-free-affinity-lead-2026-12-25",
         "adobe-ai-commerce-tools-could-be-a-game-changer-for-adobe-adbe-yahoo-fin-2026-12-25",
         "google-news-creative-tools-ai-pcs-for-enterprise-creative-teams-what-to-shortlist-in-2027-news-2026-12-25",
         "creative-bloq-the-brother-bellissimo-ct1-is-compact-quick-quiet-and-beginner-frien-2026-12-25",
         "creative-bloq-filament-vs-resin-the-3d-printing-debate-unpacked-2026-12-25",
-        "creative-bloq-still-need-a-gift-6-digital-presents-for-film-buffs-font-nerds-and-a-2026-12-25"
+        "creative-bloq-still-need-a-gift-6-digital-presents-for-film-buffs-font-nerds-and-a-2026-12-25",
+        "creative-bloq-what-2026-got-wrong-and-what-it-got-right-according-to-creatives-2026-12-25"
       ],
       "urls": [
         "https://bpando.org/2026/12/23/fire-power-piropo-hot-sauce-packaging",
@@ -15408,7 +15409,8 @@
         "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQczc3Q2xFVklYeUg3U3JYN0h2dXFmN0JWWXh6Z1ZUSUQtSGlMczVmc2E2OXVXWnJaTHNpcFJOWks0enZLMVlnU0c5R1gxaE4xYTlRWFRRb3NWdzhfeHg2X3A1b00tSEdFM2tYWDRUZFlKeExXZVdHT2x5LUFJcTlCZXFmTUJ2NW5mbnc3RTR3RVFWX1pWQ29MVktOWmhURkFoVjl1UE5GdVJXNTlNc080YUhMenZuVlZZb3o1NkQ3N0hwWUk?oc=5",
         "https://www.creativebloq.com/reviews/the-brother-bellissimo-ct1-is-compact-quick-quiet-and-beginner-friendly-as-long-as-youre-happy-to-work-from-your-phone-or-tablet",
         "https://www.creativebloq.com/features/filament-vs-resin-the-3d-printing-debate-unpacked",
-        "https://www.creativebloq.com/deals/still-need-a-gift-6-digital-presents-for-film-buffs-font-nerds-and-art-lovers"
+        "https://www.creativebloq.com/deals/still-need-a-gift-6-digital-presents-for-film-buffs-font-nerds-and-art-lovers",
+        "https://www.creativebloq.com/features/what-2026-got-wrong-and-what-it-got-right-according-to-creatives"
       ],
       "stories": [
         {
@@ -15558,7 +15560,7 @@
           "summary": "10 Best Logo Design Apps in 2027: Canva, Adobe and Free Affinity Lead as AI Tools Turn Anyone Into a Designer International Business Times Australia",
           "why": "Judge this change against a specific creative task, not the launch demo.",
           "practical": "Try one non-sensitive brief and check what stays editable and what still needs manual cleanup.",
-          "fingerprint": "adobe-10-best-logo-design-apps-in-2027-canva-adobe-and-free-affinity-lead-2026-12-25",
+          "fingerprint": "canva-10-best-logo-design-apps-in-2027-canva-adobe-and-free-affinity-lead-2026-12-25",
           "flag": "Creative AI update",
           "ai_event": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbjdWZ1dRajFJX0ZMU3Z6SzUwZ1JXSHBYVHNqZW1WY1V2QlVkRExCLVdaWDU3amtaMWpPdE9ObXRWckxLa0Y2NWgtS1JfZ3laWFJFRnNDRlBOSGdRbWRTaXBPdFFqNy1falQ3XzFkNC1ZaThKLUlJV0FKdExTUmE0REdRX1A?oc=5"
         },
@@ -15612,6 +15614,16 @@
           "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
           "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
           "fingerprint": "creative-bloq-still-need-a-gift-6-digital-presents-for-film-buffs-font-nerds-and-a-2026-12-25",
+          "flag": "Moodboard fuel"
+        },
+        {
+          "title": "What 2026 got wrong (and what it got right), according to creatives",
+          "url": "https://www.creativebloq.com/features/what-2026-got-wrong-and-what-it-got-right-according-to-creatives",
+          "source": "Creative Bloq",
+          "summary": "This week, I've spent a lot of time looking forwards: writing articles, for instance, on what the biggest graphic design trends and tech trends will be in 2027. It's the sort of thing we all like to read at this time of year, and it's fun to speculate. But before we charge headlong into the coming year, it's also worth taking a look back at the one we've just had. Because in many ways, 2026 was a strange old beast. A",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-what-2026-got-wrong-and-what-it-got-right-according-to-creatives-2026-12-25",
           "flag": "Moodboard fuel"
         }
       ]
