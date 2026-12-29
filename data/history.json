@@ -1,268 +1,6 @@
 {
   "issues": [
     {
-      "date": "2026-10-26",
-      "title": "The Daily Edit",
-      "fingerprints": [
-        "creative-boom-this-floating-sauna-s-brand-uses-a-simple-typographic-trick-to-stunnin-2026-10-26",
-        "creative-boom-michelle-gruppetta-s-riso-printed-animation-reveals-what-sound-sensiti-2026-10-26",
-        "https-cdn-mos-cms-futurecdn-net-yska3seg76tnjozenuk5yf-320-70-jpg-how-ben-jerry-s-became-a-beacon-of-brand-bra-2026-10-26",
-        "the-verge-anthropic-s-ipo-filing-lays-out-a-plan-to-revolutionize-every-area-of-2026-10-26",
-        "creative-boom-lego-and-daft-punk-s-team-up-highlights-exactly-how-brands-should-inte-2026-10-26",
-        "https-cdn-mos-cms-futurecdn-net-dt9sds28yazwsnthfky3dw-320-70-jpg-why-do-ai-platforms-want-humans-to-design-th-2026-10-26",
-        "https-cdn-mos-cms-futurecdn-net-hbsproucew5kramq2srjby-320-70-jpg-the-atlanta-falcons-nazi-logo-controversy-st-2026-10-26",
-        "the-verge-can-ai-help-solve-the-cobol-code-crisis-2026-10-26",
-        "creative-boom-international-assembly-2026-glasgow-s-festival-returns-with-a-secret-2026-10-26",
-        "https-cdn-mos-cms-futurecdn-net-dt9sds28yazwsnthfky3dw-320-70-jpg-the-simpsons-brilliant-parody-of-the-nightma-2026-10-26",
-        "product-hunt-desigma-2026-10-26",
-        "creative-boom-stocksy-s-2027-visual-insights-report-explores-why-some-images-connect-2026-10-26",
-        "print-magazine-the-daily-heller-start-this-week-with-a-little-joy-2026-10-26",
-        "https-cdn-mos-cms-futurecdn-net-iemcbuvep9jucawrxi3qgg-320-70-jpg-6-niche-horror-posters-that-are-sharper-than-2026-10-26",
-        "the-verge-instagram-chases-youtube-with-a-push-for-longer-widescreen-videos-2026-10-26",
-        "https-cdn-mos-cms-futurecdn-net-iemcbuvep9jucawrxi3qgg-320-70-jpg-commuters-appalled-by-accidental-optical-ill-2026-10-26",
-        "https-cdn-mos-cms-futurecdn-net-hwkmoqntgeqavwywwrbphv-320-70-jpg-phantom-blade-zero-review-dark-wuxia-martial-2026-10-26",
-        "https-cdn-mos-cms-futurecdn-net-xzy8dedq6ma3k8ngszgv2m-320-70-jpg-if-i-start-at-8am-i-feel-i-ve-lost-the-day-a-2026-10-26",
-        "https-cdn-mos-cms-futurecdn-net-iemcbuvep9jucawrxi3qgg-320-70-jpg-don-t-judge-me-if-i-3d-print-my-own-wicker-h-2026-10-26",
-        "https-cdn-mos-cms-futurecdn-net-bn4jaubzvxrptqs8tkyhex-320-70-jpg-discover-the-process-and-photoshop-brushes-b-2026-10-26",
-        "https-cdn-mos-cms-futurecdn-net-hbsproucew5kramq2srjby-320-70-jpg-just-eat-s-ai-apocalypse-raises-a-glaring-qu-2026-10-26"
-      ],
-      "urls": [
-        "https://www.creativeboom.com/work/this-floating-saunas-brand-uses-a-simple-typographic-trick-to-stunning-effect",
-        "https://www.creativeboom.com/work/michelle-gruppettas-riso-printed-animation-reveals-what-sound-sensitivity-actually-feels-like",
-        "https://www.creativebloq.com/news/how-ben-and-jerrys-became-a-beacon-of-brand-bravery",
-        "https://www.theverge.com/ai-artificial-intelligence/1018476/anthropic-ipo-details-s1-filed-sec",
-        "https://www.creativeboom.com/insight/lego-and-daft-punks-team-up-highlights-exactly-how-brands-should-interact-with-fans",
-        "https://www.creativebloq.com/news/why-do-ai-platforms-want-humans-to-design-their-branding",
-        "https://www.creativebloq.com/news/the-atlanta-falcons-nazi-logo-controversy-strikes-again",
-        "https://www.theverge.com/ai-artificial-intelligence/1018434/cobol-migration-legacy-code-openai-anthropic",
-        "https://www.creativeboom.com/news/international-assembly-2026-glasgows-design-festival-turns-with-a-secret-stage-and-a-night-in-a-medieval-castle",
-        "https://www.creativebloq.com/news/the-simpsons-brilliant-parody-of-the-nightmare-before-christmas-is-proof-that-handmade-creativity-is-on-the-rise",
-        "https://www.producthunt.com/products/desigma",
-        "https://www.creativeboom.com/insight/stocksys-2027-visual-insights-report-explores-why-some-images-connect-with-audiences-and-others-dont",
-        "https://www.printmag.com/daily-heller/the-daily-heller-starting-this-week-with-a-little-joy",
-        "https://www.creativebloq.com/features/6-niche-horror-posters-that-are-sharper-than-the-originals",
-        "https://www.theverge.com/tech/1018688/instagram-longform-widescreen-video-features-youtube",
-        "https://www.creativebloq.com/news/commuters-appalled-by-accidental-optical-illusion-ad",
-        "https://www.creativebloq.com/reviews/phantom-blade-zero-review-dark-wuxia-martial-arts-masters-with-an-apprentices-execution",
-        "https://www.creativebloq.com/features/if-i-start-at-8am-i-feel-ive-lost-the-day-already-manga-artist-ye-wei-shows-around-his-obsessively-organised-art-studio",
-        "https://www.creativebloq.com/news/dont-judge-me-if-i-3d-print-my-own-wicker-husband",
-        "https://www.creativebloq.com/how-to/discover-the-process-and-photoshop-brushes-behind-this-fantasy-book-cover",
-        "https://www.creativebloq.com/news/just-eats-ai-apocalypse-raises-a-pretty-obvious-question"
-      ],
-      "stories": [
-        {
-          "title": "This floating sauna's brand uses a simple typographic trick to stunning effect",
-          "url": "https://www.creativeboom.com/work/this-floating-saunas-brand-uses-a-simple-typographic-trick-to-stunning-effect",
-          "source": "Creative Boom",
-          "summary": "DutchScot's identity for Fjord, a sauna and cold plunge on San Francisco Bay, makes hot and cold its defining idea. Personally, I really don't like saunas. The idea of baking your body in a small, suf...",
-          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
-          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-          "fingerprint": "creative-boom-this-floating-sauna-s-brand-uses-a-simple-typographic-trick-to-stunnin-2026-10-26",
-          "flag": "Feature candidate"
-        },
-        {
-          "title": "Michelle Gruppetta's riso-printed animation reveals what sound sensitivity actually feels like",
-          "url": "https://www.creativeboom.com/work/michelle-gruppettas-riso-printed-animation-reveals-what-sound-sensitivity-actually-feels-like",
-          "source": "Creative Boom",
-          "summary": "The Maltese animator's debut short, Misophonia, combines risograph printing and an uncomfortable soundscape to draw us into a very different world. For most of us, sounds like people slurping, chewing...",
-          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
-          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-          "fingerprint": "creative-boom-michelle-gruppetta-s-riso-printed-animation-reveals-what-sound-sensiti-2026-10-26",
-          "flag": "Feature candidate"
-        },
-        {
-          "title": "How Ben & Jerry's became a beacon of brand bravery",
-          "url": "https://www.creativebloq.com/news/how-ben-and-jerrys-became-a-beacon-of-brand-bravery",
-          "source": "https://cdn.mos.cms.futurecdn.net/YskA3seg76tnjozEnUK5yf-320-70.jpg",
-          "summary": "If any brand has become synonymous with activism over the years, it's Ben & Jerry's. From renaming its Chubby Hubby flavour Hubby Hubby to celebrate marriage equality, to campaigning to close a prison in St Louis and using its marketing to challenge racial injustice, the ice cream brand has always found creative ways to turn its values into action. And the brand's founders, Ben Cohen and Jerry Greenfield, have also p",
-          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
-          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-          "fingerprint": "https-cdn-mos-cms-futurecdn-net-yska3seg76tnjozenuk5yf-320-70-jpg-how-ben-jerry-s-became-a-beacon-of-brand-bra-2026-10-26",
-          "flag": "Client reference"
-        },
-        {
-          "title": "Anthropic’s IPO filing lays out a plan to ‘revolutionize every area of human endeavor’ with AI",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1018476/anthropic-ipo-details-s1-filed-sec",
-          "source": "The Verge",
-          "summary": "Anthropic has filed its S-1 prospectus with the Securities and Exchange Commission, preparing the company behind Claude to beat OpenAI to the punch with an IPO. In a filing with the SEC, Anthropic said it plans to list on the Nasdaq exchange under the ticker symbol \"ANT.\" The AI company confidentially filed with the SEC […]",
-          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
-          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-          "fingerprint": "the-verge-anthropic-s-ipo-filing-lays-out-a-plan-to-revolutionize-every-area-of-2026-10-26",
-          "flag": "Tool test"
-        },
-        {
-          "title": "Lego and Daft Punk's team-up highlights exactly how brands should interact with fans",
-          "url": "https://www.creativeboom.com/insight/lego-and-daft-punks-team-up-highlights-exactly-how-brands-should-interact-with-fans",
-          "source": "Creative Boom",
-          "summary": "From a cryptic teaser to a fan-designed set, this latest partnership is a masterclass in treating your audience as collaborators. Remember the old days, when companies were obsessed with nothing more...",
-          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
-          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-          "fingerprint": "creative-boom-lego-and-daft-punk-s-team-up-highlights-exactly-how-brands-should-inte-2026-10-26",
-          "flag": "Feature candidate"
-        },
-        {
-          "title": "Why do AI platforms want humans to design their branding?",
-          "url": "https://www.creativebloq.com/news/why-do-ai-platforms-want-humans-to-design-their-branding",
-          "source": "https://cdn.mos.cms.futurecdn.net/dT9Sds28YazWSnthFky3dW-320-70.jpg",
-          "summary": "If you ever feel like the world has stopped making sense, you're not alone. Here's the latest thing to baffle my brain. The very AI companies that seem to be hell-bent on putting human designers out of work also keep hiring human designers to create their brand identities. In 2026, my inbox has been full of PR emails about these kind of developments. How&How rebranding AI image generator Ideogram. Lazarev crafting th",
-          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
-          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-          "fingerprint": "https-cdn-mos-cms-futurecdn-net-dt9sds28yazwsnthfky3dw-320-70-jpg-why-do-ai-platforms-want-humans-to-design-th-2026-10-26",
-          "flag": "Feature candidate"
-        },
-        {
-          "title": "The Atlanta Falcons 'Nazi' logo controversy strikes again",
-          "url": "https://www.creativebloq.com/news/the-atlanta-falcons-nazi-logo-controversy-strikes-again",
-          "source": "https://cdn.mos.cms.futurecdn.net/hbsproUCeW5KrAmq2srjBY-320-70.jpg",
-          "summary": "A couple of years back, a throwback Atlanta Falcons logo design was raising eyebrows due to an unfortunate resemblance. Although it was a revival of an old design that the NFL team had used in 1960s, the combination of black on red and the hard stylisation of the bird of prey motif reminded some of the aesthetic of a certain fascist regime from the 1930s. It seems the team wasn't fazed by the controversy one iota. Tw",
-          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
-          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-          "fingerprint": "https-cdn-mos-cms-futurecdn-net-hbsproucew5kramq2srjby-320-70-jpg-the-atlanta-falcons-nazi-logo-controversy-st-2026-10-26",
-          "flag": "Client reference"
-        },
-        {
-          "title": "Can AI help solve the COBOL code crisis?",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1018434/cobol-migration-legacy-code-openai-anthropic",
-          "source": "The Verge",
-          "summary": "What do the IRS, banks, airlines, and government infrastructure around the world have in common? They're all running on systems propped up by antique computer code that nobody dares touch, lest everything come crashing down. OpenAI thinks it may have a solution. On October 19th, the company touted \"substantial improvements\" in its latest AI models' […]",
-          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
-          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-          "fingerprint": "the-verge-can-ai-help-solve-the-cobol-code-crisis-2026-10-26",
-          "flag": "Tool test"
-        },
-        {
-          "title": "International Assembly 2026: Glasgow's festival returns with a secret stage and a night in a castle",
-          "url": "https://www.creativeboom.com/news/international-assembly-2026-glasgows-design-festival-turns-with-a-secret-stage-and-a-night-in-a-medieval-castle",
-          "source": "Creative Boom",
-          "summary": "Here's everything you need to know about the November event. We get it: it's cold, raining, and you just want to stay inside for the next six months. But you know, in your heart of hearts, this only l...",
-          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
-          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-          "fingerprint": "creative-boom-international-assembly-2026-glasgow-s-festival-returns-with-a-secret-2026-10-26",
-          "flag": "Feature candidate"
-        },
-        {
-          "title": "The Simpsons' brilliant parody of The Nightmare Before Christmas is proof that handmade creativity is on the rise",
-          "url": "https://www.creativebloq.com/news/the-simpsons-brilliant-parody-of-the-nightmare-before-christmas-is-proof-that-handmade-creativity-is-on-the-rise",
-          "source": "https://cdn.mos.cms.futurecdn.net/dT9Sds28YazWSnthFky3dW-320-70.jpg",
-          "summary": "Over the last couple of years, I've worried that AI will take over animation , and that everything will end up looking slick and perfect… but really boring . This weekend, though, has eased my fears. On Friday, Laika’s Wildwood , the studio’s sixth feature, opened in cinemas worldwide. I've already written about how its focus on stop-motion is what we all need in the AI era. So it's fantastic news that the movie seem",
-          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
-          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-          "fingerprint": "https-cdn-mos-cms-futurecdn-net-dt9sds28yazwsnthfky3dw-320-70-jpg-the-simpsons-brilliant-parody-of-the-nightma-2026-10-26",
-          "flag": "Feature candidate"
-        },
-        {
-          "title": "desigma",
-          "url": "https://www.producthunt.com/products/desigma",
-          "source": "Product Hunt",
-          "summary": "Free Figma alternative made on Rust Discussion | Link",
-          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
-          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-          "fingerprint": "product-hunt-desigma-2026-10-26",
-          "flag": "Tool test"
-        },
-        {
-          "title": "Stocksy's 2027 Visual Insights Report explores why some images connect with audiences so well",
-          "url": "https://www.creativeboom.com/insight/stocksys-2027-visual-insights-report-explores-why-some-images-connect-with-audiences-and-others-dont",
-          "source": "Creative Boom",
-          "summary": "In an era when any image can be generated, Stocksy's annual report argues that representation is no longer enough. So what is? The secret, it appears, lies in five small prepositions. Search your typi...",
-          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
-          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-          "fingerprint": "creative-boom-stocksy-s-2027-visual-insights-report-explores-why-some-images-connect-2026-10-26",
-          "flag": "Feature candidate"
-        },
-        {
-          "title": "The Daily Heller: Start This Week With a Little Joy",
-          "url": "https://www.printmag.com/daily-heller/the-daily-heller-starting-this-week-with-a-little-joy",
-          "source": "PRINT Magazine",
-          "summary": "If any artist could capture joy in a bottle, it would be Maira Kalman. The post The Daily Heller: Start This Week With a Little Joy appeared first on PRINT Magazine .",
-          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
-          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-          "fingerprint": "print-magazine-the-daily-heller-start-this-week-with-a-little-joy-2026-10-26",
-          "flag": "Feature candidate"
-        },
-        {
-          "title": "6 niche horror posters that are sharper than the originals",
-          "url": "https://www.creativebloq.com/features/6-niche-horror-posters-that-are-sharper-than-the-originals",
-          "source": "https://cdn.mos.cms.futurecdn.net/ieMCBUvEp9jucaWRxi3QGg-320-70.jpg",
-          "summary": "Halloween is approaching, which means it's officially scary movie season. But while there are endless stunning horror movie posters out there, sometimes the best aren't necessarily the official designs. I'm here to argue that variant designs and fan posters are where it's at if you're looking for elite horror movie poster design . Among the recent sludge of formulaic black-and-red horror flick designs, consider these",
-          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
-          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-          "fingerprint": "https-cdn-mos-cms-futurecdn-net-iemcbuvep9jucawrxi3qgg-320-70-jpg-6-niche-horror-posters-that-are-sharper-than-2026-10-26",
-          "flag": "Design-ops lesson"
-        },
-        {
-          "title": "Instagram chases YouTube with a push for longer, widescreen videos",
-          "url": "https://www.theverge.com/tech/1018688/instagram-longform-widescreen-video-features-youtube",
-          "source": "The Verge",
-          "summary": "Instagram is announcing a big push into longform horizontal video, which the platform is calling \"Features.\" Instagram boss Adam Mosseri has been against doing longform video on the platform \"for a long time,\" he says in a six-and-a-half-minute video (here's the widescreen version) with VP of product Tessa Lyons, saying that \"one of my concerns […]",
-          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
-          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-          "fingerprint": "the-verge-instagram-chases-youtube-with-a-push-for-longer-widescreen-videos-2026-10-26",
-          "flag": "Client reference"
-        },
-        {
-          "title": "Commuters appalled by accidental optical illusion ad",
-          "url": "https://www.creativebloq.com/news/commuters-appalled-by-accidental-optical-illusion-ad",
-          "source": "https://cdn.mos.cms.futurecdn.net/ieMCBUvEp9jucaWRxi3QGg-320-70.jpg",
-          "summary": "TFL recently caused a stir when commuters spotted a public safety ad that appeared to depict a woman in a hijab with the tagline \"Are they trying to hide something?\" The controversial design was met with a mixture of confusion and outrage, forcing TFL to respond. While the best adverts often spark conversation, TFL's controversial ad has ignited the wrong kind of public engagement. With its unintentionally ambiguous ",
-          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
-          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-          "fingerprint": "https-cdn-mos-cms-futurecdn-net-iemcbuvep9jucawrxi3qgg-320-70-jpg-commuters-appalled-by-accidental-optical-ill-2026-10-26",
-          "flag": "Moodboard fuel"
-        },
-        {
-          "title": "Phantom Blade Zero review: dark wuxia martial arts masters with an apprentice's execution",
-          "url": "https://www.creativebloq.com/reviews/phantom-blade-zero-review-dark-wuxia-martial-arts-masters-with-an-apprentices-execution",
-          "source": "https://cdn.mos.cms.futurecdn.net/HwkMoQNtgeqaVwywWrbPhV-320-70.jpg",
-          "summary": "Details (Image credit: S Game) Publisher: S-Game Developer: S-Game Release date: 29 October 2026 Platform: PS5 [PS5 Pro reviewed], PC Engine: Unreal Engine 5 Phantom Blade Zero wants you to feel like a kung fu master from the opening moments, and you should, since you play as Soul, an elite assassin for the Order. Even after a fateful duel leaves him with 66 days to live, there’s no cheap Metroid -style reset, and hi",
-          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
-          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-          "fingerprint": "https-cdn-mos-cms-futurecdn-net-hwkmoqntgeqavwywwrbphv-320-70-jpg-phantom-blade-zero-review-dark-wuxia-martial-2026-10-26",
-          "flag": "Moodboard fuel"
-        },
-        {
-          "title": "\"If I start at 8am, I feel I've lost the day already,\" manga artist Yé Wei shows us his obsessively organised art studio",
-          "url": "https://www.creativebloq.com/features/if-i-start-at-8am-i-feel-ive-lost-the-day-already-manga-artist-ye-wei-shows-around-his-obsessively-organised-art-studio",
-          "source": "https://cdn.mos.cms.futurecdn.net/xzY8dedQ6ma3k8nGszgV2m-320-70.jpg",
-          "summary": "Yé Wei (aka Esquissewei) is a French mangaka and the author of Astral. He founded Manga Dojo, an online drawing school, and is currently working on his second book. In this feature, he takes us on a tour of his art studio as part of our Artist in Residence series. (Image credit: Yé Wei) My studio is about 30 square metres, and it has a slightly odd history: it used to be two bedrooms – mine and my older brother’s – i",
-          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
-          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-          "fingerprint": "https-cdn-mos-cms-futurecdn-net-xzy8dedq6ma3k8ngszgv2m-320-70-jpg-if-i-start-at-8am-i-feel-i-ve-lost-the-day-a-2026-10-26",
-          "flag": "Moodboard fuel"
-        },
-        {
-          "title": "Don’t judge me if I 3D print my own Wicker husband",
-          "url": "https://www.creativebloq.com/news/dont-judge-me-if-i-3d-print-my-own-wicker-husband",
-          "source": "https://cdn.mos.cms.futurecdn.net/ieMCBUvEp9jucaWRxi3QGg-320-70.jpg",
-          "summary": "After watching the bonkers trailer for the raunchy fantasy romance Wicker, I found myself getting slightly jealous – I wish I had my own Wicker husband. Well, thanks to good ol' 3D printers , my prayers have been answered. As part of Regal Movies' new popcorn bucket promo, you can now 3D-print your own Wicker husband (well, at least a part of him). Is it a bit cheeky getting moviegoers to print their own popcorn buck",
-          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
-          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-          "fingerprint": "https-cdn-mos-cms-futurecdn-net-iemcbuvep9jucawrxi3qgg-320-70-jpg-don-t-judge-me-if-i-3d-print-my-own-wicker-h-2026-10-26",
-          "flag": "Moodboard fuel"
-        },
-        {
-          "title": "Discover the process and Photoshop brushes behind this fantasy book cover",
-          "url": "https://www.creativebloq.com/how-to/discover-the-process-and-photoshop-brushes-behind-this-fantasy-book-cover",
-          "source": "https://cdn.mos.cms.futurecdn.net/bN4jauBZvxRpTQS8TkyHeX-320-70.jpg",
-          "summary": "The client commissioned me to design an original book cover for a new fantasy novel, A Bleeding of Heavens, whose central protagonist is a powerful dragon. They hoped the overall atmosphere would echo the iconic scene of Daenerys travelling with her fleet across the ocean at sunset in Game of Thrones. Once I got the design requirements, I started planning the overall layout right away. I depicted the main dragon in a",
-          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
-          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-          "fingerprint": "https-cdn-mos-cms-futurecdn-net-bn4jaubzvxrptqs8tkyhex-320-70-jpg-discover-the-process-and-photoshop-brushes-b-2026-10-26",
-          "flag": "Moodboard fuel"
-        },
-        {
-          "title": "Just Eat's AI apocalypse raises a glaring question",
-          "url": "https://www.creativebloq.com/news/just-eats-ai-apocalypse-raises-a-pretty-obvious-question",
-          "source": "https://cdn.mos.cms.futurecdn.net/hbsproUCeW5KrAmq2srjBY-320-70.jpg",
-          "summary": "Lots of gastronomy businesses have gone all in on unappetising AI food imagery , but surely even the most enthusiastic slop purveyor would baulk at the Just Eat AI fail. The food delivery app's implementation of very literal text-to-image generation saw restaurants' menus filled with grotesque fantasy creations. Just Eat has apologised and said it was removing the images. But what was it thinking? As reported by the ",
-          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
-          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-          "fingerprint": "https-cdn-mos-cms-futurecdn-net-hbsproucew5kramq2srjby-320-70-jpg-just-eat-s-ai-apocalypse-raises-a-glaring-qu-2026-10-26",
-          "flag": "Moodboard fuel"
-        }
-      ]
-    },
-    {
       "date": "2026-10-27",
       "title": "The Daily Edit",
       "fingerprints": [
@@ -15699,6 +15437,285 @@
           "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
           "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
           "fingerprint": "creative-bloq-the-best-movie-posters-of-2026-2026-12-28",
+          "flag": "Moodboard fuel"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "title": "The Daily Edit",
+      "fingerprints": [
+        "bp-o-we-think-you-eat-studio-nari-s-new-identity-for-snack-brand-graze-2026-12-29",
+        "creative-bloq-this-artist-captures-the-essence-of-everyday-characters-in-his-express-2026-12-29",
+        "creative-bloq-the-best-logo-of-2026-shows-the-enduring-power-of-minimalist-design-2026-12-29",
+        "print-magazine-the-daily-heller-if-words-are-power-type-is-muscle-2026-12-29",
+        "creative-bloq-2027-could-be-a-huge-year-for-video-game-art-here-are-10-games-i-m-w-2026-12-29",
+        "creative-bloq-the-best-rebrand-of-2026-was-a-beautiful-reminder-to-touch-grass-2026-12-29",
+        "print-magazine-what-matters-to-saloni-pasad-2026-12-29",
+        "product-hunt-nuko-2026-12-29",
+        "creative-bloq-50-000-people-helped-make-a-free-font-based-on-their-own-handwriting-2026-12-29",
+        "print-magazine-the-daily-heller-manifest-blather-2026-12-29",
+        "product-hunt-trinkets-2026-12-29",
+        "creative-bloq-the-ideal-budget-3d-printer-for-beginners-has-70-off-in-the-elegoo-ne-2026-12-29",
+        "the-verge-wooting-s-100he-is-its-next-full-size-keyboard-coming-in-2027-2026-12-29",
+        "creative-bloq-5-controversial-movie-posters-that-went-viral-in-2026-2026-12-29",
+        "creative-bloq-blackletter-bespoke-and-built-by-hand-typography-trends-for-2027-2026-12-29",
+        "adobe-adobe-is-losing-users-and-pricing-flexibility-to-ai-copies-per-stev-2026-12-29",
+        "adobe-can-adobe-turn-ai-innovation-into-a-winning-investment-story-alphas-2026-12-29",
+        "adobe-ai-is-changing-adobe-s-creative-cloud-by-kevin-p-mcauliffe-provideo-2026-12-29",
+        "testingcatalog-ai-news-spacexsi-testing-built-in-presentation-editor-for-grok-bot-testingca-2026-12-29",
+        "creative-bloq-msi-stealth-16-ai-2026-review-this-sure-doesn-t-look-like-a-gaming-2026-12-29",
+        "creative-bloq-9-ipad-accessories-every-creative-needs-from-apple-pencils-to-paper-f-2026-12-29",
+        "creative-bloq-got-a-new-drawing-tablet-these-9-accessories-will-make-it-even-better-2026-12-29"
+      ],
+      "urls": [
+        "https://bpando.org/2026/12/29/we-think-you-eat-studio-nari-snack-brand-graze",
+        "https://www.creativebloq.com/features/this-artist-captures-the-essence-of-everyday-characters-in-his-expressive-minimalist-sketches",
+        "https://www.creativebloq.com/news/the-best-logo-of-2026-shows-the-enduring-power-of-minimalist-design",
+        "https://www.printmag.com/daily-heller/the-daily-heller-if-words-are-power-type-is-muscle",
+        "https://www.creativebloq.com/features/2027-could-be-a-huge-year-for-video-game-art-here-are-10-games-im-watching",
+        "https://www.creativebloq.com/news/the-best-rebrand-of-2026-was-a-beautiful-reminder-to-touch-grass",
+        "https://www.printmag.com/what-matters/what-matters-to-saloni-pasad",
+        "https://www.producthunt.com/products/nuko",
+        "https://www.creativebloq.com/news/50-000-people-helped-make-a-free-font-that-takes-the-average-of-their-handwriting",
+        "https://www.printmag.com/daily-heller/the-daily-heller-manifest-blather",
+        "https://www.producthunt.com/products/trinkets",
+        "https://www.creativebloq.com/deals/the-ideal-budget-3d-printer-for-beginners-has-usd70-off-in-the-elegoo-new-year-sale",
+        "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
+        "https://www.creativebloq.com/features/5-controversial-movie-posters-that-went-viral-in-2026",
+        "https://www.creativebloq.com/features/blackletter-bespoke-and-built-by-hand-typography-trends-for-2027",
+        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdm44SDRYUWNPTXIxVmNra3VzMm9ndnAzZ0NFS0dSTXJBZHU1djNmUm5odUZUTkVwUC1xWUFPODN1YlhJMzRxTEVaU3RjYlhtUDFSSTlWYVgteWQ5bHdnR0F6Ry1OU05PV3A3RGVKaFFPcFB0YlFOcEhPRnJDdF9ieDhDc3ZibElybXdNTW5YS193SWpYNS0tUWtmVWJ1T3kteWFMX2FrMWM3UUNYMThqYWhEOXFqWThfVjdqdXF3RkR1YzFqQkNpNVNRbFd0UHVC?oc=5",
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRjI1TmVHZ0l1RXVHaDFzVXk2YnpiMWMxZ1A1X0VxVUZKaXRjbGRkbUJtX005MGM0U0YzRlpqdXo3QWtpN2MtTGVXMTQ4ZTV2VE5aS3lGRW1QTGRBM2FkT2NRQjdYMGRRVEw2RGZRcXQzU2JEVnVkWHU1elNZcVRHQXloWl9ZM0Q2WWtRek1fWks0N3R20gGUAUFVX3lxTFBGMjVOZUdnSXVFdUdoMXNVeTZiemIxYzFnUDVfRXFVRkppdGNsZGRtQm1fTTkwYzRTRjNGWmp1ejdBa2k3Yy1MZVcxNDhlNXZUTlpLeUZFbVBMZEEzYWRPY1FCN1gwZFFUTDZEZlFxdDNTYkRWdWRYdTV6U1lxVEdBeWhaX1kzRDZZa1F6TV9aSzQ3dHY?oc=5",
+        "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WeDc0dHlLU1Nxcktsdm11X1dmNXlKYWJkcFBjQVItVFVwZjgtN3JTWllOTVhabjU5ZHRTMGJnTWlwMXRMVTMzMWExVjJVTkpXcWpYUUNJR1htc0ZzYllqdDFJXzJjQWlXNFIzQVRFNXBPUndXNXVhc1pOY9IBgAFBVV95cUxPSkZkWFNzSVpvMzI2aGNWcUw1VGU0NkdCLUcxWGd3ajYyQWNhWDBqNi1kT1RPUmNOX2I4eXRpNmQtRVQ3V0s3MUxDYjA2TlN1R29xMnpQWUZYOHBJRTRMclg2WG5oV2dVRjY5cDN5dkxDYnVvcHNQeWpUVmJJN0NGYw?oc=5",
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWG1YN0ZwT3pra0pPd3dHNUJwVmVEdnJGOXBKZ0dkQUJmWHp6cnZkOTdIUFpJZDlSU000TGJORTlPRnY3aU9VU1V6cXZaZ196S3lsYTQ0VXhtRWVxUGg2Wk9aeFc2RGV1WUw4ME9IbUxtR0g3RlJWa3BfZ09ib3FTcTFsY19hZTdXYlNCLUxkVEdmM2Vp?oc=5",
+        "https://www.creativebloq.com/reviews/msi-stealth-16-ai-2026-review-this-sure-doesnt-look-like-a-gaming-laptop",
+        "https://www.creativebloq.com/deals/9-ipad-accessories-every-creative-needs-from-apple-pencils-to-paper-feel-screens",
+        "https://www.creativebloq.com/deals/got-a-new-drawing-tablet-these-9-accessories-will-make-it-even-better-to-use"
+      ],
+      "stories": [
+        {
+          "title": "‘We Think. You Eat’: Studio Nari’s new identity for snack brand Graze",
+          "url": "https://bpando.org/2026/12/29/we-think-you-eat-studio-nari-snack-brand-graze",
+          "source": "BP&O",
+          "summary": "Along with companions/competitors like Trek, Nakd et al, Graze has become a reliable stalwart of ‘healthy’ (or at least for the most part, vegan) snacks primed to be grabbed in the queue for the self checkouts. The sort of thing that feels like a less-terrible option for the ‘snack’ component in the unholy trinity of a meal deal. Graze is The post ‘We Think. You Eat’: Studio Nari’s new identity for snack brand Graze ",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "bp-o-we-think-you-eat-studio-nari-s-new-identity-for-snack-brand-graze-2026-12-29",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "This artist captures the essence of everyday characters in his expressive minimalist sketches",
+          "url": "https://www.creativebloq.com/features/this-artist-captures-the-essence-of-everyday-characters-in-his-expressive-minimalist-sketches",
+          "source": "Creative Bloq",
+          "summary": "Dan Kelby is a character designer and illustrator with a background in animation pre-production for clients including Disney Television Animation, Cartoon Network Studios and BlinkInk. He's happiest when sketching people, trying to capture their essence through graphic shapes, expressive line work, and clear silhouettes. He starts off with the basics of posture and dress, adding details minimally before enhancing wit",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-this-artist-captures-the-essence-of-everyday-characters-in-his-express-2026-12-29",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "The best logo of 2026 shows the enduring power of minimalist design",
+          "url": "https://www.creativebloq.com/news/the-best-logo-of-2026-shows-the-enduring-power-of-minimalist-design",
+          "source": "Creative Bloq",
+          "summary": "We've noted that 2026 was a relatively quiet year for major logo design news. The new Instagram logo raised eyebrows, but several big brand refreshes focused on wider systems (including the Coca-Cola rebrand ) or subtle refinements (did you even notice the new Google logo? ). But there were several new logo designs that stood out and grabbed our attention for their ingenuity, elegant efficiency or instant memorabilit",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-the-best-logo-of-2026-shows-the-enduring-power-of-minimalist-design-2026-12-29",
+          "flag": "Client reference"
+        },
+        {
+          "title": "The Daily Heller: If Words Are Power, Type is Muscle",
+          "url": "https://www.printmag.com/daily-heller/the-daily-heller-if-words-are-power-type-is-muscle",
+          "source": "PRINT Magazine",
+          "summary": "Typography is used to teach, caution and command. The post The Daily Heller: If Words Are Power, Type is Muscle appeared first on PRINT Magazine .",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "print-magazine-the-daily-heller-if-words-are-power-type-is-muscle-2026-12-29",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "2027 could be a huge year for video game art – here are 10 games I'm watching",
+          "url": "https://www.creativebloq.com/features/2027-could-be-a-huge-year-for-video-game-art-here-are-10-games-im-watching",
+          "source": "Creative Bloq",
+          "summary": "Quick read: best games coming 2027 1. Fable 2. Tomb Raider: Legacy of Atlantis 3. Exodus 4. God of War Laufey 5. Resident Evil Veronica 6. The Duskbloods 7. Kingdom Hearts IV 8. Pokémon Winds and Pokémon Waves 9. Metro 2039 10. Stranger Than Heaven 2027 is shaping up to be a fascinating year for video games, one that feels like we're retreating to known franchises in new clothes. Some of the biggest names in gaming, ",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-2027-could-be-a-huge-year-for-video-game-art-here-are-10-games-i-m-w-2026-12-29",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "The best rebrand of 2026 was a beautiful \"reminder to touch grass\"",
+          "url": "https://www.creativebloq.com/news/the-best-rebrand-of-2026-was-a-beautiful-reminder-to-touch-grass",
+          "source": "Creative Bloq",
+          "summary": "2026 wasn't a year of massive rebrands, but there was still plenty to get people talking. Apple Music and KFC went bold while Instagram tried to simplify without losing its \"warmth\" and personality. Elsewhere, Coca-Cola's decision to go \"more Coca-Cola\" led to some confusion over the Coke Zero design refresh , and the rebranding AirFrance-KLM Group as Aravel may have been let down by an unfortunate paronym. But my no",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-the-best-rebrand-of-2026-was-a-beautiful-reminder-to-touch-grass-2026-12-29",
+          "flag": "Client reference"
+        },
+        {
+          "title": "What Matters to Saloni Pasad",
+          "url": "https://www.printmag.com/what-matters/what-matters-to-saloni-pasad",
+          "source": "PRINT Magazine",
+          "summary": "UX Designer and Researcher Saloni Pasad gives us a tour of the things that matter: paint by numbers, afterlife re-runs, and bowls of miso ramen. The post What Matters to Saloni Pasad appeared first on PRINT Magazine .",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "print-magazine-what-matters-to-saloni-pasad-2026-12-29",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "Nuko",
+          "url": "https://www.producthunt.com/products/nuko",
+          "source": "Product Hunt",
+          "summary": "AI-friendly browser-based motion design tool Discussion | Link",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "product-hunt-nuko-2026-12-29",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "50,000 people helped make a free font based on their own handwriting",
+          "url": "https://www.creativebloq.com/news/50-000-people-helped-make-a-free-font-that-takes-the-average-of-their-handwriting",
+          "source": "Creative Bloq",
+          "summary": "The past year has seen the notorious ' AI font ' spread like a plague. It's not a real font and it can't be reproduced consistently, but loud, shouty faux-brushstroke text is everywhere, from social media posts to flyers for your local burger joint, and it's making everything look awful. That's sparked the idea for an intriguing collaborative type experiment. What would a handwriting font look like it it were produce",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-50-000-people-helped-make-a-free-font-based-on-their-own-handwriting-2026-12-29",
+          "flag": "Client reference"
+        },
+        {
+          "title": "The Daily Heller: Manifest Blather",
+          "url": "https://www.printmag.com/daily-heller/the-daily-heller-manifest-blather",
+          "source": "PRINT Magazine",
+          "summary": "A manifesto should be a declaration of war against complacency. The post The Daily Heller: Manifest Blather appeared first on PRINT Magazine .",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "print-magazine-the-daily-heller-manifest-blather-2026-12-29",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "Trinkets",
+          "url": "https://www.producthunt.com/products/trinkets",
+          "source": "Product Hunt",
+          "summary": "Tiny animated SVG illustrations Discussion | Link",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "product-hunt-trinkets-2026-12-29",
+          "flag": "Feature candidate"
+        },
+        {
+          "title": "The ideal budget 3D printer for beginners has $70 off in the Elegoo New Year sale",
+          "url": "https://www.creativebloq.com/deals/the-ideal-budget-3d-printer-for-beginners-has-usd70-off-in-the-elegoo-new-year-sale",
+          "source": "Creative Bloq",
+          "summary": "If finally starting to experiment with 3D printing is on your list of New Year resolutions, make sure you don't miss the Elegoo New Year sale. It has the budget-friendly Centauri Carbon 2 Combo reduced from $449 to $379 , making it now even better value for beginners. We've long recommended this new-gen printer's predecessor as a budget choice in our guide to the best 3D printers overall. The new model introduces sev",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-the-ideal-budget-3d-printer-for-beginners-has-70-off-in-the-elegoo-ne-2026-12-29",
+          "flag": "Design-ops lesson"
+        },
+        {
+          "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
+          "url": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
+          "source": "The Verge",
+          "summary": "Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Wooting hasn't announced how much it will cost yet. Its teaser video includes a glimpse at the design, which looks like a light […]",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "the-verge-wooting-s-100he-is-its-next-full-size-keyboard-coming-in-2027-2026-12-29",
+          "flag": "Design-ops lesson"
+        },
+        {
+          "title": "5 controversial movie posters that went viral in 2026",
+          "url": "https://www.creativebloq.com/features/5-controversial-movie-posters-that-went-viral-in-2026",
+          "source": "Creative Bloq",
+          "summary": "2026 was a strange year for movie poster design, bringing us some weird, wonderful and… not so wonderful spectacles. From graphic design flops to hand-drawn tomfoolery, plenty of unexpected movie posters made headlines this year. With the rise of AI slop permeating the film world, it's unsurprising that fans have been pretty picky when it comes to movie posters. In no particular order, we'll be counting down the most",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-5-controversial-movie-posters-that-went-viral-in-2026-2026-12-29",
+          "flag": "Design-ops lesson"
+        },
+        {
+          "title": "Blackletter, bespoke and built by hand: typography trends for 2027",
+          "url": "https://www.creativebloq.com/features/blackletter-bespoke-and-built-by-hand-typography-trends-for-2027",
+          "source": "Creative Bloq",
+          "summary": "Typography was traditionally a bit of a niche interest outside of the design profession. Yet it's never been more important to brands than it is right now. With AI making it easier than ever to generate competent, neutral layouts, a typeface that helps a design stand out and look human, while also being legible, is increasingly valuable. And the experts I spoke to for this article kept coming back to two words: owner",
+          "why": "Judge this change against a specific creative task, not the launch demo.",
+          "practical": "Try one non-sensitive brief and check what stays editable and what still needs manual cleanup.",
+          "fingerprint": "creative-bloq-blackletter-bespoke-and-built-by-hand-typography-trends-for-2027-2026-12-29",
+          "flag": "Creative AI update",
+          "ai_event": "https://www.creativebloq.com/features/blackletter-bespoke-and-built-by-hand-typography-trends-for-2027"
+        },
+        {
+          "title": "Adobe Is “Losing Users and Pricing Flexibility” to AI Copies, per Steve Eisman. Is There a Floor Under the Stock? - TIKR.com",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdm44SDRYUWNPTXIxVmNra3VzMm9ndnAzZ0NFS0dSTXJBZHU1djNmUm5odUZUTkVwUC1xWUFPODN1YlhJMzRxTEVaU3RjYlhtUDFSSTlWYVgteWQ5bHdnR0F6Ry1OU05PV3A3RGVKaFFPcFB0YlFOcEhPRnJDdF9ieDhDc3ZibElybXdNTW5YS193SWpYNS0tUWtmVWJ1T3kteWFMX2FrMWM3UUNYMThqYWhEOXFqWThfVjdqdXF3RkR1YzFqQkNpNVNRbFd0UHVC?oc=5",
+          "source": "TIKR.com",
+          "summary": "Adobe Is “Losing Users and Pricing Flexibility” to AI Copies, per Steve Eisman. Is There a Floor Under the Stock? TIKR.com",
+          "why": "Judge this change against a specific creative task, not the launch demo.",
+          "practical": "Try one non-sensitive brief and check what stays editable and what still needs manual cleanup.",
+          "fingerprint": "adobe-adobe-is-losing-users-and-pricing-flexibility-to-ai-copies-per-stev-2026-12-29",
+          "flag": "Creative AI update",
+          "ai_event": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdm44SDRYUWNPTXIxVmNra3VzMm9ndnAzZ0NFS0dSTXJBZHU1djNmUm5odUZUTkVwUC1xWUFPODN1YlhJMzRxTEVaU3RjYlhtUDFSSTlWYVgteWQ5bHdnR0F6Ry1OU05PV3A3RGVKaFFPcFB0YlFOcEhPRnJDdF9ieDhDc3ZibElybXdNTW5YS193SWpYNS0tUWtmVWJ1T3kteWFMX2FrMWM3UUNYMThqYWhEOXFqWThfVjdqdXF3RkR1YzFqQkNpNVNRbFd0UHVC?oc=5"
+        },
+        {
+          "title": "Can Adobe Turn AI Innovation into a Winning Investment Story? - AlphaStreet",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRjI1TmVHZ0l1RXVHaDFzVXk2YnpiMWMxZ1A1X0VxVUZKaXRjbGRkbUJtX005MGM0U0YzRlpqdXo3QWtpN2MtTGVXMTQ4ZTV2VE5aS3lGRW1QTGRBM2FkT2NRQjdYMGRRVEw2RGZRcXQzU2JEVnVkWHU1elNZcVRHQXloWl9ZM0Q2WWtRek1fWks0N3R20gGUAUFVX3lxTFBGMjVOZUdnSXVFdUdoMXNVeTZiemIxYzFnUDVfRXFVRkppdGNsZGRtQm1fTTkwYzRTRjNGWmp1ejdBa2k3Yy1MZVcxNDhlNXZUTlpLeUZFbVBMZEEzYWRPY1FCN1gwZFFUTDZEZlFxdDNTYkRWdWRYdTV6U1lxVEdBeWhaX1kzRDZZa1F6TV9aSzQ3dHY?oc=5",
+          "source": "AlphaStreet",
+          "summary": "Can Adobe Turn AI Innovation into a Winning Investment Story? AlphaStreet",
+          "why": "Judge this change against a specific creative task, not the launch demo.",
+          "practical": "Try one non-sensitive brief and check what stays editable and what still needs manual cleanup.",
+          "fingerprint": "adobe-can-adobe-turn-ai-innovation-into-a-winning-investment-story-alphas-2026-12-29",
+          "flag": "Creative AI update",
+          "ai_event": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRjI1TmVHZ0l1RXVHaDFzVXk2YnpiMWMxZ1A1X0VxVUZKaXRjbGRkbUJtX005MGM0U0YzRlpqdXo3QWtpN2MtTGVXMTQ4ZTV2VE5aS3lGRW1QTGRBM2FkT2NRQjdYMGRRVEw2RGZRcXQzU2JEVnVkWHU1elNZcVRHQXloWl9ZM0Q2WWtRek1fWks0N3R20gGUAUFVX3lxTFBGMjVOZUdnSXVFdUdoMXNVeTZiemIxYzFnUDVfRXFVRkppdGNsZGRtQm1fTTkwYzRTRjNGWmp1ejdBa2k3Yy1MZVcxNDhlNXZUTlpLeUZFbVBMZEEzYWRPY1FCN1gwZFFUTDZEZlFxdDNTYkRWdWRYdTV6U1lxVEdBeWhaX1kzRDZZa1F6TV9aSzQ3dHY?oc=5"
+        },
+        {
+          "title": "AI is changing Adobe's Creative Cloud by Kevin P. McAuliffe - ProVideo Coalition - ProVideo Coalition",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WeDc0dHlLU1Nxcktsdm11X1dmNXlKYWJkcFBjQVItVFVwZjgtN3JTWllOTVhabjU5ZHRTMGJnTWlwMXRMVTMzMWExVjJVTkpXcWpYUUNJR1htc0ZzYllqdDFJXzJjQWlXNFIzQVRFNXBPUndXNXVhc1pOY9IBgAFBVV95cUxPSkZkWFNzSVpvMzI2aGNWcUw1VGU0NkdCLUcxWGd3ajYyQWNhWDBqNi1kT1RPUmNOX2I4eXRpNmQtRVQ3V0s3MUxDYjA2TlN1R29xMnpQWUZYOHBJRTRMclg2WG5oV2dVRjY5cDN5dkxDYnVvcHNQeWpUVmJJN0NGYw?oc=5",
+          "source": "ProVideo Coalition",
+          "summary": "AI is changing Adobe's Creative Cloud by Kevin P. McAuliffe - ProVideo Coalition ProVideo Coalition",
+          "why": "Judge this change against a specific creative task, not the launch demo.",
+          "practical": "Try one non-sensitive brief and check what stays editable and what still needs manual cleanup.",
+          "fingerprint": "adobe-ai-is-changing-adobe-s-creative-cloud-by-kevin-p-mcauliffe-provideo-2026-12-29",
+          "flag": "Creative AI update",
+          "ai_event": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WeDc0dHlLU1Nxcktsdm11X1dmNXlKYWJkcFBjQVItVFVwZjgtN3JTWllOTVhabjU5ZHRTMGJnTWlwMXRMVTMzMWExVjJVTkpXcWpYUUNJR1htc0ZzYllqdDFJXzJjQWlXNFIzQVRFNXBPUndXNXVhc1pOY9IBgAFBVV95cUxPSkZkWFNzSVpvMzI2aGNWcUw1VGU0NkdCLUcxWGd3ajYyQWNhWDBqNi1kT1RPUmNOX2I4eXRpNmQtRVQ3V0s3MUxDYjA2TlN1R29xMnpQWUZYOHBJRTRMclg2WG5oV2dVRjY5cDN5dkxDYnVvcHNQeWpUVmJJN0NGYw?oc=5"
+        },
+        {
+          "title": "SpaceXSI testing built-in presentation editor for Grok Bot - TestingCatalog AI News",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWG1YN0ZwT3pra0pPd3dHNUJwVmVEdnJGOXBKZ0dkQUJmWHp6cnZkOTdIUFpJZDlSU000TGJORTlPRnY3aU9VU1V6cXZaZ196S3lsYTQ0VXhtRWVxUGg2Wk9aeFc2RGV1WUw4ME9IbUxtR0g3RlJWa3BfZ09ib3FTcTFsY19hZTdXYlNCLUxkVEdmM2Vp?oc=5",
+          "source": "TestingCatalog AI News",
+          "summary": "SpaceXSI testing built-in presentation editor for Grok Bot TestingCatalog AI News",
+          "why": "Judge this change against a specific creative task, not the launch demo.",
+          "practical": "Try one non-sensitive brief and check what stays editable and what still needs manual cleanup.",
+          "fingerprint": "testingcatalog-ai-news-spacexsi-testing-built-in-presentation-editor-for-grok-bot-testingca-2026-12-29",
+          "flag": "Creative AI update",
+          "ai_event": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWG1YN0ZwT3pra0pPd3dHNUJwVmVEdnJGOXBKZ0dkQUJmWHp6cnZkOTdIUFpJZDlSU000TGJORTlPRnY3aU9VU1V6cXZaZ196S3lsYTQ0VXhtRWVxUGg2Wk9aeFc2RGV1WUw4ME9IbUxtR0g3RlJWa3BfZ09ib3FTcTFsY19hZTdXYlNCLUxkVEdmM2Vp?oc=5"
+        },
+        {
+          "title": "MSI Stealth 16 AI+ (2026) review: this sure doesn’t look like a gaming laptop",
+          "url": "https://www.creativebloq.com/reviews/msi-stealth-16-ai-2026-review-this-sure-doesnt-look-like-a-gaming-laptop",
+          "source": "Creative Bloq",
+          "summary": "The Stealth is MSI’s slim gaming laptop line, but it’s still a gaming laptop. This means you get the kind of excellent specs that will power through creative and AI tasks without a hitch, but it might not be as sleek as a MacBook Pro. If appearances are important to you where laptops are concerned, don’t worry - the Stealth doesn’t have any egregious gamer iconography, and it’s even possible to get over five hours ou",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-msi-stealth-16-ai-2026-review-this-sure-doesn-t-look-like-a-gaming-2026-12-29",
+          "flag": "Moodboard fuel"
+        },
+        {
+          "title": "9 iPad accessories every creative needs, from Apple Pencils to paper-feel screens",
+          "url": "https://www.creativebloq.com/deals/9-ipad-accessories-every-creative-needs-from-apple-pencils-to-paper-feel-screens",
+          "source": "Creative Bloq",
+          "summary": "Just unwrapped a new iPad? Congratulations! But notice what's not in the box. Apple doesn't include a stylus, a case or a screen protector, and for anyone planning to draw, design or take notes, these can all make a big difference. So here I've picked out nine accessories that creatives will actually use, from the Apple Pencil to paper-feel screens, keyboard cases and drawing gloves. Even better, many of them are dis",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-9-ipad-accessories-every-creative-needs-from-apple-pencils-to-paper-f-2026-12-29",
+          "flag": "Moodboard fuel"
+        },
+        {
+          "title": "Got a new drawing tablet? These 9 accessories will make it even better to use",
+          "url": "https://www.creativebloq.com/deals/got-a-new-drawing-tablet-these-9-accessories-will-make-it-even-better-to-use",
+          "source": "Creative Bloq",
+          "summary": "Did Santa bring you a new drawing tablet? Then you're currently staring into a world of creative possibilities. But once the excitement of unboxing has worn off, many artists find that the pen is only half the story. Constantly reaching for the keyboard breaks your concentration, a slippery surface can feel nothing like paper, and hours spent hunched over a flat screen soon take their toll. A few well-chosen accessor",
+          "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+          "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+          "fingerprint": "creative-bloq-got-a-new-drawing-tablet-these-9-accessories-will-make-it-even-better-2026-12-29",
           "flag": "Moodboard fuel"
         }
       ]
