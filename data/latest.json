@@ -1,87 +1,87 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "issue_title": "The Daily Edit",
   "editor_note": "Today’s issue favors concrete workflow changes, visual systems and studio references over generic technology news. Automated fallback selection was used, so the source desk remains the final authority.",
   "ai_creativity": [
     {
-      "title": "Adobe (ADBE) Confronts The Stealth SaaSpocalypse As AI Agents Rework SaaS Revenue - Simply Wall St",
-      "source_title": "Adobe (ADBE) Confronts The Stealth SaaSpocalypse As AI Agents Rework SaaS Revenue - Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdUdhMURRVTBfRmhYWEkxWGNJX2ZVRWxtd3hYbkhvNTFUYTdIdUhCUlc3elE4MGZXSWZiMXJTYVhYalFmOGZSdUprUmxQSTBqaFJyc21rdGlGYzJGM3NXTUJuZEdLOTVwbk1QXzBKWmhCXzRVN2dyeGthQzFJeUpoSzdLUzJhdE50Y0Z0RXJKYlg0WEF6YndfUjYtQWd0eFhSMldwN0twNjBJcXpLNkdnQ1F4eXFBdEdZQnE2TU83QmPSAcYBQVVfeXFMTzZxYVZQa0g1WTl5eGVVLVpNdEFTemItb3VPSU9VNjB3azBqTXVYdnlDUXpvS25zVlNod1NvV2hqWkxHcGxBdzRjUm9TdEE1VWlWVXJxSzlPR3U2Q3czTXNvcUVsMkhyOU5FRnRIN1ZpWEg5bEJrQTdWS2NXdGtUTVRjR2dxVUtSZDdSOUlNd1liNEZ3dGk1cTYyLXpqQnBqR281VWZiR2xaYXhCcUQ1UU9nU1pXdkNMa2lXVkxSMXlEQ3BXU3FR?oc=5",
-      "source": "Simply Wall St",
-      "published": "2027-01-01T19:08:48+00:00",
-      "company": "Adobe",
-      "summary": "Adobe (ADBE) Confronts The Stealth SaaSpocalypse As AI Agents Rework SaaS Revenue Simply Wall St",
-      "why": "Judge this change against a specific creative task, not the launch demo.",
-      "practical": "Try one non-sensitive brief and check what stays editable and what still needs manual cleanup.",
-      "fingerprint": "adobe-adobe-adbe-confronts-the-stealth-saaspocalypse-as-ai-agents-rework-s-2027-01-01",
-      "flag": "Creative AI update",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "beat": "AI + Creativity",
-      "ai_event": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdUdhMURRVTBfRmhYWEkxWGNJX2ZVRWxtd3hYbkhvNTFUYTdIdUhCUlc3elE4MGZXSWZiMXJTYVhYalFmOGZSdUprUmxQSTBqaFJyc21rdGlGYzJGM3NXTUJuZEdLOTVwbk1QXzBKWmhCXzRVN2dyeGthQzFJeUpoSzdLUzJhdE50Y0Z0RXJKYlg0WEF6YndfUjYtQWd0eFhSMldwN0twNjBJcXpLNkdnQ1F4eXFBdEdZQnE2TU83QmPSAcYBQVVfeXFMTzZxYVZQa0g1WTl5eGVVLVpNdEFTemItb3VPSU9VNjB3azBqTXVYdnlDUXpvS25zVlNod1NvV2hqWkxHcGxBdzRjUm9TdEE1VWlWVXJxSzlPR3U2Q3czTXNvcUVsMkhyOU5FRnRIN1ZpWEg5bEJrQTdWS2NXdGtUTVRjR2dxVUtSZDdSOUlNd1liNEZ3dGk1cTYyLXpqQnBqR281VWZiR2xaYXhCcUQ1UU9nU1pXdkNMa2lXVkxSMXlEQ3BXU3FR?oc=5"
-    },
-    {
-      "title": "Claude Slides: Make a Presentation With Claude (2027) - Fello AI",
-      "source_title": "Claude Slides: Make a Presentation With Claude (2027) - Fello AI",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1DUUNRaWpVZndmbkRXZlU1RnJKblVYRjVwQ3ZTeGhwSER1WFhHV3Q4YV9tWXRKSmhfVDVyZmE5c1dpWWN1WURVRGt3?oc=5",
-      "source": "Fello AI",
-      "published": "2027-01-01T18:30:28+00:00",
-      "company": "Slides",
-      "summary": "Claude Slides: Make a Presentation With Claude (2027) Fello AI",
-      "why": "Judge this change against a specific creative task, not the launch demo.",
-      "practical": "Try one non-sensitive brief and check what stays editable and what still needs manual cleanup.",
-      "fingerprint": "slides-claude-slides-make-a-presentation-with-claude-2027-fello-ai-2027-01-01",
-      "flag": "Creative AI update",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "beat": "AI + Creativity",
-      "ai_event": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1DUUNRaWpVZndmbkRXZlU1RnJKblVYRjVwQ3ZTeGhwSER1WFhHV3Q4YV9tWXRKSmhfVDVyZmE5c1dpWWN1WURVRGt3?oc=5"
-    },
-    {
-      "title": "AI’s Big-Name Casualties: Getty Images, Adobe And The Businesses Under Threat - 2oceansvibe News",
-      "source_title": "AI’s Big-Name Casualties: Getty Images, Adobe And The Businesses Under Threat - 2oceansvibe News",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNN0xZRjM0bF9JZWYwX3BfWlZ5SmVrbE0xT1Buck50WlJtNF9XUFBFdkUtNGxWVEcxN1cxSG4ySExzMjdjNTRyN2g0LWpGZmExaExnZWdSOHlXOXUwOERTZllqQzBFYVdRRkhDbDJHejlQbGxZTDAtcV9UZFNFWVBYNnRtcEw3YTlwUHVTcA?oc=5",
-      "source": "2oceansvibe News",
-      "published": "2027-01-01T08:29:05+00:00",
-      "company": "Adobe",
-      "summary": "AI’s Big-Name Casualties: Getty Images, Adobe And The Businesses Under Threat 2oceansvibe News",
-      "why": "Judge this change against a specific creative task, not the launch demo.",
-      "practical": "Try one non-sensitive brief and check what stays editable and what still needs manual cleanup.",
-      "fingerprint": "adobe-ai-s-big-name-casualties-getty-images-adobe-and-the-businesses-under-2027-01-01",
-      "flag": "Creative AI update",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "beat": "AI + Creativity",
-      "ai_event": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNN0xZRjM0bF9JZWYwX3BfWlZ5SmVrbE0xT1Buck50WlJtNF9XUFBFdkUtNGxWVEcxN1cxSG4ySExzMjdjNTRyN2g0LWpGZmExaExnZWdSOHlXOXUwOERTZllqQzBFYVdRRkhDbDJHejlQbGxZTDAtcV9UZFNFWVBYNnRtcEw3YTlwUHVTcA?oc=5"
-    },
-    {
-      "title": "Figma (FIG) Stock Fair Value Falls As Analysts Weigh AI Competition And Slowing Metrics - Yahoo Finance",
-      "source_title": "Figma (FIG) Stock Fair Value Falls As Analysts Weigh AI Competition And Slowing Metrics - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTUNfWUJtRDFTRjg2OXFrVkJNTWFXempLZksyUmF6R0JlcERLRkdTM3Jzci1yUE9JQXc4cDkwdWpTRktDWFhhWV9uS0RSS3pMcnZwVmxEcGo5blBKRWlrcU90VHo3TjNOaUk3ZXFtSVczTERHYzZ1YWk4TlVhNFU0SzY3S1BXekNvSWJ5ZExwdUpfbXhwWWc?oc=5",
-      "source": "Yahoo Finance",
-      "published": "2027-01-01T02:21:09+00:00",
+      "title": "Figma shares are 58.5% below their IPO price as investors weigh AI competition despite strong revenue growth. - Pluang",
+      "source_title": "Figma shares are 58.5% below their IPO price as investors weigh AI competition despite strong revenue growth. - Pluang",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVjRLYWk3Z05JR0FTdExjUUV6cEtmZjZUUzN0YlM2cFV6N3JRZ0VnUkRyZlk2ZEhYcExqWG9maS1ROWJmZEZmcHRPNkVhY2xiTWREajdQOVA5TzdLeUVQbkEwTzREQUFYaWNNdUFCWE5XbmZfSEdkaHlsa3ZwWC16MTh3TFlZcEVZ?oc=5",
+      "source": "Pluang",
+      "published": "2027-01-02T17:16:48+00:00",
       "company": "Figma",
-      "summary": "Figma (FIG) Stock Fair Value Falls As Analysts Weigh AI Competition And Slowing Metrics Yahoo Finance",
+      "summary": "Figma shares are 58.5% below their IPO price as investors weigh AI competition despite strong revenue growth. Pluang",
       "why": "Judge this change against a specific creative task, not the launch demo.",
       "practical": "Try one non-sensitive brief and check what stays editable and what still needs manual cleanup.",
-      "fingerprint": "figma-figma-fig-stock-fair-value-falls-as-analysts-weigh-ai-competition-an-2027-01-01",
+      "fingerprint": "figma-figma-shares-are-58-5-below-their-ipo-price-as-investors-weigh-ai-com-2027-01-02",
       "flag": "Creative AI update",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "beat": "AI + Creativity",
-      "ai_event": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTUNfWUJtRDFTRjg2OXFrVkJNTWFXempLZksyUmF6R0JlcERLRkdTM3Jzci1yUE9JQXc4cDkwdWpTRktDWFhhWV9uS0RSS3pMcnZwVmxEcGo5blBKRWlrcU90VHo3TjNOaUk3ZXFtSVczTERHYzZ1YWk4TlVhNFU0SzY3S1BXekNvSWJ5ZExwdUpfbXhwWWc?oc=5"
+      "ai_event": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVjRLYWk3Z05JR0FTdExjUUV6cEtmZjZUUzN0YlM2cFV6N3JRZ0VnUkRyZlk2ZEhYcExqWG9maS1ROWJmZEZmcHRPNkVhY2xiTWREajdQOVA5TzdLeUVQbkEwTzREQUFYaWNNdUFCWE5XbmZfSEdkaHlsa3ZwWC16MTh3TFlZcEVZ?oc=5"
     },
     {
-      "title": "Bleed is a free design tool for people and AI agents - OpenTools",
-      "source_title": "Bleed is a free design tool for people and AI agents - OpenTools",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9PTlY1clRSeVFKTjd6T0VnSDRXc21FOWY2SXQ0d2k5UkFjWUpUakdjR3lGczdOUXBrbzVLM3VxYmhXM1BzYzdJb09IVjFzWTE2SkVlR1pHVU91dTVzdHpSeklfZHFmYzJlZjBqaVpfVjliVUsyWDJISTBB?oc=5",
-      "source": "OpenTools",
-      "published": "2027-01-01T12:49:28+00:00",
-      "company": "OpenTools",
-      "summary": "Bleed is a free design tool for people and AI agents OpenTools",
+      "title": "What Is Canva AI? Cora and AI 2.0 Explained, Free vs Paid - Fello AI",
+      "source_title": "What Is Canva AI? Cora and AI 2.0 Explained, Free vs Paid - Fello AI",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9NYzdLaXd0SzFBQ1k4b1hyX1dCSEt3WGVFeDV5YXl4Slpzc1EzQjVLTVFKUzJkdU5ZVzlmbmNYemhSREZMZkFUckFyYl9vdw?oc=5",
+      "source": "Fello AI",
+      "published": "2027-01-02T08:02:08+00:00",
+      "company": "Canva",
+      "summary": "What Is Canva AI? Cora and AI 2.0 Explained, Free vs Paid Fello AI",
       "why": "Judge this change against a specific creative task, not the launch demo.",
       "practical": "Try one non-sensitive brief and check what stays editable and what still needs manual cleanup.",
-      "fingerprint": "opentools-bleed-is-a-free-design-tool-for-people-and-ai-agents-opentools-2027-01-01",
+      "fingerprint": "canva-what-is-canva-ai-cora-and-ai-2-0-explained-free-vs-paid-fello-ai-2027-01-02",
       "flag": "Creative AI update",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "beat": "AI + Creativity",
-      "ai_event": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9PTlY1clRSeVFKTjd6T0VnSDRXc21FOWY2SXQ0d2k5UkFjWUpUakdjR3lGczdOUXBrbzVLM3VxYmhXM1BzYzdJb09IVjFzWTE2SkVlR1pHVU91dTVzdHpSeklfZHFmYzJlZjBqaVpfVjliVUsyWDJISTBB?oc=5"
+      "ai_event": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9NYzdLaXd0SzFBQ1k4b1hyX1dCSEt3WGVFeDV5YXl4Slpzc1EzQjVLTVFKUzJkdU5ZVzlmbmNYemhSREZMZkFUckFyYl9vdw?oc=5"
+    },
+    {
+      "title": "CreateGO Agency Gains 250 Trial Users in Three Days as Global Demand for AI-Powered Business Presentations Grows - StreetInsider",
+      "source_title": "CreateGO Agency Gains 250 Trial Users in Three Days as Global Demand for AI-Powered Business Presentations Grows - StreetInsider",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNLXIxV2JvN0lUaUtlanRvZVlvNk5XWkxVSk1NNDhYYUZDYkpyRGFnQjFDVnJjOXYzdVp6ZElmVERKR01XamR6RU80X19ESFdlRTNHblZwYWNheDBqUzh2Z010aHV6VEkwMmZLdmhGcHpkMXM1dXZSa1dyOGFUODZ3YmJGRVRaRzdpenM2bE1SOUlJYW9MUEFwZ1pJRzZtTWRQNUp1SDdEMW16QWVmOXNxNFc4LW1VaDk1RWdfd3U4bV8zNWZJNGdpai1QTUh6bzlOUU5wNnhndHJ5Z2QwcTc4YklEbGpock5TSXR6anFRLVJURTdCNmJucFl6elo5YnJv?oc=5",
+      "source": "StreetInsider",
+      "published": "2027-01-02T15:56:53+00:00",
+      "company": "StreetInsider",
+      "summary": "CreateGO Agency Gains 250 Trial Users in Three Days as Global Demand for AI-Powered Business Presentations Grows StreetInsider",
+      "why": "Judge this change against a specific creative task, not the launch demo.",
+      "practical": "Try one non-sensitive brief and check what stays editable and what still needs manual cleanup.",
+      "fingerprint": "streetinsider-creatego-agency-gains-250-trial-users-in-three-days-as-global-demand-f-2027-01-02",
+      "flag": "Creative AI update",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "beat": "AI + Creativity",
+      "ai_event": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNLXIxV2JvN0lUaUtlanRvZVlvNk5XWkxVSk1NNDhYYUZDYkpyRGFnQjFDVnJjOXYzdVp6ZElmVERKR01XamR6RU80X19ESFdlRTNHblZwYWNheDBqUzh2Z010aHV6VEkwMmZLdmhGcHpkMXM1dXZSa1dyOGFUODZ3YmJGRVRaRzdpenM2bE1SOUlJYW9MUEFwZ1pJRzZtTWRQNUp1SDdEMW16QWVmOXNxNFc4LW1VaDk1RWdfd3U4bV8zNWZJNGdpai1QTUh6bzlOUU5wNnhndHJ5Z2QwcTc4YklEbGpock5TSXR6anFRLVJURTdCNmJucFl6elo5YnJv?oc=5"
+    },
+    {
+      "title": "Best AI Presentation Makers in 2027: Pricing, Customer Reviews and Complaints - InfotechLead",
+      "source_title": "Best AI Presentation Makers in 2027: Pricing, Customer Reviews and Complaints - InfotechLead",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSG83QjFobEtwdmxkLXQ2aVU3OTNUR3RfWWRsOFR0bVQtRHd0UkRSQkZmSlNINzFrUXFvWUZvMWJnOUp4a1lQaS1VN3doV0x0eUFUOUQ4YmJXR1lXQkFlWkhkcmpQS1BxM3pjQ2JPQ3ZhbnhQRURaWGpCSTB6aC1BVVRZY0pqNjJycHFlQ0o0OHJTUdIBmgFBVV95cUxOUW1jdFRfVkdmMDViVHdvY0xKYlhpRUZCVjd6OHR0aUFqNFdwOXpVTFcybEt6SmJOOTVCb2dNNnh4Sm5LWktvOFQtVnJIUTQ5N3I3dGlaUW41S0tVVzFvUWJzVHBsWHFSUzF6VmpyT2lPLTYyN0ZHdXhZa1FlSHhBdzdBaHNYY19HNTBlLXpzRFBSdFZhTllhX09B?oc=5",
+      "source": "InfotechLead",
+      "published": "2027-01-02T09:57:54+00:00",
+      "company": "InfotechLead",
+      "summary": "Best AI Presentation Makers in 2027: Pricing, Customer Reviews and Complaints InfotechLead",
+      "why": "Judge this change against a specific creative task, not the launch demo.",
+      "practical": "Try one non-sensitive brief and check what stays editable and what still needs manual cleanup.",
+      "fingerprint": "infotechlead-best-ai-presentation-makers-in-2027-pricing-customer-reviews-and-com-2027-01-02",
+      "flag": "Creative AI update",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "beat": "AI + Creativity",
+      "ai_event": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSG83QjFobEtwdmxkLXQ2aVU3OTNUR3RfWWRsOFR0bVQtRHd0UkRSQkZmSlNINzFrUXFvWUZvMWJnOUp4a1lQaS1VN3doV0x0eUFUOUQ4YmJXR1lXQkFlWkhkcmpQS1BxM3pjQ2JPQ3ZhbnhQRURaWGpCSTB6aC1BVVRZY0pqNjJycHFlQ0o0OHJTUdIBmgFBVV95cUxOUW1jdFRfVkdmMDViVHdvY0xKYlhpRUZCVjd6OHR0aUFqNFdwOXpVTFcybEt6SmJOOTVCb2dNNnh4Sm5LWktvOFQtVnJIUTQ5N3I3dGlaUW41S0tVVzFvUWJzVHBsWHFSUzF6VmpyT2lPLTYyN0ZHdXhZa1FlSHhBdzdBaHNYY19HNTBlLXpzRFBSdFZhTllhX09B?oc=5"
+    },
+    {
+      "title": "Best Free AI Image Generator 2027: 10 Tools Tested - Fello AI",
+      "source_title": "Best Free AI Image Generator 2027: 10 Tools Tested - Fello AI",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PU2s3SkFCZGdNTnQteEtJQWZma0QyTFlMZlFhTThJU3ptRnpKcVYzcUtPbUJBbXM2VFlpTUZvYVIxdDVJaGRaNFlHbmhUYVVHMHZyV0pVQU5NTGF0eHNQVQ?oc=5",
+      "source": "Fello AI",
+      "published": "2027-01-02T08:47:18+00:00",
+      "company": "Fello AI",
+      "summary": "Best Free AI Image Generator 2027: 10 Tools Tested Fello AI",
+      "why": "Judge this change against a specific creative task, not the launch demo.",
+      "practical": "Try one non-sensitive brief and check what stays editable and what still needs manual cleanup.",
+      "fingerprint": "fello-ai-best-free-ai-image-generator-2027-10-tools-tested-fello-ai-2027-01-02",
+      "flag": "Creative AI update",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "beat": "AI + Creativity",
+      "ai_event": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PU2s3SkFCZGdNTnQteEtJQWZma0QyTFlMZlFhTThJU3ptRnpKcVYzcUtPbUJBbXM2VFlpTUZvYVIxdDVJaGRaNFlHbmhUYVVHMHZyV0pVQU5NTGF0eHNQVQ?oc=5"
     }
   ],
   "top_stories": [
@@ -95,7 +95,7 @@
       "summary": "Over Christmas, we were playing one of those articulation-type games, where you get a card with a word (usually a noun) on it, and have to describe whatever it is, but without saying a few other obvious descriptors or analogies (you can’t say ‘Mickey Mouse’ for Disney Land, and so on). “The normal liquid” is how my brother communicated ‘water’. The post Topless but classy: Bulletproof’s identity for Portuguese water ",
       "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
       "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "bp-o-topless-but-classy-bulletproof-s-identity-for-portuguese-water-brand-2027-01-01",
+      "fingerprint": "bp-o-topless-but-classy-bulletproof-s-identity-for-portuguese-water-brand-2027-01-02",
       "flag": "Feature candidate",
       "image": "https://bpando.org/wp-content/uploads/luso-bulletproof-brand-identity-design-bpo-review-wordmark-logo-packaging-1024x576.avif",
       "beat": "Graphic design"
@@ -110,7 +110,7 @@
       "summary": "After our round up of the best animated movies of 2026 , it's time to look to the year ahead. What are the animated films we can look forward to in 2027? From the major studios, we have the first Pixar movie to break from the 3D realist animation style that it popularised, while Illumination hopes it's found its successors to the Minions. On the indie side, hand-drawn animation blends with dreamlike live action in Li",
       "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
       "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "creative-bloq-14-animated-movies-you-ll-want-to-watch-in-2027-2027-01-01",
+      "fingerprint": "creative-bloq-14-animated-movies-you-ll-want-to-watch-in-2027-2027-01-02",
       "flag": "Feature candidate",
       "image": "https://cdn.mos.cms.futurecdn.net/8SfKq6uGDu9gKkEgQrc6R-1920-80.jpg",
       "beat": "Motion + video"
@@ -125,7 +125,7 @@
       "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI […]",
       "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
       "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "the-verge-meet-the-new-tech-laws-of-2027-2027-01-01",
+      "fingerprint": "the-verge-meet-the-new-tech-laws-of-2027-2027-01-02",
       "flag": "Client reference",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
       "beat": "Social + campaigns"
@@ -140,84 +140,24 @@
       "summary": "An endless canvas where AI maps out your ideas Discussion | Link",
       "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
       "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "product-hunt-dotell-2027-01-01",
+      "fingerprint": "product-hunt-dotell-2027-01-02",
       "flag": "Tool test",
       "image": "",
       "beat": "Tools + workflow"
     },
     {
-      "title": "Pentagram Gives ‘Poetry’ the Last Word",
-      "source_title": "Pentagram Gives ‘Poetry’ the Last Word",
-      "url": "https://www.printmag.com/branding-identity-design/pentagram-gives-poetry-the-last-word",
+      "title": "The Daily Heller: Modernism in Castro’s Cuba",
+      "source_title": "The Daily Heller: Modernism in Castro’s Cuba",
+      "url": "https://www.printmag.com/daily-heller/the-daily-heller-modernism-in-castros-cuba",
       "source": "PRINT Magazine",
-      "published": "2026-12-30T18:19:03+00:00",
+      "published": "2027-01-01T12:00:00+00:00",
       "company": "PRINT Magazine",
-      "summary": "Pentagram’s rebrand of the Poetry Foundation puts poets’ words front and center, raising an intriguing question about what happens when creative expression becomes a brand’s voice. The post Pentagram Gives ‘Poetry’ the Last Word appeared first on PRINT Magazine .",
+      "summary": "Cuba was a wellspring of European-influenced Modernism and a launchpad for Modernist designers. The post The Daily Heller: Modernism in Castro’s Cuba appeared first on PRINT Magazine .",
       "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
       "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "print-magazine-pentagram-gives-poetry-the-last-word-2027-01-01",
+      "fingerprint": "print-magazine-the-daily-heller-modernism-in-castro-s-cuba-2027-01-02",
       "flag": "Feature candidate",
-      "image": "https://www.printmag.com/wp-content/uploads/2026/12/28-PoetryFoundation-TrabuccoCampos_Pentagram-1024x576.png",
-      "beat": "Graphic design"
-    },
-    {
-      "title": "There's an air of classic Disney to this artist's whimsical sketches",
-      "source_title": "There's an air of classic Disney to this artist's whimsical sketches",
-      "url": "https://www.creativebloq.com/features/theres-an-air-of-classic-disney-to-this-artists-whimsical-sketches",
-      "source": "Creative Bloq",
-      "published": "2026-12-31T09:00:00+00:00",
-      "company": "Creative Bloq",
-      "summary": "Aneta Fontner-Dorożyńska is a visual storyteller and illustrator from Poland who transforms the imagination into expressive and heart-warming characters. Inspired by people, animals and everyday emotions, her work combines warmth, detail and personality. She creates illustrations for various publishing houses, while exploring traditional sketching and digital techniques in order to continuously develop and enhance he",
-      "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
-      "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "creative-bloq-there-s-an-air-of-classic-disney-to-this-artist-s-whimsical-sketches-2027-01-01",
-      "flag": "Feature candidate",
-      "image": "https://cdn.mos.cms.futurecdn.net/Zvzsczr2hh3TpKPzjE2g7H-1920-80.jpg",
-      "beat": "Motion + video"
-    },
-    {
-      "title": "Somehow, Instagram's found yet another way to upset artists",
-      "source_title": "Somehow, Instagram's found yet another way to upset artists",
-      "url": "https://www.creativebloq.com/news/somehow-instagrams-found-yet-another-way-to-upset-artists",
-      "source": "Creative Bloq",
-      "published": "2026-12-31T08:00:00+00:00",
-      "company": "Creative Bloq",
-      "summary": "A few years ago, Instagram was probably the best social media platform for artists . It was a visual platform with a clean design, and artists could organically reach a large, engaged audience interested in their work simply by posting great images. Then came the ads, the Reels, the bots, the deluge of AI slop and algorithmic changes that seemed to favour engagement bait. Some artists quit a couple of years ago when ",
-      "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
-      "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "creative-bloq-somehow-instagram-s-found-yet-another-way-to-upset-artists-2027-01-01",
-      "flag": "Client reference",
-      "image": "https://cdn.mos.cms.futurecdn.net/pX3BkaFhfz9CSFczS2KdWe-1920-80.png",
-      "beat": "Social + campaigns"
-    },
-    {
-      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
-      "source_title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
-      "source": "The Verge",
-      "published": "2027-01-01T16:56:47+00:00",
-      "company": "The Verge",
-      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it […]",
-      "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
-      "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "the-verge-anthropic-says-it-unintentionally-sent-chat-and-location-data-to-a-t-2027-01-01",
-      "flag": "Tool test",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "beat": "Tools + workflow"
-    },
-    {
-      "title": "The Best Branding of 2026: BP&O’s Ten Favourites",
-      "source_title": "The Best Branding of 2026: BP&O’s Ten Favourites",
-      "url": "https://bpando.org/2026/12/30/best-branding-2026",
-      "source": "BP&O",
-      "published": "2026-12-30T09:09:00+00:00",
-      "company": "BP&O",
-      "summary": "BP&O’s ten favourite branding projects of 2026, from Koto’s Marblex and SMLXL’s HotDog to Seachange’s Evil Ray and Saint Urbain’s Gaptooth Soda. The post The Best Branding of 2026: BP&O’s Ten Favourites appeared first on BP&O - Branding, Packaging and Opinion .",
-      "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
-      "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "bp-o-the-best-branding-of-2026-bp-o-s-ten-favourites-2027-01-01",
-      "flag": "Feature candidate",
-      "image": "https://bpando.org/wp-content/uploads/best-branding-of-2026-bpo-ten-favourites-1024x682.jpg",
+      "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2024/05/Norling-Day-of-World-Solidarity-with-the-People-of-Puerto-Rico-2.jpg?fit=900%2C1284&quality=89&ssl=1",
       "beat": "Graphic design"
     },
     {
@@ -230,40 +170,25 @@
       "summary": "The New Year is here, and if you're thinking of making 2027 the year you take up a new creative pursuit, I have some good news. There's up to $400 off on 3D printer deals in the Creality New Year sale . For beginners who've been waiting to finally start to experiment with 3D printing, my top choice would be the Sparkx i7 Color Combo reduced by 10% to $359 – it's affordable, easy to use and versatile enough to allow y",
       "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
       "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "creative-bloq-with-up-to-400-off-at-creality-2027-is-the-year-to-finally-take-up-3-2027-01-01",
+      "fingerprint": "creative-bloq-with-up-to-400-off-at-creality-2027-is-the-year-to-finally-take-up-3-2027-01-02",
       "flag": "Feature candidate",
       "image": "https://cdn.mos.cms.futurecdn.net/R7TbfztoP96WkFUo4kKhTm-1920-80.jpg",
       "beat": "Motion + video"
     },
     {
-      "title": "The Daily Heller: Ooh La La and Other Graphic Bon Mots",
-      "source_title": "The Daily Heller: Ooh La La and Other Graphic Bon Mots",
-      "url": "https://www.printmag.com/daily-heller/the-daily-heller-ooooh-la-la-and-other-graphic-bon-mots",
-      "source": "PRINT Magazine",
-      "published": "2026-12-30T12:00:00+00:00",
-      "company": "PRINT Magazine",
-      "summary": "Sex, design, and the point at which they commingle. The post The Daily Heller: Ooh La La and Other Graphic Bon Mots appeared first on PRINT Magazine .",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "source_title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "The Verge",
+      "published": "2027-01-01T16:56:47+00:00",
+      "company": "The Verge",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it […]",
       "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
       "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "print-magazine-the-daily-heller-ooh-la-la-and-other-graphic-bon-mots-2027-01-01",
-      "flag": "Feature candidate",
-      "image": "https://www.printmag.com/wp-content/uploads/2026/12/tease-9.jpg",
-      "beat": "Graphic design"
-    },
-    {
-      "title": "The Daily Heller: Modernism in Castro’s Cuba",
-      "source_title": "The Daily Heller: Modernism in Castro’s Cuba",
-      "url": "https://www.printmag.com/daily-heller/the-daily-heller-modernism-in-castros-cuba",
-      "source": "PRINT Magazine",
-      "published": "2027-01-01T12:00:00+00:00",
-      "company": "PRINT Magazine",
-      "summary": "Cuba was a wellspring of European-influenced Modernism and a launchpad for Modernist designers. The post The Daily Heller: Modernism in Castro’s Cuba appeared first on PRINT Magazine .",
-      "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
-      "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "print-magazine-the-daily-heller-modernism-in-castro-s-cuba-2027-01-01",
-      "flag": "Feature candidate",
-      "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2024/05/Norling-Day-of-World-Solidarity-with-the-People-of-Puerto-Rico-2.jpg?fit=900%2C1284&quality=89&ssl=1",
-      "beat": "Graphic design"
+      "fingerprint": "the-verge-anthropic-says-it-unintentionally-sent-chat-and-location-data-to-a-t-2027-01-02",
+      "flag": "Tool test",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "beat": "Tools + workflow"
     },
     {
       "title": "The Daily Heller: The Design of Necromancy",
@@ -275,8 +200,8 @@
       "summary": "A fresh take on an old trade. The post The Daily Heller: The Design of Necromancy appeared first on PRINT Magazine .",
       "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
       "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "print-magazine-the-daily-heller-the-design-of-necromancy-2027-01-01",
-      "flag": "Design-ops lesson",
+      "fingerprint": "print-magazine-the-daily-heller-the-design-of-necromancy-2027-01-02",
+      "flag": "Feature candidate",
       "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-30-at-9.28.57-PM.png?fit=1235%2C670&quality=80&ssl=1",
       "beat": "Graphic design"
     },
@@ -290,14 +215,41 @@
       "summary": "The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from 1931, in addition to sound recordings from 1926, are free to reuse and repurpose in the US. 2027 is […]",
       "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
       "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "the-verge-bela-lugosi-s-dracula-and-boris-karloff-s-frankenstein-are-now-in-the-2027-01-01",
-      "flag": "Design-ops lesson",
+      "fingerprint": "the-verge-bela-lugosi-s-dracula-and-boris-karloff-s-frankenstein-are-now-in-the-2027-01-02",
+      "flag": "Feature candidate",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-517727286.jpg?quality=90&strip=all&crop=0%2C16.70357013263%2C100%2C66.592859734739&w=1200",
       "beat": "Motion + video"
-    }
-  ],
-  "campaigns": [],
-  "inspiration": [
+    },
+    {
+      "title": "The evolution of the MacBook: How Apple changed the way we use computers",
+      "source_title": "The evolution of the MacBook: How Apple changed the way we use computers",
+      "url": "https://www.creativebloq.com/buying-guides/the-evolution-of-the-macbook-how-apple-changed-the-way-we-use-computers",
+      "source": "Creative Bloq",
+      "published": "2027-01-02T15:00:00+00:00",
+      "company": "Creative Bloq",
+      "summary": "For many of us of a certain age, our first Mac was a laptop: a clamshell iBook. And, now, this article is being written on another Mac laptop, an Apple silicon-powered MacBook Pro, which tops our pick of the best laptops for graphic design . Those two laptops may be separated by 25+ years, huge advances in technology and the many other mobile Macs we’ve owned and loved from Snow iBooks and PowerBook G4s to the MacBoo",
+      "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+      "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+      "fingerprint": "creative-bloq-the-evolution-of-the-macbook-how-apple-changed-the-way-we-use-compute-2027-01-02",
+      "flag": "Feature candidate",
+      "image": "https://cdn.mos.cms.futurecdn.net/JMX2eeTHojX7f8URmBNvu9-1920-80.jpg",
+      "beat": "Graphic design"
+    },
+    {
+      "title": "Futura turns 100 in 2027, so why does the font still look so modern?",
+      "source_title": "Futura turns 100 in 2027, so why does the font still look so modern?",
+      "url": "https://www.creativebloq.com/news/futura-turns-100-in-2027-so-why-does-the-font-still-look-so-modern",
+      "source": "Creative Bloq",
+      "published": "2027-01-02T11:04:47+00:00",
+      "company": "Creative Bloq",
+      "summary": "As humans, once we exceed the age of 30, most of us start obsessing about showing our age. Typefaces, too, can shift from modern and sparkling to looking old and dated in the blink of an eye. But not all typefaces. And Futura stands out as an outlier we can all learn from. Futura was launched in 1927, and is about to celebrate its 100th birthday. If that hasn’t hit you yet, think what the world looked like at the sta",
+      "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
+      "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
+      "fingerprint": "creative-bloq-futura-turns-100-in-2027-so-why-does-the-font-still-look-so-modern-2027-01-02",
+      "flag": "Feature candidate",
+      "image": "https://cdn.mos.cms.futurecdn.net/WyPdRg8j7fbQe5ZGnWngxP-1920-80.jpg",
+      "beat": "Graphic design"
+    },
     {
       "title": "Sketchbook showcase: ballpoint drawings help this artist define his vision before moving to digital tools",
       "source_title": "Sketchbook showcase: ballpoint drawings help this artist define his vision before moving to digital tools",
@@ -308,8 +260,8 @@
       "summary": "André Pelaes David has been working as a concept artist for 10 years. He started his artistic career with small graphic design gigs, then got his break after illustrating a book for Disney International Publishing. He has since transitioned to the video game industry and work on many of the AAA titles from the past few years, especially within the FPS genre. In his everyday practice, André finds strength in simplicit",
       "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
       "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "creative-bloq-sketchbook-showcase-ballpoint-drawings-help-this-artist-define-his-vi-2027-01-01",
-      "flag": "Moodboard fuel",
+      "fingerprint": "creative-bloq-sketchbook-showcase-ballpoint-drawings-help-this-artist-define-his-vi-2027-01-02",
+      "flag": "Design-ops lesson",
       "image": "https://cdn.mos.cms.futurecdn.net/EjPZGdd6ZcKRD9ZK44ENVQ-1920-80.jpg",
       "beat": "Motion + video"
     },
@@ -323,8 +275,8 @@
       "summary": "As we look to the new year, things can feel a little uncertain, but it also brings the opportunity for new beginnings. This January, many of us will be making New Year's resolutions, reflecting on the last 12 months, and setting new intentions for 2027. To celebrate the new year, I'll be asking some of the industry's top creatives for their 2027 resolutions. Super Keen's creative director, Lauren Wong Lee, kicks off ",
       "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
       "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "creative-bloq-i-want-to-be-open-to-change-not-allow-it-to-paralyze-me-new-year-s-2027-01-01",
-      "flag": "Moodboard fuel",
+      "fingerprint": "creative-bloq-i-want-to-be-open-to-change-not-allow-it-to-paralyze-me-new-year-s-2027-01-02",
+      "flag": "Design-ops lesson",
       "image": "https://cdn.mos.cms.futurecdn.net/yJssng4b5Yq3w4TNA2cipA-1920-80.jpg",
       "beat": "Graphic design"
     },
@@ -338,11 +290,14 @@
       "summary": "Over the years, I've been lucky enough to attend some of the design industry's most exciting events, from graduate showcases to creative festivals, and I don't plan on stopping in 2027. Design events are not only a great opportunity to hear from some of the industry's top pioneering voices, but they also present a space to network, share ideas and plunge yourself into a creative world with like-minded folks. While I'",
       "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
       "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "creative-bloq-don-t-get-fomo-3-essential-design-events-to-add-to-your-2027-calendar-2027-01-01",
-      "flag": "Moodboard fuel",
+      "fingerprint": "creative-bloq-don-t-get-fomo-3-essential-design-events-to-add-to-your-2027-calendar-2027-01-02",
+      "flag": "Design-ops lesson",
       "image": "https://cdn.mos.cms.futurecdn.net/yMxWMeFFoZDeabk35cpDcM-1920-80.png",
       "beat": "Graphic design"
-    },
+    }
+  ],
+  "campaigns": [],
+  "inspiration": [
     {
       "title": "6 artists who inspired us to pick up a pencil in 2026",
       "source_title": "6 artists who inspired us to pick up a pencil in 2026",
@@ -353,111 +308,22 @@
       "summary": "Although many artists today use one of the best drawing tablets and work entirely digitally, the traditional tactility of pencil on paper holds an enduring appeal. While digital tools offer speed and convenience, working with graphite on paper builds strong foundational skills, including true value control. It also encourages deliberate mark-making and eliminates technical distractions. Pencil shading teaches you to ",
       "why": "The signal is specific enough to test, reference or discuss in a creative-team context.",
       "practical": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-      "fingerprint": "creative-bloq-6-artists-who-inspired-us-to-pick-up-a-pencil-in-2026-2027-01-01",
+      "fingerprint": "creative-bloq-6-artists-who-inspired-us-to-pick-up-a-pencil-in-2026-2027-01-02",
       "flag": "Moodboard fuel",
       "image": "https://cdn.mos.cms.futurecdn.net/4iskBT3HXUbVmRrZAvfyjU-1920-80.jpg",
       "beat": "Graphic design"
     }
   ],
   "watchlist": [
-    "UNS designs Baku pedestrian bridge to bolster city's \"social life\"",
+    "Limestone bricks and timber enclose garden potting shed and sauna in London",
+    "Melt restaurant is a blend of American diner and Parisian brasserie",
+    "Dezeen's top five houses of December 2026",
+    "Plaud says a hacker may have accessed your private recordings and conversations",
     "3 ways GTA 6’s shadow will shape game design in 2027, according to indie devs",
     "Happy new year from Dezeen!",
-    "Dezeen's top 10 architecture and design videos of 2026",
-    "Berlin design student reinvents wine glass to curb excessive drinking",
-    "Google raises Pixel 11 prices by up to $350",
-    "What to expect at CES 2027"
+    "Lego Super Mario minifigures are finally here!"
   ],
-  "weekly_issue": {
-    "title": "The Week Stayed Open",
-    "theme": "The strongest creative signals favored usable systems and specific visual decisions over novelty alone.",
-    "editors_letter": "This automated holding edition preserves the week’s strongest verified signals. Its selections passed source, freshness and duplicate checks even though the AI editorial pass was unavailable.",
-    "cover_story": {
-      "headline": "Topless but classy: Bulletproof’s identity for Portuguese water brand Luso merges heritage, modernity and craft",
-      "dek": "The signal is specific enough to test, reference or discuss in a creative-team context.",
-      "body": "Over Christmas, we were playing one of those articulation-type games, where you get a card with a word (usually a noun) on it, and have to describe whatever it is, but without saying a few other obvious descriptors or analogies (you can’t say ‘Mickey Mouse’ for Disney Land, and so on). “The normal liquid” is how my brother communicated ‘water’. The post Topless but classy: Bulletproof’s identity for Portuguese water ",
-      "takeaway": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief."
-    },
-    "tool_radar": [
-      {
-        "title": "Topless but classy: Bulletproof’s identity for Portuguese water brand Luso merges heritage, modernity and craft",
-        "recommendation": "Watch",
-        "note": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-        "url": "https://bpando.org/2026/12/31/bulletproof-luso-portuguese-water-brand-heritage-topless-classy"
-      },
-      {
-        "title": "14 animated movies you'll want to watch in 2027",
-        "recommendation": "Watch",
-        "note": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-        "url": "https://www.creativebloq.com/features/14-animated-movies-youll-want-to-watch-in-2027"
-      },
-      {
-        "title": "Meet the new tech laws of 2027",
-        "recommendation": "Watch",
-        "note": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-        "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
-      },
-      {
-        "title": "DoTell",
-        "recommendation": "Watch",
-        "note": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-        "url": "https://www.producthunt.com/products/dotell"
-      },
-      {
-        "title": "Pentagram Gives ‘Poetry’ the Last Word",
-        "recommendation": "Watch",
-        "note": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-        "url": "https://www.printmag.com/branding-identity-design/pentagram-gives-poetry-the-last-word"
-      }
-    ],
-    "studio_signals": [],
-    "steal_this_move": {
-      "title": "Preserve editability",
-      "origin": "This week’s tool signals",
-      "method": "Test what remains changeable after generation.",
-      "exercise": "Hand one generated asset to a teammate and measure the revision cost."
-    },
-    "debate": {
-      "question": "Is finished-looking output hiding production debt?",
-      "side_a": "Speed expands exploration.",
-      "side_b": "Flattened output moves cost downstream.",
-      "position": "Judge the working file, not only the preview."
-    },
-    "moodboard": [
-      {
-        "title": "Sketchbook showcase: ballpoint drawings help this artist define his vision before moving to digital tools",
-        "look_at": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-        "url": "https://www.creativebloq.com/features/inside-the-sketchbook-ballpoint-drawings-help-this-artist-define-his-vision-before-turning-to-digital-tools"
-      },
-      {
-        "title": "'I want to be open to change, not allow it to paralyze me': New Year's resolutions with Lauren Wong Lee",
-        "look_at": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-        "url": "https://www.creativebloq.com/features/i-want-to-be-open-to-change-not-allow-it-to-paralyze-me-new-years-resolutions-with-lauren-wong-lee"
-      },
-      {
-        "title": "Don't get FOMO: 3 essential design events to add to your 2027 calendar",
-        "look_at": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-        "url": "https://www.creativebloq.com/features/dont-get-fomo-3-essential-design-events-to-add-to-your-2027-calendar"
-      },
-      {
-        "title": "6 artists who inspired us to pick up a pencil in 2026",
-        "look_at": "Open the source, identify the concrete visual or workflow move, and decide whether it belongs in a live brief.",
-        "url": "https://www.creativebloq.com/features/5-artists-who-inspired-us-to-pick-up-a-pencil-in-2026"
-      }
-    ],
-    "watchlist": [
-      "There's an air of classic Disney to this artist's whimsical sketches",
-      "Somehow, Instagram's found yet another way to upset artists",
-      "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
-      "The Best Branding of 2026: BP&O’s Ten Favourites",
-      "With up to $400 off at Creality, 2027 is the year to finally take up 3D printing"
-    ],
-    "team_actions": [
-      "Test one tool on a live brief.",
-      "Save one visual reference with a written reason.",
-      "Discuss the debate question in critique."
-    ]
-  },
+  "weekly_issue": null,
   "generation_method": "deterministic-fallback",
   "candidate_count": 60
 }
